@@ -312,11 +312,6 @@
         "division": "Chattogram"
     },
     {
-        "upazila": "Shahbazpur Town",
-        "district": "Brahmanbaria",
-        "division": "Chattogram"
-    },
-    {
         "upazila": "Kasba",
         "district": "Brahmanbaria",
         "division": "Chattogram"
@@ -938,12 +933,6 @@
     {
         "upazila": "Sarishabari",
         "upazilaBn": "সরিষাবাড়ী",
-        "district": "Jamalpur",
-        "division": "Mymensingh"
-    },
-    {
-        "upazila": "Narundi Police I.C",
-        "upazilaBn": "নরুন্দি পুলিশ তদন্ত কেন্দ্র",
         "district": "Jamalpur",
         "division": "Mymensingh"
     },

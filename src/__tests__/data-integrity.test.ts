@@ -74,8 +74,8 @@ describe("Data Integrity", () => {
   });
 
   describe("Upazila counts", () => {
-    it("should have exactly 500 upazilas", () => {
-      expect(allUpazila()).toHaveLength(500);
+    it("should have exactly 498 upazilas", () => {
+      expect(allUpazila()).toHaveLength(498);
     });
 
     it("every district should have at least one upazila", () => {
@@ -390,7 +390,7 @@ describe("Data Integrity", () => {
       });
     });
 
-    it("should leave only the five source-less package rows without geo fields", () => {
+    it("should leave only the three source-less package rows without geo fields", () => {
       const sourceLess = geoData.upazilas
         .filter((row) => !hasGeo(row))
         .map((row) => ({ district: row.district, upazila: row.upazila }))
@@ -401,9 +401,7 @@ describe("Data Integrity", () => {
       expect(sourceLess).toEqual(
         [
           { district: "Bogra", upazila: "Mokamtola" },
-          { district: "Brahmanbaria", upazila: "Shahbazpur Town" },
           { district: "Gazipur", upazila: "Tongi" },
-          { district: "Jamalpur", upazila: "Narundi Police I.C" },
           { district: "Narayanganj", upazila: "Siddirgonj" },
         ].sort((a, b) =>
           `${a.district}|${a.upazila}`.localeCompare(`${b.district}|${b.upazila}`)
