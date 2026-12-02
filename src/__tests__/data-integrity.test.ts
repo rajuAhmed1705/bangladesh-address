@@ -160,6 +160,14 @@ describe("Data Integrity", () => {
       expect(new Set(postcodes).size).toBe(postcodes.length);
     });
 
+    it("should assign postcode 5470 to Rangpur district", () => {
+      expect(postalData.find((postal) => postal.postcode === "5470")).toMatchObject({
+        postOffice: "Pirganj",
+        district: "Rangpur",
+        division: "Rangpur",
+      });
+    });
+
     it("should have valid district and division references", () => {
       const validDistricts = allDistricts();
       const validDivisions = allDivision();

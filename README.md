@@ -381,7 +381,7 @@ City corporation names and BBS codes, plus the division, district and upazila ge
 
 Population figures in `bd-population.json` come from [Bangladesh - Subnational Population Statistics (COD-PS)](https://data.humdata.org/dataset/cod-ps-bgd) on the Humanitarian Data Exchange, published by UNFPA and the US Census Bureau and licensed under [CC BY-IGO](https://creativecommons.org/licenses/by/3.0/igo/legalcode). Reference year: 2022. These are UN population statistics, not BBS census tables.
 
-Postal codes, post-office names and postal thanas come from the [GeoNames postal code file for Bangladesh (`BD.zip`)](https://download.geonames.org/export/zip/BD.zip), published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The estimated coordinates in that file are not included. District and division spellings are mapped to the names used by this package.
+Postal codes, post-office names and postal thanas come from the [GeoNames postal code file for Bangladesh (`BD.zip`)](https://download.geonames.org/export/zip/BD.zip), published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The estimated coordinates in that file are not included. District and division spellings are mapped to the names used by this package. One row is corrected: the source lists postcode 5470 (Pirganj) under Thakurgaon, but it belongs to Rangpur district.
 
 ## Contribution
 
