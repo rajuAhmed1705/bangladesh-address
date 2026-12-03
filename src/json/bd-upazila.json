@@ -1447,296 +1447,355 @@
     },
     {
         "upazila": "Bagerhat Sadar",
+        "upazilaBn": "বাগেরহাট সদর",
         "district": "Bagerhat",
         "division": "Khulna"
     },
     {
         "upazila": "Chitalmari",
+        "upazilaBn": "চিতলমারী",
         "district": "Bagerhat",
         "division": "Khulna"
     },
     {
         "upazila": "Fakirhat",
+        "upazilaBn": "ফকিরহাট",
         "district": "Bagerhat",
         "division": "Khulna"
     },
     {
         "upazila": "Kachua",
+        "upazilaBn": "কচুয়া",
         "district": "Bagerhat",
         "division": "Khulna"
     },
     {
         "upazila": "Mollahat",
+        "upazilaBn": "মোল্লাহাট",
         "district": "Bagerhat",
         "division": "Khulna"
     },
     {
         "upazila": "Mongla",
+        "upazilaBn": "মোংলা",
         "district": "Bagerhat",
         "division": "Khulna"
     },
     {
         "upazila": "Morrelganj",
+        "upazilaBn": "মোড়েলগঞ্জ",
         "district": "Bagerhat",
         "division": "Khulna"
     },
     {
         "upazila": "Rampal",
+        "upazilaBn": "রামপাল",
         "district": "Bagerhat",
         "division": "Khulna"
     },
     {
         "upazila": "Sarankhola",
+        "upazilaBn": "শরণখোলা",
         "district": "Bagerhat",
         "division": "Khulna"
     },
     {
         "upazila": "Damurhuda",
+        "upazilaBn": "দামুড়হুদা",
         "district": "Chuadanga",
         "division": "Khulna"
     },
     {
         "upazila": "Chuadanga Sadar",
+        "upazilaBn": "চুয়াডাঙ্গা সদর",
         "district": "Chuadanga",
         "division": "Khulna"
     },
     {
         "upazila": "Jibannagar",
+        "upazilaBn": "জীবননগর",
         "district": "Chuadanga",
         "division": "Khulna"
     },
     {
         "upazila": "Alamdanga",
+        "upazilaBn": "আলমডাঙ্গা",
         "district": "Chuadanga",
         "division": "Khulna"
     },
     {
         "upazila": "Abhaynagar",
+        "upazilaBn": "অভয়নগর",
         "district": "Jessore",
         "division": "Khulna"
     },
     {
         "upazila": "Keshabpur",
+        "upazilaBn": "কেশবপুর",
         "district": "Jessore",
         "division": "Khulna"
     },
     {
         "upazila": "Bagherpara",
+        "upazilaBn": "বাঘারপাড়া",
         "district": "Jessore",
         "division": "Khulna"
     },
     {
         "upazila": "Jessore Sadar",
+        "upazilaBn": "যশোর সদর",
         "district": "Jessore",
         "division": "Khulna"
     },
     {
         "upazila": "Chaugachha",
+        "upazilaBn": "চৌগাছা",
         "district": "Jessore",
         "division": "Khulna"
     },
     {
         "upazila": "Manirampur",
+        "upazilaBn": "মনিরামপুর",
         "district": "Jessore",
         "division": "Khulna"
     },
     {
         "upazila": "Jhikargachha",
+        "upazilaBn": "ঝিকরগাছা",
         "district": "Jessore",
         "division": "Khulna"
     },
     {
         "upazila": "Sharsha",
+        "upazilaBn": "শার্শা",
         "district": "Jessore",
         "division": "Khulna"
     },
     {
         "upazila": "Jhenaidah Sadar",
+        "upazilaBn": "ঝিনাইদহ সদর",
         "district": "Jhenaidah",
         "division": "Khulna"
     },
     {
         "upazila": "Maheshpur",
+        "upazilaBn": "মহেশপুর",
         "district": "Jhenaidah",
         "division": "Khulna"
     },
     {
         "upazila": "Kaliganj",
+        "upazilaBn": "কালীগঞ্জ",
         "district": "Jhenaidah",
         "division": "Khulna"
     },
     {
         "upazila": "Kotchandpur",
+        "upazilaBn": "কোটচাঁদপুর",
         "district": "Jhenaidah",
         "division": "Khulna"
     },
     {
         "upazila": "Shailkupa",
+        "upazilaBn": "শৈলকুপা",
         "district": "Jhenaidah",
         "division": "Khulna"
     },
     {
         "upazila": "Harinakunda",
+        "upazilaBn": "হরিণাকুণ্ডু",
         "district": "Jhenaidah",
         "division": "Khulna"
     },
     {
         "upazila": "Terokhada",
+        "upazilaBn": "তেরখাদা",
         "district": "Khulna",
         "division": "Khulna"
     },
     {
         "upazila": "Batiaghata",
+        "upazilaBn": "বটিয়াঘাটা",
         "district": "Khulna",
         "division": "Khulna"
     },
     {
         "upazila": "Dacope",
+        "upazilaBn": "দাকোপ",
         "district": "Khulna",
         "division": "Khulna"
     },
     {
         "upazila": "Dumuria",
+        "upazilaBn": "ডুমুরিয়া",
         "district": "Khulna",
         "division": "Khulna"
     },
     {
         "upazila": "Dighalia",
+        "upazilaBn": "দিঘলিয়া",
         "district": "Khulna",
         "division": "Khulna"
     },
     {
         "upazila": "Koyra",
+        "upazilaBn": "কয়রা",
         "district": "Khulna",
         "division": "Khulna"
     },
     {
         "upazila": "Paikgachha",
+        "upazilaBn": "পাইকগাছা",
         "district": "Khulna",
         "division": "Khulna"
     },
     {
         "upazila": "Phultala",
+        "upazilaBn": "ফুলতলা",
         "district": "Khulna",
         "division": "Khulna"
     },
     {
         "upazila": "Rupsa",
+        "upazilaBn": "রূপসা",
         "district": "Khulna",
         "division": "Khulna"
     },
     {
         "upazila": "Kushtia Sadar",
+        "upazilaBn": "কুষ্টিয়া সদর",
         "district": "Kushtia",
         "division": "Khulna"
     },
     {
         "upazila": "Kumarkhali",
+        "upazilaBn": "কুমারখালী",
         "district": "Kushtia",
         "division": "Khulna"
     },
     {
         "upazila": "Daulatpur",
+        "upazilaBn": "দৌলতপুর",
         "district": "Kushtia",
         "division": "Khulna"
     },
     {
         "upazila": "Mirpur",
+        "upazilaBn": "মিরপুর",
         "district": "Kushtia",
         "division": "Khulna"
     },
     {
         "upazila": "Bheramara",
+        "upazilaBn": "ভেড়ামারা",
         "district": "Kushtia",
         "division": "Khulna"
     },
     {
         "upazila": "Khoksa",
+        "upazilaBn": "খোকসা",
         "district": "Kushtia",
         "division": "Khulna"
     },
     {
         "upazila": "Magura Sadar",
+        "upazilaBn": "মাগুরা সদর",
         "district": "Magura",
         "division": "Khulna"
     },
     {
         "upazila": "Mohammadpur",
+        "upazilaBn": "মহম্মদপুর",
         "district": "Magura",
         "division": "Khulna"
     },
     {
         "upazila": "Shalikha",
+        "upazilaBn": "শালিখা",
         "district": "Magura",
         "division": "Khulna"
     },
     {
         "upazila": "Sreepur",
+        "upazilaBn": "শ্রীপুর",
         "district": "Magura",
         "division": "Khulna"
     },
     {
         "upazila": "Gangni",
+        "upazilaBn": "গাংনী",
         "district": "Meherpur",
         "division": "Khulna"
     },
     {
         "upazila": "Mujibnagar",
+        "upazilaBn": "মুজিবনগর",
         "district": "Meherpur",
         "division": "Khulna"
     },
     {
         "upazila": "Meherpur Sadar",
+        "upazilaBn": "মেহেরপুর সদর",
         "district": "Meherpur",
         "division": "Khulna"
     },
     {
         "upazila": "Narail Sadar",
+        "upazilaBn": "নড়াইল সদর",
         "district": "Narail",
         "division": "Khulna"
     },
     {
         "upazila": "Lohagara",
+        "upazilaBn": "লোহাগড়া",
         "district": "Narail",
         "division": "Khulna"
     },
     {
         "upazila": "Kalia",
+        "upazilaBn": "কালিয়া",
         "district": "Narail",
         "division": "Khulna"
     },
     {
         "upazila": "Satkhira Sadar",
+        "upazilaBn": "সাতক্ষীরা সদর",
         "district": "Satkhira",
         "division": "Khulna"
     },
     {
         "upazila": "Assasuni",
+        "upazilaBn": "আশাশুনি",
         "district": "Satkhira",
         "division": "Khulna"
     },
     {
         "upazila": "Debhata",
+        "upazilaBn": "দেবহাটা",
         "district": "Satkhira",
         "division": "Khulna"
     },
     {
         "upazila": "Tala",
+        "upazilaBn": "তালা",
         "district": "Satkhira",
         "division": "Khulna"
     },
     {
         "upazila": "Kalaroa",
+        "upazilaBn": "কলারোয়া",
         "district": "Satkhira",
         "division": "Khulna"
     },
     {
         "upazila": "Kaliganj",
+        "upazilaBn": "কালীগঞ্জ",
         "district": "Satkhira",
         "division": "Khulna"
     },
     {
         "upazila": "Shyamnagar",
+        "upazilaBn": "শ্যামনগর",
         "district": "Satkhira",
         "division": "Khulna"
     },
