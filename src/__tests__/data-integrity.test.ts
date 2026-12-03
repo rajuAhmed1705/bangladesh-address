@@ -22,6 +22,7 @@ import thanaData from "../json/bd-thana.json";
 import cityCorporationData from "../json/bd-city-corporation.json";
 import geoData from "../json/bd-geo.json";
 import populationData from "../json/bd-population.json";
+import postalData from "../json/bd-postal.json";
 
 describe("Data Integrity", () => {
   describe("Division counts", () => {
@@ -141,6 +142,40 @@ describe("Data Integrity", () => {
       cityCorporationData.forEach((city) => {
         expect(validDistricts).toContain(city.district);
         expect(validDivisions).toContain(city.division);
+      });
+    });
+  });
+
+  describe("Postal code data", () => {
+    it("every postcode should be a 4-digit string", () => {
+      expect(postalData).toHaveLength(1349);
+      postalData.forEach((postal) => {
+        expect(typeof postal.postcode).toBe("string");
+        expect(postal.postcode).toMatch(/^\d{4}$/);
+      });
+    });
+
+    it("should have unique postcodes", () => {
+      const postcodes = postalData.map((postal) => postal.postcode);
+      expect(new Set(postcodes).size).toBe(postcodes.length);
+    });
+
+    it("should assign postcode 5470 to Rangpur district", () => {
+      expect(postalData.find((postal) => postal.postcode === "5470")).toMatchObject({
+        postOffice: "Pirganj",
+        district: "Rangpur",
+        division: "Rangpur",
+      });
+    });
+
+    it("should have valid district and division references", () => {
+      const validDistricts = allDistricts();
+      const validDivisions = allDivision();
+
+      postalData.forEach((postal) => {
+        expect(validDistricts).toContain(postal.district);
+        expect(validDivisions).toContain(postal.division);
+        expect(postal.division).toBe(getDivisionOfDistrict(postal.district));
       });
     });
   });

@@ -57,6 +57,7 @@ A plain-text summary of the whole API for AI coding assistants is in [llms.txt](
 - **500 Upazilas** - All upazilas (updated July 2021 with Eidgaon, Dasar, Madhyanagar)
 - **26 Metropolitan Thanas** - Police stations in Dhaka, Chattogram, Rajshahi, Khulna
 - **12 City Corporations** - Urban administrative units from BBS/COD-AB
+- **1,349 Postal Codes** - Post offices, postal thanas, districts and divisions
 
 ## Installation
 
@@ -379,6 +380,8 @@ See [examples/react-dropdown/](examples/react-dropdown/) for a small React examp
 City corporation names and BBS codes, plus the division, district and upazila geocodes and centre coordinates in `bd-geo.json`, come from [Bangladesh - Subnational Administrative Boundaries (COD-AB)](https://data.humdata.org/dataset/cod-ab-bgd) on the Humanitarian Data Exchange. The data is published by UN OCHA from Bangladesh Bureau of Statistics (BBS) sources and licensed under [CC BY-IGO](https://creativecommons.org/licenses/by/3.0/igo/legalcode). Coordinates are rounded to five decimal places.
 
 Population figures in `bd-population.json` come from [Bangladesh - Subnational Population Statistics (COD-PS)](https://data.humdata.org/dataset/cod-ps-bgd) on the Humanitarian Data Exchange, published by UNFPA and the US Census Bureau and licensed under [CC BY-IGO](https://creativecommons.org/licenses/by/3.0/igo/legalcode). Reference year: 2022. These are UN population statistics, not BBS census tables.
+
+Postal codes, post-office names and postal thanas come from the [GeoNames postal code file for Bangladesh (`BD.zip`)](https://download.geonames.org/export/zip/BD.zip), published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The estimated coordinates in that file are not included. District and division spellings are mapped to the names used by this package. One row is corrected: the source lists postcode 5470 (Pirganj) under Thakurgaon, but it belongs to Rangpur district.
 
 ## Contribution
 
