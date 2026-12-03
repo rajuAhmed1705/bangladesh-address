@@ -110,14 +110,13 @@ describe("suggest", () => {
       const results = suggest("মিরপুর");
       expect(results.length).toBeGreaterThan(0);
       expect(results[0].nameBn).toBe("মিরপুর");
-      expect(results[0].type).toBe("thana");
-      expect(results[0].path).toEqual({
-        division: "Dhaka",
-        district: "Dhaka",
-        thana: "Mirpur",
-      });
-      expect(results[0].labelBn).toBe("মিরপুর, ঢাকা, ঢাকা");
       expect(results[0].score).toBe(1);
+      expect(
+        results.some((r) => r.type === "thana" && r.path.district === "Dhaka")
+      ).toBe(true);
+      expect(
+        results.some((r) => r.type === "upazila" && r.path.district === "Kushtia")
+      ).toBe(true);
     });
 
     it("matches Bengali division and district names", () => {
