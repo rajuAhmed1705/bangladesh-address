@@ -2309,291 +2309,349 @@
     },
     {
         "upazila": "Birampur",
+        "upazilaBn": "বিরামপুর",
         "district": "Dinajpur",
         "division": "Rangpur"
     },
     {
         "upazila": "Birganj",
+        "upazilaBn": "বীরগঞ্জ",
         "district": "Dinajpur",
         "division": "Rangpur"
     },
     {
         "upazila": "Biral",
+        "upazilaBn": "বিরল",
         "district": "Dinajpur",
         "division": "Rangpur"
     },
     {
         "upazila": "Bochaganj",
+        "upazilaBn": "বোচাগঞ্জ",
         "district": "Dinajpur",
         "division": "Rangpur"
     },
     {
         "upazila": "Chirirbandar",
+        "upazilaBn": "চিরিরবন্দর",
         "district": "Dinajpur",
         "division": "Rangpur"
     },
     {
         "upazila": "Phulbari",
+        "upazilaBn": "ফুলবাড়ী",
         "district": "Dinajpur",
         "division": "Rangpur"
     },
     {
         "upazila": "Ghoraghat",
+        "upazilaBn": "ঘোড়াঘাট",
         "district": "Dinajpur",
         "division": "Rangpur"
     },
     {
         "upazila": "Hakimpur",
+        "upazilaBn": "হাকিমপুর",
         "district": "Dinajpur",
         "division": "Rangpur"
     },
     {
         "upazila": "Kaharole",
+        "upazilaBn": "কাহারোল",
         "district": "Dinajpur",
         "division": "Rangpur"
     },
     {
         "upazila": "Khansama",
+        "upazilaBn": "খানসামা",
         "district": "Dinajpur",
         "division": "Rangpur"
     },
     {
         "upazila": "Dinajpur Sadar",
+        "upazilaBn": "দিনাজপুর সদর",
         "district": "Dinajpur",
         "division": "Rangpur"
     },
     {
         "upazila": "Nawabganj",
+        "upazilaBn": "নবাবগঞ্জ",
         "district": "Dinajpur",
         "division": "Rangpur"
     },
     {
         "upazila": "Parbatipur",
+        "upazilaBn": "পার্বতীপুর",
         "district": "Dinajpur",
         "division": "Rangpur"
     },
     {
         "upazila": "Fulchhari",
+        "upazilaBn": "ফুলছড়ি",
         "district": "Gaibandha",
         "division": "Rangpur"
     },
     {
         "upazila": "Gaibandha Sadar",
+        "upazilaBn": "গাইবান্ধা সদর",
         "district": "Gaibandha",
         "division": "Rangpur"
     },
     {
         "upazila": "Gobindaganj",
+        "upazilaBn": "গোবিন্দগঞ্জ",
         "district": "Gaibandha",
         "division": "Rangpur"
     },
     {
         "upazila": "Palashbari",
+        "upazilaBn": "পলাশবাড়ী",
         "district": "Gaibandha",
         "division": "Rangpur"
     },
     {
         "upazila": "Sadullapur",
+        "upazilaBn": "সাদুল্লাপুর",
         "district": "Gaibandha",
         "division": "Rangpur"
     },
     {
         "upazila": "Saghata",
+        "upazilaBn": "সাঘাটা",
         "district": "Gaibandha",
         "division": "Rangpur"
     },
     {
         "upazila": "Sundarganj",
+        "upazilaBn": "সুন্দরগঞ্জ",
         "district": "Gaibandha",
         "division": "Rangpur"
     },
     {
         "upazila": "Kurigram Sadar",
+        "upazilaBn": "কুড়িগ্রাম সদর",
         "district": "Kurigram",
         "division": "Rangpur"
     },
     {
         "upazila": "Nageshwari",
+        "upazilaBn": "নাগেশ্বরী",
         "district": "Kurigram",
         "division": "Rangpur"
     },
     {
         "upazila": "Bhurungamari",
+        "upazilaBn": "ভূরুঙ্গামারী",
         "district": "Kurigram",
         "division": "Rangpur"
     },
     {
         "upazila": "Phulbari",
+        "upazilaBn": "ফুলবাড়ী",
         "district": "Kurigram",
         "division": "Rangpur"
     },
     {
         "upazila": "Rajarhat",
+        "upazilaBn": "রাজারহাট",
         "district": "Kurigram",
         "division": "Rangpur"
     },
     {
         "upazila": "Ulipur",
+        "upazilaBn": "উলিপুর",
         "district": "Kurigram",
         "division": "Rangpur"
     },
     {
         "upazila": "Chilmari",
+        "upazilaBn": "চিলমারী",
         "district": "Kurigram",
         "division": "Rangpur"
     },
     {
         "upazila": "Rowmari",
+        "upazilaBn": "রৌমারী",
         "district": "Kurigram",
         "division": "Rangpur"
     },
     {
         "upazila": "Char Rajibpur",
+        "upazilaBn": "চর রাজিবপুর",
         "district": "Kurigram",
         "division": "Rangpur"
     },
     {
         "upazila": "Lalmonirhat Sadar",
+        "upazilaBn": "লালমনিরহাট সদর",
         "district": "Lalmonirhat",
         "division": "Rangpur"
     },
     {
         "upazila": "Aditmari",
+        "upazilaBn": "আদিতমারী",
         "district": "Lalmonirhat",
         "division": "Rangpur"
     },
     {
         "upazila": "Kaliganj",
+        "upazilaBn": "কালীগঞ্জ",
         "district": "Lalmonirhat",
         "division": "Rangpur"
     },
     {
         "upazila": "Hatibandha",
+        "upazilaBn": "হাতীবান্ধা",
         "district": "Lalmonirhat",
         "division": "Rangpur"
     },
     {
         "upazila": "Patgram",
+        "upazilaBn": "পাটগ্রাম",
         "district": "Lalmonirhat",
         "division": "Rangpur"
     },
     {
         "upazila": "Nilphamari Sadar",
+        "upazilaBn": "নীলফামারী সদর",
         "district": "Nilphamari",
         "division": "Rangpur"
     },
     {
         "upazila": "Saidpur",
+        "upazilaBn": "সৈয়দপুর",
         "district": "Nilphamari",
         "division": "Rangpur"
     },
     {
         "upazila": "Jaldhaka",
+        "upazilaBn": "জলঢাকা",
         "district": "Nilphamari",
         "division": "Rangpur"
     },
     {
         "upazila": "Kishoreganj",
+        "upazilaBn": "কিশোরগঞ্জ",
         "district": "Nilphamari",
         "division": "Rangpur"
     },
     {
         "upazila": "Domar",
+        "upazilaBn": "ডোমার",
         "district": "Nilphamari",
         "division": "Rangpur"
     },
     {
         "upazila": "Dimla",
+        "upazilaBn": "ডিমলা",
         "district": "Nilphamari",
         "division": "Rangpur"
     },
     {
         "upazila": "Panchagarh Sadar",
+        "upazilaBn": "পঞ্চগড় সদর",
         "district": "Panchagarh",
         "division": "Rangpur"
     },
     {
         "upazila": "Debiganj",
+        "upazilaBn": "দেবীগঞ্জ",
         "district": "Panchagarh",
         "division": "Rangpur"
     },
     {
         "upazila": "Boda",
+        "upazilaBn": "বোদা",
         "district": "Panchagarh",
         "division": "Rangpur"
     },
     {
         "upazila": "Atwari",
+        "upazilaBn": "আটোয়ারী",
         "district": "Panchagarh",
         "division": "Rangpur"
     },
     {
         "upazila": "Tetulia",
+        "upazilaBn": "তেঁতুলিয়া",
         "district": "Panchagarh",
         "division": "Rangpur"
     },
     {
         "upazila": "Badarganj",
+        "upazilaBn": "বদরগঞ্জ",
         "district": "Rangpur",
         "division": "Rangpur"
     },
     {
         "upazila": "Mithapukur",
+        "upazilaBn": "মিঠাপুকুর",
         "district": "Rangpur",
         "division": "Rangpur"
     },
     {
         "upazila": "Gangachara",
+        "upazilaBn": "গংগাচড়া",
         "district": "Rangpur",
         "division": "Rangpur"
     },
     {
         "upazila": "Kaunia",
+        "upazilaBn": "কাউনিয়া",
         "district": "Rangpur",
         "division": "Rangpur"
     },
     {
         "upazila": "Rangpur Sadar",
+        "upazilaBn": "রংপুর সদর",
         "district": "Rangpur",
         "division": "Rangpur"
     },
     {
         "upazila": "Pirgachha",
+        "upazilaBn": "পীরগাছা",
         "district": "Rangpur",
         "division": "Rangpur"
     },
     {
         "upazila": "Pirganj",
+        "upazilaBn": "পীরগঞ্জ",
         "district": "Rangpur",
         "division": "Rangpur"
     },
     {
         "upazila": "Taraganj",
+        "upazilaBn": "তারাগঞ্জ",
         "district": "Rangpur",
         "division": "Rangpur"
     },
     {
         "upazila": "Thakurgaon Sadar",
+        "upazilaBn": "ঠাকুরগাঁও সদর",
         "district": "Thakurgaon",
         "division": "Rangpur"
     },
     {
         "upazila": "Pirganj",
+        "upazilaBn": "পীরগঞ্জ",
         "district": "Thakurgaon",
         "division": "Rangpur"
     },
     {
         "upazila": "Baliadangi",
+        "upazilaBn": "বালিয়াডাঙ্গী",
         "district": "Thakurgaon",
         "division": "Rangpur"
     },
     {
         "upazila": "Haripur",
+        "upazilaBn": "হরিপুর",
         "district": "Thakurgaon",
         "division": "Rangpur"
     },
     {
         "upazila": "Ranisankail",
+        "upazilaBn": "রানীশংকৈল",
         "district": "Thakurgaon",
         "division": "Rangpur"
     },
