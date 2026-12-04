@@ -89,18 +89,20 @@ describe("Data Integrity", () => {
   });
 
   describe("Thana counts", () => {
-    it("should have 28 thanas", () => {
+    it("should have 29 thanas", () => {
       const thanas = allThana();
-      expect(thanas.length).toBe(28);
+      expect(thanas.length).toBe(29);
     });
 
-    it("Gazipur and Narayanganj should have 1 thana each", () => {
-      expect(thanaNamesOf("Gazipur")).toEqual(["Tongi"]);
+    it("Gazipur should have 2 thanas and Narayanganj 1", () => {
+      expect(thanaNamesOf("Gazipur")).toEqual(["Tongi East", "Tongi West"]);
       expect(thanaNamesOf("Narayanganj")).toEqual(["Siddirgonj"]);
     });
 
-    it("Tongi and Siddirgonj should be thanas, not upazilas", () => {
-      expect(isThana("Tongi")).toBe(true);
+    it("Tongi East, Tongi West and Siddirgonj should be thanas, not upazilas", () => {
+      expect(isThana("Tongi East")).toBe(true);
+      expect(isThana("Tongi West")).toBe(true);
+      expect(isThana("Tongi")).toBe(false);
       expect(isThana("Siddirgonj")).toBe(true);
       expect(isUpazila("Tongi")).toBe(false);
       expect(isUpazila("Siddirgonj")).toBe(false);
@@ -230,7 +232,7 @@ describe("Data Integrity", () => {
     });
 
     it("all thanas should have a non-empty thanaBn", () => {
-      expect(thanaData).toHaveLength(28);
+      expect(thanaData).toHaveLength(29);
       thanaData.forEach((thana) => {
         expect(typeof thana.thanaBn).toBe("string");
         expect(thana.thanaBn.trim().length).toBeGreaterThan(0);

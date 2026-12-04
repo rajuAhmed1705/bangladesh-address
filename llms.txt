@@ -6,7 +6,7 @@
 - The package name is scoped. Import from `@bangladeshi/bangladesh-address`.
 - Works with `require`, `import` and TypeScript. Type definitions are bundled.
 - All functions are synchronous. The data is bundled; nothing is fetched at runtime.
-- Coverage: 8 divisions, 64 districts, 496 upazilas, 28 thanas (the metropolitan thanas of Dhaka, Chattogram, Khulna and Rajshahi, plus Tongi in Gazipur and Siddirgonj in Narayanganj). No unions, postcodes or Bengali names yet.
+- Coverage: 8 divisions, 64 districts, 496 upazilas, 29 thanas (the metropolitan thanas of Dhaka, Chattogram, Khulna and Rajshahi, plus Tongi East and Tongi West in Gazipur and Siddirgonj in Narayanganj). No unions, postcodes or Bengali names yet.
 - Hierarchy: division > district > upazila. Thanas are police station areas inside a district, listed separately from upazilas.
 
 ## Rules that prevent wrong code
@@ -60,7 +60,7 @@ Upazilas:
 
 Thanas:
 
-- `allThana(): Thana[]` - the 28 thana records
+- `allThana(): Thana[]` - the 29 thana records
 - `allThanaNames(): string[]`
 - `thanasOf(district: string): Thana[]`
 - `thanaNamesOf(district: string): string[]`

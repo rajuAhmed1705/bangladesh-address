@@ -97,9 +97,9 @@ describe("Upazila functions", () => {
   });
 
   describe("allThana", () => {
-    it("should return all 28 thanas", () => {
+    it("should return all 29 thanas", () => {
       const thanas = allThana();
-      expect(thanas).toHaveLength(28);
+      expect(thanas).toHaveLength(29);
     });
 
     it("should return thana objects with correct properties", () => {
@@ -121,9 +121,9 @@ describe("Upazila functions", () => {
   });
 
   describe("allThanaNames", () => {
-    it("should return all 28 thana names", () => {
+    it("should return all 29 thana names", () => {
       const thanaNames = allThanaNames();
-      expect(thanaNames).toHaveLength(28);
+      expect(thanaNames).toHaveLength(29);
     });
 
     it("should return an array of strings", () => {
@@ -491,9 +491,9 @@ describe("Upazila functions", () => {
       expect(upazilaData.length).toBe(496);
     });
 
-    it("should export thanaData with 28 entries", () => {
+    it("should export thanaData with 29 entries", () => {
       expect(Array.isArray(thanaData)).toBe(true);
-      expect(thanaData.length).toBe(28);
+      expect(thanaData.length).toBe(29);
     });
 
     it("upazilaData entries should have correct structure", () => {

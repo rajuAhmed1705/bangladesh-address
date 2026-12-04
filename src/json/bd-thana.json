@@ -182,8 +182,15 @@
         "type": "thana"
     },
     {
-        "thana": "Tongi",
-        "thanaBn": "টঙ্গী",
+        "thana": "Tongi East",
+        "thanaBn": "টঙ্গী পূর্ব",
+        "district": "Gazipur",
+        "division": "Dhaka",
+        "type": "thana"
+    },
+    {
+        "thana": "Tongi West",
+        "thanaBn": "টঙ্গী পশ্চিম",
         "district": "Gazipur",
         "division": "Dhaka",
         "type": "thana"

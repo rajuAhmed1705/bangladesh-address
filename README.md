@@ -55,7 +55,7 @@ A plain-text summary of the whole API for AI coding assistants is in [llms.txt](
 - **8 Divisions** - All administrative divisions
 - **64 Districts** - All districts
 - **496 Upazilas** - All upazilas (updated July 2021 with Eidgaon, Dasar, Madhyanagar)
-- **28 Thanas** - Metropolitan police stations in Dhaka, Chattogram, Rajshahi, Khulna, plus Tongi (Gazipur) and Siddirgonj (Narayanganj)
+- **29 Thanas** - Metropolitan police stations in Dhaka, Chattogram, Rajshahi, Khulna, plus Tongi East and Tongi West (Gazipur) and Siddirgonj (Narayanganj)
 - **12 City Corporations** - Urban administrative units from BBS/COD-AB
 - **1,349 Postal Codes** - Post offices, postal thanas, districts and divisions
 
@@ -123,10 +123,10 @@ getUpazila("Savar")
 
 ```javascript
 allThana()
-// Returns: Array of all 28 thana objects
+// Returns: Array of all 29 thana objects
 
 allThanaNames()
-// Returns: Array of all 28 thana names (strings)
+// Returns: Array of all 29 thana names (strings)
 
 thanasOf("Dhaka")
 // Returns: Array of thana objects for Dhaka (15 thanas)
@@ -283,7 +283,7 @@ Options:
 import { upazilaData, thanaData } from '@bangladeshi/bangladesh-address'
 
 // upazilaData: Array of all 496 upazila objects
-// thanaData: Array of all 28 thana objects
+// thanaData: Array of all 29 thana objects
 ```
 
 ### Types
@@ -328,7 +328,7 @@ interface Thana {
 | Chattogram | 6 |
 | Khulna | 3 |
 | Rajshahi | 2 |
-| Gazipur | 1 |
+| Gazipur | 2 |
 | Narayanganj | 1 |
 
 ## Database Dumps (For Non-JavaScript Projects)
