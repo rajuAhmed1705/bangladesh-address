@@ -180,5 +180,19 @@
         "district": "Khulna",
         "division": "Khulna",
         "type": "thana"
+    },
+    {
+        "thana": "Tongi",
+        "thanaBn": "টঙ্গী",
+        "district": "Gazipur",
+        "division": "Dhaka",
+        "type": "thana"
+    },
+    {
+        "thana": "Siddirgonj",
+        "thanaBn": "সিদ্ধিরগঞ্জ",
+        "district": "Narayanganj",
+        "division": "Dhaka",
+        "type": "thana"
     }
 ]

@@ -1,5 +1,5 @@
 /**
- * Type of administrative unit - upazila (rural) or thana (metropolitan)
+ * Type of administrative unit - upazila or thana (police station)
  */
 export type AdminUnitType = "upazila" | "thana";
 
@@ -109,7 +109,7 @@ export interface Upazila {
 }
 
 /**
- * Represents a thana (metropolitan police station area)
+ * Represents a thana (police station area)
  */
 export interface Thana {
   thana: string;

@@ -53,15 +53,15 @@ export const upazilaNamesOf = (district: string): string[] => {
 
 /**
  * Get all upazila names in Bangladesh
- * @returns Array of all upazila names (495 upazilas)
+ * @returns Array of all upazila names (496 upazilas)
  */
 export const allUpazila = (): string[] => {
   return (upazilaData as Upazila[]).map((item) => item.upazila);
 };
 
 /**
- * Get all thanas (metropolitan police stations) in Bangladesh
- * @returns Array of thana objects (26 thanas)
+ * Get all thanas (police stations) in Bangladesh
+ * @returns Array of thana objects (28 thanas)
  */
 export const allThana = (): Thana[] => {
   return thanaData as Thana[];
@@ -69,7 +69,7 @@ export const allThana = (): Thana[] => {
 
 /**
  * Get all thana names in Bangladesh
- * @returns Array of all thana names (26 thanas)
+ * @returns Array of all thana names (28 thanas)
  */
 export const allThanaNames = (): string[] => {
   return (thanaData as Thana[]).map((item) => item.thana);
@@ -100,7 +100,7 @@ export const thanaNamesOf = (district: string): string[] => {
 };
 
 /**
- * Check if a location is a thana (metropolitan police station)
+ * Check if a location is a thana (police station)
  * @param name - The location name to check
  * @param district - Optional district name to disambiguate (e.g., "Kotwali" exists in both Dhaka and Chattogram)
  * @returns true if the location is a thana, false otherwise

@@ -1813,11 +1813,6 @@
       "lng": 90.55523
     },
     {
-      "upazila": "Tongi",
-      "district": "Gazipur",
-      "division": "Dhaka"
-    },
-    {
       "upazila": "Gopalganj Sadar",
       "district": "Gopalganj",
       "division": "Dhaka",
@@ -2304,11 +2299,6 @@
       "bbsCode": "BD30670068",
       "lat": 23.81243,
       "lng": 90.54003
-    },
-    {
-      "upazila": "Siddirgonj",
-      "district": "Narayanganj",
-      "division": "Dhaka"
     },
     {
       "upazila": "Belabo",

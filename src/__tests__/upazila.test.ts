@@ -71,9 +71,9 @@ describe("Upazila functions", () => {
   });
 
   describe("allUpazila", () => {
-    it("should return all 498 upazilas of Bangladesh", () => {
+    it("should return all 496 upazilas of Bangladesh", () => {
       const upazilas = allUpazila();
-      expect(upazilas).toHaveLength(498);
+      expect(upazilas).toHaveLength(496);
     });
 
     it("should return an array of strings", () => {
@@ -97,9 +97,9 @@ describe("Upazila functions", () => {
   });
 
   describe("allThana", () => {
-    it("should return all 26 metropolitan thanas", () => {
+    it("should return all 28 thanas", () => {
       const thanas = allThana();
-      expect(thanas).toHaveLength(26);
+      expect(thanas).toHaveLength(28);
     });
 
     it("should return thana objects with correct properties", () => {
@@ -121,9 +121,9 @@ describe("Upazila functions", () => {
   });
 
   describe("allThanaNames", () => {
-    it("should return all 26 thana names", () => {
+    it("should return all 28 thana names", () => {
       const thanaNames = allThanaNames();
-      expect(thanaNames).toHaveLength(26);
+      expect(thanaNames).toHaveLength(28);
     });
 
     it("should return an array of strings", () => {
@@ -416,13 +416,13 @@ describe("Upazila functions", () => {
       expect(upazilas.length).toBeGreaterThan(0);
     });
 
-    it("total upazilas from all divisions should equal 498", () => {
+    it("total upazilas from all divisions should equal 496", () => {
       const divisions = ["Dhaka", "Chattogram", "Rajshahi", "Khulna", "Barisal", "Sylhet", "Rangpur", "Mymensingh"];
       let totalCount = 0;
       divisions.forEach((division) => {
         totalCount += upazilasOfDivision(division).length;
       });
-      expect(totalCount).toBe(498);
+      expect(totalCount).toBe(496);
     });
   });
 
@@ -486,14 +486,14 @@ describe("Upazila functions", () => {
   });
 
   describe("Raw data exports", () => {
-    it("should export upazilaData with 498 entries", () => {
+    it("should export upazilaData with 496 entries", () => {
       expect(Array.isArray(upazilaData)).toBe(true);
-      expect(upazilaData.length).toBe(498);
+      expect(upazilaData.length).toBe(496);
     });
 
-    it("should export thanaData with 26 entries", () => {
+    it("should export thanaData with 28 entries", () => {
       expect(Array.isArray(thanaData)).toBe(true);
-      expect(thanaData.length).toBe(26);
+      expect(thanaData.length).toBe(28);
     });
 
     it("upazilaData entries should have correct structure", () => {
@@ -573,13 +573,13 @@ describe("Upazila functions", () => {
         expect(upazilaNamesOfDivision("InvalidDivision")).toHaveLength(0);
       });
 
-      it("total upazila names from all divisions should equal 498", () => {
+      it("total upazila names from all divisions should equal 496", () => {
         const divisions = ["Dhaka", "Chattogram", "Rajshahi", "Khulna", "Barisal", "Sylhet", "Rangpur", "Mymensingh"];
         let totalCount = 0;
         divisions.forEach((division) => {
           totalCount += upazilaNamesOfDivision(division).length;
         });
-        expect(totalCount).toBe(498);
+        expect(totalCount).toBe(496);
       });
     });
   });

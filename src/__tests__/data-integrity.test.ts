@@ -7,6 +7,7 @@ import {
   allThana,
   allThanaNames,
   thanasOf,
+  thanaNamesOf,
   isThana,
   isUpazila,
   getThana,
@@ -74,8 +75,8 @@ describe("Data Integrity", () => {
   });
 
   describe("Upazila counts", () => {
-    it("should have exactly 498 upazilas", () => {
-      expect(allUpazila()).toHaveLength(498);
+    it("should have exactly 496 upazilas", () => {
+      expect(allUpazila()).toHaveLength(496);
     });
 
     it("every district should have at least one upazila", () => {
@@ -88,9 +89,21 @@ describe("Data Integrity", () => {
   });
 
   describe("Thana counts", () => {
-    it("should have 26 metropolitan thanas", () => {
+    it("should have 28 thanas", () => {
       const thanas = allThana();
-      expect(thanas.length).toBe(26);
+      expect(thanas.length).toBe(28);
+    });
+
+    it("Gazipur and Narayanganj should have 1 thana each", () => {
+      expect(thanaNamesOf("Gazipur")).toEqual(["Tongi"]);
+      expect(thanaNamesOf("Narayanganj")).toEqual(["Siddirgonj"]);
+    });
+
+    it("Tongi and Siddirgonj should be thanas, not upazilas", () => {
+      expect(isThana("Tongi")).toBe(true);
+      expect(isThana("Siddirgonj")).toBe(true);
+      expect(isUpazila("Tongi")).toBe(false);
+      expect(isUpazila("Siddirgonj")).toBe(false);
     });
 
     it("Dhaka should have 15 thanas", () => {
@@ -217,7 +230,7 @@ describe("Data Integrity", () => {
     });
 
     it("all thanas should have a non-empty thanaBn", () => {
-      expect(thanaData).toHaveLength(26);
+      expect(thanaData).toHaveLength(28);
       thanaData.forEach((thana) => {
         expect(typeof thana.thanaBn).toBe("string");
         expect(thana.thanaBn.trim().length).toBeGreaterThan(0);
@@ -390,7 +403,7 @@ describe("Data Integrity", () => {
       });
     });
 
-    it("should leave only the three source-less package rows without geo fields", () => {
+    it("should leave only the source-less Mokamtola row without geo fields", () => {
       const sourceLess = geoData.upazilas
         .filter((row) => !hasGeo(row))
         .map((row) => ({ district: row.district, upazila: row.upazila }))
@@ -401,8 +414,6 @@ describe("Data Integrity", () => {
       expect(sourceLess).toEqual(
         [
           { district: "Bogra", upazila: "Mokamtola" },
-          { district: "Gazipur", upazila: "Tongi" },
-          { district: "Narayanganj", upazila: "Siddirgonj" },
         ].sort((a, b) =>
           `${a.district}|${a.upazila}`.localeCompare(`${b.district}|${b.upazila}`)
         )

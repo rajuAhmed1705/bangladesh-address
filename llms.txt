@@ -1,13 +1,13 @@
 # @bangladeshi/bangladesh-address
 
-> Divisions, districts, upazilas and metropolitan thanas of Bangladesh as a typed npm package with zero dependencies. Use it for address forms, cascading dropdowns, validating location names and reverse lookups. The same data ships as MySQL, PostgreSQL, SQLite and MongoDB dumps and as plain JSON.
+> Divisions, districts, upazilas and thanas of Bangladesh as a typed npm package with zero dependencies. Use it for address forms, cascading dropdowns, validating location names and reverse lookups. The same data ships as MySQL, PostgreSQL, SQLite and MongoDB dumps and as plain JSON.
 
 - Install: `npm install @bangladeshi/bangladesh-address`
 - The package name is scoped. Import from `@bangladeshi/bangladesh-address`.
 - Works with `require`, `import` and TypeScript. Type definitions are bundled.
 - All functions are synchronous. The data is bundled; nothing is fetched at runtime.
-- Coverage: 8 divisions, 64 districts, 498 upazilas, 26 metropolitan thanas (Dhaka, Chattogram, Khulna, Rajshahi). No unions, postcodes or Bengali names yet.
-- Hierarchy: division > district > upazila. Thanas are metropolitan police areas inside a district, listed separately from upazilas.
+- Coverage: 8 divisions, 64 districts, 496 upazilas, 28 thanas (the metropolitan thanas of Dhaka, Chattogram, Khulna and Rajshahi, plus Tongi in Gazipur and Siddirgonj in Narayanganj). No unions, postcodes or Bengali names yet.
+- Hierarchy: division > district > upazila. Thanas are police station areas inside a district, listed separately from upazilas.
 
 ## Rules that prevent wrong code
 
@@ -16,7 +16,7 @@
 - District and division inputs also accept `Barishal`, `Bogura`, `Cumilla`, `Jashore`, `Chittagong` and other variants listed in the exported `districtAliases` and `divisionAliases`. Upazila and thana names have no aliases.
 - Compare against returned values, not against your own spelling: `upazilasOf("Cumilla")[0].district` is `"Comilla"`.
 - Upazila names are not unique across districts (for example `Kaliganj` is in four districts and `Nawabganj` in two). Pass the district as the second argument to `getUpazila`, `isUpazila`, `getThana` and `isThana` when it is known.
-- Most districts have no metropolitan thanas; `thanasOf(district)` returns `[]` for them.
+- Most districts have no thanas; `thanasOf(district)` returns `[]` for them.
 
 ## Cascading dropdown
 
@@ -25,7 +25,7 @@ import { allDivision, districtsOf, upazilaNamesOf, thanaNamesOf } from '@banglad
 
 allDivision()              // ['Barisal', 'Chattogram', 'Dhaka', 'Mymensingh', 'Khulna', 'Rajshahi', 'Rangpur', 'Sylhet']
 districtsOf('Dhaka')       // ['Dhaka', 'Faridpur', 'Gazipur', ...] 13 districts
-upazilaNamesOf('Gazipur')  // ['Gazipur Sadar-Joydebpur', 'Kaliakior', 'Kapasia', 'Sripur', 'Kaliganj', 'Tongi']
+upazilaNamesOf('Gazipur')  // ['Gazipur Sadar-Joydebpur', 'Kaliakior', 'Kapasia', 'Sripur', 'Kaliganj']
 thanaNamesOf('Dhaka')      // ['Kotwali', 'Mohammadpur', 'Lalbagh', ...] 15 thanas
 ```
 
@@ -49,7 +49,7 @@ Districts:
 
 Upazilas:
 
-- `allUpazila(): string[]` - 498 entries, one per upazila; some names repeat because they exist in more than one district
+- `allUpazila(): string[]` - 496 entries, one per upazila; some names repeat because they exist in more than one district
 - `upazilasOf(district: string): Upazila[]`
 - `upazilaNamesOf(district: string): string[]`
 - `upazilasOfDivision(division: string): Upazila[]`
@@ -60,7 +60,7 @@ Upazilas:
 
 Thanas:
 
-- `allThana(): Thana[]` - the 26 thana records
+- `allThana(): Thana[]` - the 28 thana records
 - `allThanaNames(): string[]`
 - `thanasOf(district: string): Thana[]`
 - `thanaNamesOf(district: string): string[]`

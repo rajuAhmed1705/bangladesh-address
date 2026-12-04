@@ -865,11 +865,6 @@
         "division": "Dhaka"
     },
     {
-        "upazila": "Tongi",
-        "district": "Gazipur",
-        "division": "Dhaka"
-    },
-    {
         "upazila": "Gopalganj Sadar",
         "district": "Gopalganj",
         "division": "Dhaka"
@@ -1191,11 +1186,6 @@
     },
     {
         "upazila": "Rupganj",
-        "district": "Narayanganj",
-        "division": "Dhaka"
-    },
-    {
-        "upazila": "Siddirgonj",
         "district": "Narayanganj",
         "division": "Dhaka"
     },
