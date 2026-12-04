@@ -253,61 +253,73 @@
     },
     {
         "upazila": "Bandarban Sadar",
+        "upazilaBn": "বান্দরবান সদর",
         "district": "Bandarban",
         "division": "Chattogram"
     },
     {
         "upazila": "Thanchi",
+        "upazilaBn": "থানচি",
         "district": "Bandarban",
         "division": "Chattogram"
     },
     {
         "upazila": "Lama",
+        "upazilaBn": "লামা",
         "district": "Bandarban",
         "division": "Chattogram"
     },
     {
         "upazila": "Naikhongchhari",
+        "upazilaBn": "নাইক্ষ্যংছড়ি",
         "district": "Bandarban",
         "division": "Chattogram"
     },
     {
         "upazila": "Ali kadam",
+        "upazilaBn": "আলীকদম",
         "district": "Bandarban",
         "division": "Chattogram"
     },
     {
         "upazila": "Rowangchhari",
+        "upazilaBn": "রোয়াংছড়ি",
         "district": "Bandarban",
         "division": "Chattogram"
     },
     {
         "upazila": "Ruma",
+        "upazilaBn": "রুমা",
         "district": "Bandarban",
         "division": "Chattogram"
     },
     {
         "upazila": "Brahmanbaria Sadar",
+        "upazilaBn": "ব্রাহ্মণবাড়িয়া সদর",
         "district": "Brahmanbaria",
         "division": "Chattogram"
     },
     {
         "upazila": "Ashuganj",
+        "upazilaBn": "আশুগঞ্জ",
         "district": "Brahmanbaria",
         "division": "Chattogram"
     },
     {
         "upazila": "Nasirnagar",
+        "upazilaBn": "নাসিরনগর",
         "district": "Brahmanbaria",
         "division": "Chattogram"
     },
     {
         "upazila": "Nabinagar",
+        "upazilaBn": "নবীনগর",
         "district": "Brahmanbaria",
         "division": "Chattogram"
     },
     {
         "upazila": "Sarail",
+        "upazilaBn": "সরাইল",
         "district": "Brahmanbaria",
         "division": "Chattogram"
     },
@@ -318,131 +330,157 @@
     },
     {
         "upazila": "Kasba",
+        "upazilaBn": "কসবা",
         "district": "Brahmanbaria",
         "division": "Chattogram"
     },
     {
         "upazila": "Akhaura",
+        "upazilaBn": "আখাউড়া",
         "district": "Brahmanbaria",
         "division": "Chattogram"
     },
     {
         "upazila": "Bancharampur",
+        "upazilaBn": "বাঞ্ছারামপুর",
         "district": "Brahmanbaria",
         "division": "Chattogram"
     },
     {
         "upazila": "Bijoynagar",
+        "upazilaBn": "বিজয়নগর",
         "district": "Brahmanbaria",
         "division": "Chattogram"
     },
     {
         "upazila": "Chandpur Sadar",
+        "upazilaBn": "চাঁদপুর সদর",
         "district": "Chandpur",
         "division": "Chattogram"
     },
     {
         "upazila": "Faridganj",
+        "upazilaBn": "ফরিদগঞ্জ",
         "district": "Chandpur",
         "division": "Chattogram"
     },
     {
         "upazila": "Haimchar",
+        "upazilaBn": "হাইমচর",
         "district": "Chandpur",
         "division": "Chattogram"
     },
     {
         "upazila": "Haziganj",
+        "upazilaBn": "হাজীগঞ্জ",
         "district": "Chandpur",
         "division": "Chattogram"
     },
     {
         "upazila": "Kachua",
+        "upazilaBn": "কচুয়া",
         "district": "Chandpur",
         "division": "Chattogram"
     },
     {
         "upazila": "Matlab Uttar",
+        "upazilaBn": "মতলব উত্তর",
         "district": "Chandpur",
         "division": "Chattogram"
     },
     {
         "upazila": "Matlab Dakkhin",
+        "upazilaBn": "মতলব দক্ষিণ",
         "district": "Chandpur",
         "division": "Chattogram"
     },
     {
         "upazila": "Shahrasti",
+        "upazilaBn": "শাহরাস্তি",
         "district": "Chandpur",
         "division": "Chattogram"
     },
     {
         "upazila": "Anwara",
+        "upazilaBn": "আনোয়ারা",
         "district": "Chattogram",
         "division": "Chattogram"
     },
     {
         "upazila": "Banshkhali",
+        "upazilaBn": "বাঁশখালী",
         "district": "Chattogram",
         "division": "Chattogram"
     },
     {
         "upazila": "Boalkhali",
+        "upazilaBn": "বোয়ালখালী",
         "district": "Chattogram",
         "division": "Chattogram"
     },
     {
         "upazila": "Chandanaish",
+        "upazilaBn": "চন্দনাইশ",
         "district": "Chattogram",
         "division": "Chattogram"
     },
     {
         "upazila": "Fatikchhari",
+        "upazilaBn": "ফটিকছড়ি",
         "district": "Chattogram",
         "division": "Chattogram"
     },
     {
         "upazila": "Hathazari",
+        "upazilaBn": "হাটহাজারী",
         "district": "Chattogram",
         "division": "Chattogram"
     },
     {
         "upazila": "Lohagara",
+        "upazilaBn": "লোহাগাড়া",
         "district": "Chattogram",
         "division": "Chattogram"
     },
     {
         "upazila": "Mirsharai",
+        "upazilaBn": "মীরসরাই",
         "district": "Chattogram",
         "division": "Chattogram"
     },
     {
         "upazila": "Patiya",
+        "upazilaBn": "পটিয়া",
         "district": "Chattogram",
         "division": "Chattogram"
     },
     {
         "upazila": "Rangunia",
+        "upazilaBn": "রাঙ্গুনিয়া",
         "district": "Chattogram",
         "division": "Chattogram"
     },
     {
         "upazila": "Raozan",
+        "upazilaBn": "রাউজান",
         "district": "Chattogram",
         "division": "Chattogram"
     },
     {
         "upazila": "Sandwip",
+        "upazilaBn": "সন্দ্বীপ",
         "district": "Chattogram",
         "division": "Chattogram"
     },
     {
         "upazila": "Satkania",
+        "upazilaBn": "সাতকানিয়া",
         "district": "Chattogram",
         "division": "Chattogram"
     },
     {
         "upazila": "Sitakunda",
+        "upazilaBn": "সীতাকুন্ড",
         "district": "Chattogram",
         "division": "Chattogram"
     },
@@ -454,81 +492,97 @@
     },
     {
         "upazila": "Barura",
+        "upazilaBn": "বরুড়া",
         "district": "Comilla",
         "division": "Chattogram"
     },
     {
         "upazila": "Brahmanpara",
+        "upazilaBn": "ব্রাহ্মণপাড়া",
         "district": "Comilla",
         "division": "Chattogram"
     },
     {
         "upazila": "Burichong",
+        "upazilaBn": "বুড়িচং",
         "district": "Comilla",
         "division": "Chattogram"
     },
     {
         "upazila": "Chandina",
+        "upazilaBn": "চান্দিনা",
         "district": "Comilla",
         "division": "Chattogram"
     },
     {
         "upazila": "Chauddagram",
+        "upazilaBn": "চৌদ্দগ্রাম",
         "district": "Comilla",
         "division": "Chattogram"
     },
     {
         "upazila": "Daudkandi",
+        "upazilaBn": "দাউদকান্দি",
         "district": "Comilla",
         "division": "Chattogram"
     },
     {
         "upazila": "Debidwar",
+        "upazilaBn": "দেবিদ্বার",
         "district": "Comilla",
         "division": "Chattogram"
     },
     {
         "upazila": "Homna",
+        "upazilaBn": "হোমনা",
         "district": "Comilla",
         "division": "Chattogram"
     },
     {
         "upazila": "Comilla Sadar",
+        "upazilaBn": "আদর্শ সদর",
         "district": "Comilla",
         "division": "Chattogram"
     },
     {
         "upazila": "Laksam",
+        "upazilaBn": "লাকসাম",
         "district": "Comilla",
         "division": "Chattogram"
     },
     {
         "upazila": "Monohorgonj",
+        "upazilaBn": "মনোহরগঞ্জ",
         "district": "Comilla",
         "division": "Chattogram"
     },
     {
         "upazila": "Meghna",
+        "upazilaBn": "মেঘনা",
         "district": "Comilla",
         "division": "Chattogram"
     },
     {
         "upazila": "Muradnagar",
+        "upazilaBn": "মুরাদনগর",
         "district": "Comilla",
         "division": "Chattogram"
     },
     {
         "upazila": "Nangalkot",
+        "upazilaBn": "নাঙ্গলকোট",
         "district": "Comilla",
         "division": "Chattogram"
     },
     {
         "upazila": "Comilla Sadar South",
+        "upazilaBn": "সদর দক্ষিণ",
         "district": "Comilla",
         "division": "Chattogram"
     },
     {
         "upazila": "Titas",
+        "upazilaBn": "তিতাস",
         "district": "Comilla",
         "division": "Chattogram"
     },
@@ -540,111 +594,133 @@
     },
     {
         "upazila": "Chakaria",
+        "upazilaBn": "চকরিয়া",
         "district": "Cox's Bazar",
         "division": "Chattogram"
     },
     {
         "upazila": "Cox's Bazar Sadar",
+        "upazilaBn": "কক্সবাজার সদর",
         "district": "Cox's Bazar",
         "division": "Chattogram"
     },
     {
         "upazila": "Kutubdia",
+        "upazilaBn": "কুতুবদিয়া",
         "district": "Cox's Bazar",
         "division": "Chattogram"
     },
     {
         "upazila": "Maheshkhali",
+        "upazilaBn": "মহেশখালী",
         "district": "Cox's Bazar",
         "division": "Chattogram"
     },
     {
         "upazila": "Ramu",
+        "upazilaBn": "রামু",
         "district": "Cox's Bazar",
         "division": "Chattogram"
     },
     {
         "upazila": "Teknaf",
+        "upazilaBn": "টেকনাফ",
         "district": "Cox's Bazar",
         "division": "Chattogram"
     },
     {
         "upazila": "Ukhia",
+        "upazilaBn": "উখিয়া",
         "district": "Cox's Bazar",
         "division": "Chattogram"
     },
     {
         "upazila": "Pekua",
+        "upazilaBn": "পেকুয়া",
         "district": "Cox's Bazar",
         "division": "Chattogram"
     },
     {
         "upazila": "Feni Sadar",
+        "upazilaBn": "ফেনী সদর",
         "district": "Feni",
         "division": "Chattogram"
     },
     {
         "upazila": "Chagalnaiya",
+        "upazilaBn": "ছাগলনাইয়া",
         "district": "Feni",
         "division": "Chattogram"
     },
     {
         "upazila": "Daganbhyan",
+        "upazilaBn": "দাগনভূঞা",
         "district": "Feni",
         "division": "Chattogram"
     },
     {
         "upazila": "Parshuram",
+        "upazilaBn": "পরশুরাম",
         "district": "Feni",
         "division": "Chattogram"
     },
     {
         "upazila": "Fhulgazi",
+        "upazilaBn": "ফুলগাজী",
         "district": "Feni",
         "division": "Chattogram"
     },
     {
         "upazila": "Sonagazi",
+        "upazilaBn": "সোনাগাজী",
         "district": "Feni",
         "division": "Chattogram"
     },
     {
         "upazila": "Dighinala",
+        "upazilaBn": "দীঘিনালা",
         "district": "Khagrachari",
         "division": "Chattogram"
     },
     {
         "upazila": "Khagrachhari",
+        "upazilaBn": "খাগড়াছড়ি সদর",
         "district": "Khagrachari",
         "division": "Chattogram"
     },
     {
         "upazila": "Lakshmichhari",
+        "upazilaBn": "লক্ষীছড়ি",
         "district": "Khagrachari",
         "division": "Chattogram"
     },
     {
         "upazila": "Mahalchhari",
+        "upazilaBn": "মহালছড়ি",
         "district": "Khagrachari",
         "division": "Chattogram"
     },
     {
         "upazila": "Manikchhari",
+        "upazilaBn": "মানিকছড়ি",
         "district": "Khagrachari",
         "division": "Chattogram"
     },
     {
         "upazila": "Matiranga",
+        "upazilaBn": "মাটিরাঙ্গা",
         "district": "Khagrachari",
         "division": "Chattogram"
     },
     {
         "upazila": "Panchhari",
+        "upazilaBn": "পানছড়ি",
         "district": "Khagrachari",
         "division": "Chattogram"
     },
     {
         "upazila": "Ramgarh",
+        "upazilaBn": "রামগড়",
         "district": "Khagrachari",
         "division": "Chattogram"
     },
@@ -656,121 +732,145 @@
     },
     {
         "upazila": "Lakshmipur Sadar",
+        "upazilaBn": "লক্ষ্মীপুর সদর",
         "district": "Lakshmipur",
         "division": "Chattogram"
     },
     {
         "upazila": "Raipur",
+        "upazilaBn": "রায়পুর",
         "district": "Lakshmipur",
         "division": "Chattogram"
     },
     {
         "upazila": "Ramganj",
+        "upazilaBn": "রামগঞ্জ",
         "district": "Lakshmipur",
         "division": "Chattogram"
     },
     {
         "upazila": "Ramgati",
+        "upazilaBn": "রামগতি",
         "district": "Lakshmipur",
         "division": "Chattogram"
     },
     {
         "upazila": "Komol Nagar",
+        "upazilaBn": "কমলনগর",
         "district": "Lakshmipur",
         "division": "Chattogram"
     },
     {
         "upazila": "Noakhali Sadar",
+        "upazilaBn": "নোয়াখালী সদর",
         "district": "Noakhali",
         "division": "Chattogram"
     },
     {
         "upazila": "Begumganj",
+        "upazilaBn": "বেগমগঞ্জ",
         "district": "Noakhali",
         "division": "Chattogram"
     },
     {
         "upazila": "Chatkhil",
+        "upazilaBn": "চাটখিল",
         "district": "Noakhali",
         "division": "Chattogram"
     },
     {
         "upazila": "Companyganj",
+        "upazilaBn": "কোম্পানীগঞ্জ",
         "district": "Noakhali",
         "division": "Chattogram"
     },
     {
         "upazila": "Shenbag",
+        "upazilaBn": "সেনবাগ",
         "district": "Noakhali",
         "division": "Chattogram"
     },
     {
         "upazila": "Hatia",
+        "upazilaBn": "হাতিয়া",
         "district": "Noakhali",
         "division": "Chattogram"
     },
     {
         "upazila": "Kobirhat",
+        "upazilaBn": "কবিরহাট",
         "district": "Noakhali",
         "division": "Chattogram"
     },
     {
         "upazila": "Sonaimuri",
+        "upazilaBn": "সোনাইমুড়ী",
         "district": "Noakhali",
         "division": "Chattogram"
     },
     {
         "upazila": "Suborno Char",
+        "upazilaBn": "সুবর্ণচর",
         "district": "Noakhali",
         "division": "Chattogram"
     },
     {
         "upazila": "Rangamati Sadar",
+        "upazilaBn": "রাঙ্গামাটি সদর",
         "district": "Rangamati",
         "division": "Chattogram"
     },
     {
         "upazila": "Belaichhari",
+        "upazilaBn": "বিলাইছড়ি",
         "district": "Rangamati",
         "division": "Chattogram"
     },
     {
         "upazila": "Bagaichhari",
+        "upazilaBn": "বাঘাইছড়ি",
         "district": "Rangamati",
         "division": "Chattogram"
     },
     {
         "upazila": "Barkal",
+        "upazilaBn": "বরকল",
         "district": "Rangamati",
         "division": "Chattogram"
     },
     {
         "upazila": "Juraichhari",
+        "upazilaBn": "জুরাছড়ি",
         "district": "Rangamati",
         "division": "Chattogram"
     },
     {
         "upazila": "Rajasthali",
+        "upazilaBn": "রাজস্থলী",
         "district": "Rangamati",
         "division": "Chattogram"
     },
     {
         "upazila": "Kaptai",
+        "upazilaBn": "কাপ্তাই",
         "district": "Rangamati",
         "division": "Chattogram"
     },
     {
         "upazila": "Langadu",
+        "upazilaBn": "লংগদু",
         "district": "Rangamati",
         "division": "Chattogram"
     },
     {
         "upazila": "Nannerchar",
+        "upazilaBn": "নানিয়ারচর",
         "district": "Rangamati",
         "division": "Chattogram"
     },
     {
         "upazila": "Kaukhali",
+        "upazilaBn": "কাউখালী",
         "district": "Rangamati",
         "division": "Chattogram"
     },
@@ -2739,6 +2839,7 @@
     },
     {
         "upazila": "Eidgaon",
+        "upazilaBn": "ঈদগাঁও",
         "district": "Cox's Bazar",
         "division": "Chattogram"
     },
