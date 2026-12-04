@@ -933,11 +933,6 @@
       "lng": 91.11324
     },
     {
-      "upazila": "Shahbazpur Town",
-      "district": "Brahmanbaria",
-      "division": "Chattogram"
-    },
-    {
       "upazila": "Kasba",
       "district": "Brahmanbaria",
       "division": "Chattogram",
@@ -1818,11 +1813,6 @@
       "lng": 90.55523
     },
     {
-      "upazila": "Tongi",
-      "district": "Gazipur",
-      "division": "Dhaka"
-    },
-    {
       "upazila": "Gopalganj Sadar",
       "district": "Gopalganj",
       "division": "Dhaka",
@@ -1917,11 +1907,6 @@
       "bbsCode": "BD45390085",
       "lat": 24.72155,
       "lng": 89.83061
-    },
-    {
-      "upazila": "Narundi Police I.C",
-      "district": "Jamalpur",
-      "division": "Mymensingh"
     },
     {
       "upazila": "Astagram",
@@ -2314,11 +2299,6 @@
       "bbsCode": "BD30670068",
       "lat": 23.81243,
       "lng": 90.54003
-    },
-    {
-      "upazila": "Siddirgonj",
-      "district": "Narayanganj",
-      "division": "Dhaka"
     },
     {
       "upazila": "Belabo",

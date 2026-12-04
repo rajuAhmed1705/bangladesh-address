@@ -7,6 +7,7 @@ import {
   allThana,
   allThanaNames,
   thanasOf,
+  thanaNamesOf,
   isThana,
   isUpazila,
   getThana,
@@ -74,8 +75,8 @@ describe("Data Integrity", () => {
   });
 
   describe("Upazila counts", () => {
-    it("should have exactly 500 upazilas", () => {
-      expect(allUpazila()).toHaveLength(500);
+    it("should have exactly 496 upazilas", () => {
+      expect(allUpazila()).toHaveLength(496);
     });
 
     it("every district should have at least one upazila", () => {
@@ -88,9 +89,23 @@ describe("Data Integrity", () => {
   });
 
   describe("Thana counts", () => {
-    it("should have 26 metropolitan thanas", () => {
+    it("should have 29 thanas", () => {
       const thanas = allThana();
-      expect(thanas.length).toBe(26);
+      expect(thanas.length).toBe(29);
+    });
+
+    it("Gazipur should have 2 thanas and Narayanganj 1", () => {
+      expect(thanaNamesOf("Gazipur")).toEqual(["Tongi East", "Tongi West"]);
+      expect(thanaNamesOf("Narayanganj")).toEqual(["Siddirgonj"]);
+    });
+
+    it("Tongi East, Tongi West and Siddirgonj should be thanas, not upazilas", () => {
+      expect(isThana("Tongi East")).toBe(true);
+      expect(isThana("Tongi West")).toBe(true);
+      expect(isThana("Tongi")).toBe(false);
+      expect(isThana("Siddirgonj")).toBe(true);
+      expect(isUpazila("Tongi")).toBe(false);
+      expect(isUpazila("Siddirgonj")).toBe(false);
     });
 
     it("Dhaka should have 15 thanas", () => {
@@ -217,7 +232,7 @@ describe("Data Integrity", () => {
     });
 
     it("all thanas should have a non-empty thanaBn", () => {
-      expect(thanaData).toHaveLength(26);
+      expect(thanaData).toHaveLength(29);
       thanaData.forEach((thana) => {
         expect(typeof thana.thanaBn).toBe("string");
         expect(thana.thanaBn.trim().length).toBeGreaterThan(0);
@@ -390,7 +405,7 @@ describe("Data Integrity", () => {
       });
     });
 
-    it("should leave only the five source-less package rows without geo fields", () => {
+    it("should leave only the source-less Mokamtola row without geo fields", () => {
       const sourceLess = geoData.upazilas
         .filter((row) => !hasGeo(row))
         .map((row) => ({ district: row.district, upazila: row.upazila }))
@@ -401,10 +416,6 @@ describe("Data Integrity", () => {
       expect(sourceLess).toEqual(
         [
           { district: "Bogra", upazila: "Mokamtola" },
-          { district: "Brahmanbaria", upazila: "Shahbazpur Town" },
-          { district: "Gazipur", upazila: "Tongi" },
-          { district: "Jamalpur", upazila: "Narundi Police I.C" },
-          { district: "Narayanganj", upazila: "Siddirgonj" },
         ].sort((a, b) =>
           `${a.district}|${a.upazila}`.localeCompare(`${b.district}|${b.upazila}`)
         )

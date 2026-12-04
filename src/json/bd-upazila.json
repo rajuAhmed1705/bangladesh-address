@@ -324,11 +324,6 @@
         "division": "Chattogram"
     },
     {
-        "upazila": "Shahbazpur Town",
-        "district": "Brahmanbaria",
-        "division": "Chattogram"
-    },
-    {
         "upazila": "Kasba",
         "upazilaBn": "কসবা",
         "district": "Brahmanbaria",
@@ -970,11 +965,6 @@
         "division": "Dhaka"
     },
     {
-        "upazila": "Tongi",
-        "district": "Gazipur",
-        "division": "Dhaka"
-    },
-    {
         "upazila": "Gopalganj Sadar",
         "district": "Gopalganj",
         "division": "Dhaka"
@@ -1038,12 +1028,6 @@
     {
         "upazila": "Sarishabari",
         "upazilaBn": "সরিষাবাড়ী",
-        "district": "Jamalpur",
-        "division": "Mymensingh"
-    },
-    {
-        "upazila": "Narundi Police I.C",
-        "upazilaBn": "নরুন্দি পুলিশ তদন্ত কেন্দ্র",
         "district": "Jamalpur",
         "division": "Mymensingh"
     },
@@ -1302,11 +1286,6 @@
     },
     {
         "upazila": "Rupganj",
-        "district": "Narayanganj",
-        "division": "Dhaka"
-    },
-    {
-        "upazila": "Siddirgonj",
         "district": "Narayanganj",
         "division": "Dhaka"
     },
