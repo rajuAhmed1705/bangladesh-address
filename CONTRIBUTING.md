@@ -84,6 +84,8 @@ When adding or updating location data:
 3. Add tests to verify data integrity
 4. Update data counts in README.md if needed
 
+You do not need to regenerate the database dumps in `db/`. They are regenerated with `npm run generate:db` before each release.
+
 ### Data Format Examples
 
 **Upazila** (in `bd-upazila.json`):

@@ -25,7 +25,8 @@
   "main": "./build/index.js",
   "types": "./build/index.d.ts",
   "files": [
-    "build/**/*"
+    "build/**/*",
+    "!build/__tests__"
   ],
   "scripts": {
     "clean": "del-cli ./build/*",

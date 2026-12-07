@@ -34,7 +34,8 @@ Bengali names for every location, a new `suggest()` search, more data files, and
 
 ### Changed
 - Upazila and thana objects now carry the Bengali field. For example `getUpazila("Savar")` returns `{ upazila: "Savar", upazilaBn: "সাভার", district: "Dhaka", division: "Dhaka" }`. Code that compares whole objects needs the new field.
-- The package is larger because of the new data files: about 600 kB unpacked (160 kB before) and about 70 kB to download.
+- The package is larger because of the new data files: about 530 kB unpacked (160 kB before) and about 60 kB to download.
+- The compiled test files are no longer part of the package.
 - README, `llms.txt` and the database README describe the Bengali fields, `suggest()` and the new data files.
 
 ### Thanks
