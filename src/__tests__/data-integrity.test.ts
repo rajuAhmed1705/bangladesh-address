@@ -231,6 +231,20 @@ describe("Data Integrity", () => {
       });
     });
 
+    it("all upazilas should have an upazilaBn made of Bengali letters and single spaces", () => {
+      const bengaliName = /^[ঀ-৿]+( [ঀ-৿]+)*$/;
+      const rows = upazilaData as { upazila: string; district: string; upazilaBn?: string }[];
+      const invalid = rows
+        .filter(
+          (u) =>
+            typeof u.upazilaBn !== "string" ||
+            !bengaliName.test(u.upazilaBn) ||
+            u.upazilaBn !== u.upazilaBn.normalize("NFC")
+        )
+        .map((u) => `${u.upazila} (${u.district})`);
+      expect(invalid).toEqual([]);
+    });
+
     it("all thanas should have a non-empty thanaBn", () => {
       expect(thanaData).toHaveLength(29);
       thanaData.forEach((thana) => {
