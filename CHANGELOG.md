@@ -5,6 +5,41 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.0] - 2026-12-08
+
+Bengali names for every location, a new `suggest()` search, more data files, and a cleaned-up upazila list. See the [migration guide](docs/MIGRATION.md) if you upgrade from 2.x.
+
+### Breaking Changes
+- **Four records are no longer in the upazila list**, because they are not upazilas ([#48](https://github.com/rajuAhmed1705/bangladesh-address/issues/48)):
+  - `Tongi` (Gazipur) is now two thanas, `Tongi East` and `Tongi West`.
+  - `Siddirgonj` (Narayanganj) is now a thana.
+  - `Shahbazpur Town` (Brahmanbaria) and `Narundi Police I.C` (Jamalpur) are removed.
+- For these names `isUpazila()` now returns `false`, `getUpazila()` and `getDistrictOfUpazila()` return `undefined`, and `upazilasOf()`, `upazilaNamesOf()`, `allUpazila()` and `upazilaData` no longer include them. Use `thanasOf("Gazipur")` and `thanasOf("Narayanganj")` for the three thanas.
+- **Thanas are no longer only metropolitan thanas.** There are 29 now (26 before). Gazipur has 2 and Narayanganj has 1.
+- **Database dumps:** most upazila `id` values changed, because rows were added and removed. Division, district and existing thana ids are the same. If you store these ids, match on district and name after updating.
+
+### Added
+- **Bengali names for every location** ([#17](https://github.com/rajuAhmed1705/bangladesh-address/issues/17)): `upazilaBn` on all 496 upazilas and `thanaBn` on all 29 thanas, plus `nameBn` for the 8 divisions and 64 districts in the new `bd-division.json` and `bd-district.json`. The spellings come from the Bangladesh National Portal and the government portals of the districts, upazilas and police units.
+- `allDivisionBn()`, `allDistrictsBn()` and `districtsOfBn(division)`: the Bengali names, in the same order as `allDivision()`, `allDistricts()` and `districtsOf()`.
+- **`suggest(query, options?)`**: one search for English and Bengali names, with spelling aliases, sound-alike matching and typo tolerance. Each result has a score, the full path and a ready label in both languages. Options: `within`, `types`, `limit` ([#55](https://github.com/rajuAhmed1705/bangladesh-address/issues/55)).
+- **Five upazilas added:** Naldanga (Natore), Mokamtola (Bogra), Karnaphuli (Chattogram), Lalmai (Comilla) and Guimara (Khagrachari) ([#45](https://github.com/rajuAhmed1705/bangladesh-address/issues/45), [#46](https://github.com/rajuAhmed1705/bangladesh-address/issues/46)). With the four removed records, the total goes from 495 to 496.
+- **New data files.** These are JSON files in `build/json/`, without functions yet. Sources and licences are in the README.
+  - `bd-city-corporation.json`: the 12 city corporations with their BBS codes ([#36](https://github.com/rajuAhmed1705/bangladesh-address/issues/36)).
+  - `bd-geo.json`: BBS geocode and centre coordinates for the 8 divisions, 64 districts and 495 of the 496 upazilas ([#35](https://github.com/rajuAhmed1705/bangladesh-address/issues/35)). Mokamtola has no code in the source yet.
+  - `bd-population.json`: 2022 population (total, female, male) for divisions and districts ([#60](https://github.com/rajuAhmed1705/bangladesh-address/issues/60)).
+  - `bd-postal.json`: 1,349 postal codes with post office, postal thana, district and division ([#34](https://github.com/rajuAhmed1705/bangladesh-address/issues/34)).
+- Types: `Division`, `District`, `LocalizedName`, `SuggestResult`, `SuggestOptions`, `SuggestPath` and `SuggestUnitType`. `Upazila` has an optional `upazilaBn` and `Thana` an optional `thanaBn`.
+- **Database dumps:** `name_bn` is now filled for every division, district, upazila and thana in the MySQL, PostgreSQL, SQLite and MongoDB dumps.
+- A runnable React example with cascading dropdowns in `examples/react-dropdown/` ([#29](https://github.com/rajuAhmed1705/bangladesh-address/issues/29)).
+
+### Changed
+- Upazila and thana objects now carry the Bengali field. For example `getUpazila("Savar")` returns `{ upazila: "Savar", upazilaBn: "সাভার", district: "Dhaka", division: "Dhaka" }`. Code that compares whole objects needs the new field.
+- The package is larger because of the new data files: about 600 kB unpacked (160 kB before) and about 70 kB to download.
+- README, `llms.txt` and the database README describe the Bengali fields, `suggest()` and the new data files.
+
+### Thanks
+This release is mostly the work of contributors: @intelQong, @infi9itea, @sh-bd, @code-with-nazmul, @attilayener, @Sakibpedia and @farhan-t-dev.
+
 ## [2.2.0] - 2026-11-24
 
 ### Added
