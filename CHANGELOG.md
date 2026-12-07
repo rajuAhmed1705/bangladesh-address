@@ -14,9 +14,9 @@ Bengali names for every location, a new `suggest()` search, more data files, and
   - `Tongi` (Gazipur) is now two thanas, `Tongi East` and `Tongi West`.
   - `Siddirgonj` (Narayanganj) is now a thana.
   - `Shahbazpur Town` (Brahmanbaria) and `Narundi Police I.C` (Jamalpur) are removed.
-- For these names `isUpazila()` now returns `false`, `getUpazila()` and `getDistrictOfUpazila()` return `undefined`, and `upazilasOf()`, `upazilaNamesOf()`, `allUpazila()` and `upazilaData` no longer include them. Use `thanasOf("Gazipur")` and `thanasOf("Narayanganj")` for the three thanas.
+- For these names `isUpazila()` now returns `false`, `getUpazila()` and `getDistrictOfUpazila()` return `undefined`, and `upazilaData` and every function that lists upazilas no longer include them (`upazilasOf()`, `upazilaNamesOf()`, `allUpazila()`, `upazilasOfDivision()`, `upazilaNamesOfDivision()`, `divisionalDataOf()`, `getDivision()`). `searchLocations()` now returns Tongi East, Tongi West and Siddirgonj with type `"thana"`. Use `thanasOf("Gazipur")` and `thanasOf("Narayanganj")` for the three thanas.
 - **Thanas are no longer only metropolitan thanas.** There are 29 now (26 before). Gazipur has 2 and Narayanganj has 1.
-- **Database dumps:** most upazila `id` values changed, because rows were added and removed. Division, district and existing thana ids are the same. If you store these ids, match on district and name after updating.
+- **Database dumps:** most upazila `id` values changed, because rows were added and removed. Division, district and existing thana ids are the same. If your own tables store these ids, read the [database section of the migration guide](docs/MIGRATION.md#3-database-dumps) before you import the new dump: importing it over the old one makes saved ids point to other upazilas.
 
 ### Added
 - **Bengali names for every location** ([#17](https://github.com/rajuAhmed1705/bangladesh-address/issues/17)): `upazilaBn` on all 496 upazilas and `thanaBn` on all 29 thanas, plus `nameBn` for the 8 divisions and 64 districts in the new `bd-division.json` and `bd-district.json`. The spellings come from the Bangladesh National Portal and the government portals of the districts, upazilas and police units.

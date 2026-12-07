@@ -36,6 +36,25 @@ const districts = Array.from(districtsMap.entries())
   .map(([name, division]) => ({ name, division }))
   .sort((a, b) => a.name.localeCompare(b.name));
 
+// Stop before writing anything if a row would get no Bengali name or no parent id
+const problems: string[] = [];
+divisions.forEach((d) => {
+  if (!divisionBn.get(d as string)) problems.push(`division without nameBn: ${d}`);
+});
+districts.forEach((d) => {
+  if (!districtBn.get(d.name)) problems.push(`district without nameBn: ${d.name}`);
+});
+upazilaData.forEach((u: any) => {
+  if (!u.upazilaBn) problems.push(`upazila without upazilaBn: ${u.upazila} (${u.district})`);
+});
+thanaData.forEach((t: any) => {
+  if (!t.thanaBn) problems.push(`thana without thanaBn: ${t.thana} (${t.district})`);
+  if (!districtsMap.has(t.district)) problems.push(`thana in an unknown district: ${t.thana} (${t.district})`);
+});
+if (problems.length > 0) {
+  throw new Error(`Cannot generate the database dumps:\n- ${problems.join("\n- ")}`);
+}
+
 // Helper to escape SQL strings
 const escapeSQL = (str: string): string => str.replace(/'/g, "''");
 

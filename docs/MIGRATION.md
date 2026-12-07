@@ -48,7 +48,7 @@ getThana("Siddirgonj");        // { thana: "Siddirgonj", thanaBn: "সিদ্�
 
 ### What to do
 
-- If your address form shows upazilas **and** thanas for a district (as in the README Quick Start), nothing changes for the user: Tongi and Siddirgonj now come from `thanaNamesOf()`.
+- If your address form shows upazilas **and** thanas for a district (as in the README Quick Start), nothing changes for the user: Tongi East, Tongi West and Siddirgonj now come from `thanaNamesOf()`. There is no `Tongi` entry any more.
 - If your form shows only upazilas, add the thanas for Gazipur and Narayanganj, or these places can no longer be selected.
 - If you have saved addresses with `Tongi` as the upazila, decide how to map them. The package cannot tell which of `Tongi East` and `Tongi West` an old record belongs to.
 - Saved addresses with `Shahbazpur Town` or `Narundi Police I.C` no longer validate with `isUpazila()`. Shahbazpur is a union in Sarail upazila, and Narundi is a police investigation centre in Jamalpur.
@@ -72,8 +72,21 @@ This only matters if you compare whole objects, for example with `toEqual()` in 
 ## 3. Database dumps
 
 - `name_bn` is now filled in all four tables. Before, it was always `NULL`.
-- The upazila rows follow the data: 496 rows now. Because rows were added and removed, most upazila `id` values changed. Division, district and existing thana ids did not.
-- If your own tables point to `upazilas.id`, do not load the new dump over the old one and keep the old ids. Match on district and name instead.
+- The upazila rows follow the data: 496 rows now. Because rows were added and removed, 350 upazila `id` values changed. Division, district and existing thana ids did not.
+
+### If your own tables point to `upazilas.id`
+
+Do not just import the new dump. Every dump drops the four tables and creates them again with the new ids, so your saved ids would then point to other upazilas. For example, id 148 was Savar in v2.2.0 and is Keraniganj in v3.0.0.
+
+- **MySQL and SQLite do not stop you.** The dumps turn foreign key checks off while they load. The import ends without an error, and your rows now point to the wrong upazila.
+- **PostgreSQL stops halfway.** `DROP TABLE` fails because of your foreign key, and `psql` then goes on with the rest of the file. Run it with `-v ON_ERROR_STOP=1`, so it stops at the first error.
+
+Update in this order:
+
+1. Before the import, save the district name and the upazila name for every `upazilas.id` that your tables use.
+2. Import the new dump. In PostgreSQL, drop your foreign key first and add it again after step 3.
+3. Set your ids again from the saved names: for each row, find the new id with the same district and upazila name.
+4. Rows that pointed to `Tongi`, `Siddirgonj`, `Shahbazpur Town` or `Narundi Police I.C` have no match. Handle them by hand (see section 1).
 
 ---
 
@@ -94,7 +107,7 @@ Nothing here needs a change in your code.
 - [ ] Check where you use `Tongi`, `Siddirgonj`, `Shahbazpur Town` or `Narundi Police I.C` as an upazila
 - [ ] Make sure forms for Gazipur and Narayanganj also show thanas
 - [ ] Update tests and snapshots that compare whole upazila or thana objects
-- [ ] If you use the database dumps, do not rely on old upazila ids
+- [ ] If your tables store upazila ids from the database dumps, follow the steps in section 3 before you import the new dump
 - [ ] Run your tests
 
 ---

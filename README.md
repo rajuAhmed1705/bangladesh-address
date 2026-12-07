@@ -91,7 +91,7 @@ import { allDivision, districtsOf, upazilasOf, DivisionName } from '@bangladeshi
 
 ```javascript
 allDivision()
-// Returns: ['Dhaka', 'Chattogram', 'Mymensingh', ...]
+// Returns: ['Barisal', 'Chattogram', 'Dhaka', ...]
 
 divisionalDataOf("Dhaka")
 // Returns: All districts and upazilas of Dhaka division
@@ -267,8 +267,8 @@ searchLocations("pur")
 // Returns: Array of matching locations across divisions, districts, upazilas, and thanas
 // [
 //   { name: "Rangpur", type: "division" },
-//   { name: "Rangpur", type: "district", division: "Rangpur" },
-//   { name: "Mirpur", type: "thana", district: "Dhaka", division: "Dhaka" },
+//   { name: "Pirojpur", type: "district", division: "Barisal" },
+//   { name: "Chandpur", type: "district", division: "Chattogram" },
 //   ... more matches
 // ]
 ```

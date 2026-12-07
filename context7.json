@@ -18,7 +18,7 @@
     "Upazila names are not unique across districts. Pass the district as the second argument to getUpazila, isUpazila, getThana and isThana when it is known.",
     "Bengali names are output fields: upazilaBn on upazila objects, thanaBn on thana objects, and allDivisionBn(), allDistrictsBn() and districtsOfBn() for divisions and districts. Functions take English names as input; only suggest() accepts Bengali text.",
     "Use suggest(query, options) for autocomplete: it ranks English and Bengali matches and tolerates aliases and typos. searchLocations(query) is a plain English substring search.",
-    "Tongi and Siddirgonj are thanas, not upazilas, since 3.0.0. Use thanasOf('Gazipur') and thanasOf('Narayanganj').",
+    "Tongi East, Tongi West and Siddirgonj are thanas, not upazilas, since 3.0.0, and there is no 'Tongi' entry any more. Use thanasOf('Gazipur') and thanasOf('Narayanganj').",
     "Postal codes, city corporations, BBS geocodes with coordinates and 2022 population are JSON data files in build/json (bd-postal.json, bd-city-corporation.json, bd-geo.json, bd-population.json). There are no functions for them, and there is no union data."
   ]
 }

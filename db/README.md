@@ -48,6 +48,8 @@ thanas (29 records)
 
 The `id` values are positions in the data, not permanent codes. Division and district ids are stable, but upazila and thana ids can change when a row is added or removed. If you keep your own tables that point to these rows, match on district and name after an update, not on `id`.
 
+Every dump drops the tables and creates them again. If your tables point to these ids, do not import a new dump over an old one without the steps in the [migration guide](../docs/MIGRATION.md#3-database-dumps).
+
 ## Import Instructions
 
 ### MySQL

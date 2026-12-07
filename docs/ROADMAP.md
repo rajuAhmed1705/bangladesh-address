@@ -348,6 +348,7 @@ Focus: Modern module system and build improvements.
 ### Package Updates
 - [ ] Add `"type": "module"` to package.json
 - [ ] Add `exports` field for proper module resolution
+- [ ] Keep `build/json/*` in the `exports` map, because the data files are loaded with deep requires since v3.0.0
 - [ ] Maintain backward compatibility with CommonJS
 
 ### Developer Experience
