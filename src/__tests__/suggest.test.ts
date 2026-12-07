@@ -43,6 +43,40 @@ describe("suggest", () => {
     });
   });
 
+  describe("Alternative spellings that are incomplete or misspelled", () => {
+    it.each([
+      ["chitagong", "Chattogram"],
+      ["chittagang", "Chattogram"],
+      ["chitt", "Chattogram"],
+      ["cumil", "Comilla"],
+      ["jashor", "Jessore"],
+      ["bogur", "Bogra"],
+      ["laxmipr", "Lakshmipur"],
+      ["maulvi", "Moulvibazar"],
+      ["netrak", "Netrokona"],
+      ["jaipurh", "Joypurhat"],
+    ])("suggest(%p) returns %p as first result", (query, expectedName) => {
+      const results = suggest(query);
+      expect(results.length).toBeGreaterThan(0);
+      expect(results[0].name).toBe(expectedName);
+    });
+
+    it("scores an incomplete alternative spelling below a complete one", () => {
+      expect(suggest("chittagong")[0].score).toBe(1);
+      const partial = suggest("chitt")[0];
+      expect(partial.score).toBeGreaterThan(0);
+      expect(partial.score).toBeLessThan(1);
+    });
+
+    it("returns the division and the district for a misspelled alternative spelling of both", () => {
+      const results = suggest("chitagong");
+      expect(results.map((r) => `${r.type}:${r.name}`)).toEqual([
+        "division:Chattogram",
+        "district:Chattogram",
+      ]);
+    });
+  });
+
   describe("Issue #55 expected first results table", () => {
     it.each([
       ["mirpr", "Mirpur"],

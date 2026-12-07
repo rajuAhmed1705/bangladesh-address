@@ -1,5 +1,5 @@
-import upazilaData from "../json/bd-upazila.json";
-import thanaData from "../json/bd-thana.json";
+import upazilaJson from "../json/bd-upazila.json";
+import thanaJson from "../json/bd-thana.json";
 import { Upazila, Thana } from "../types";
 import { DivisionName } from "../division/types/division-name";
 import {
@@ -7,6 +7,12 @@ import {
   normalizeDistrictName,
   normalizeDivisionName,
 } from "../aliases";
+
+// The data arrays get explicit types here. Without them the declaration file
+// has to import the JSON files to describe the exported arrays, and TypeScript
+// projects without resolveJsonModule then fail with error TS2732.
+const upazilaData: (Upazila & { upazilaBn: string })[] = upazilaJson;
+const thanaData = thanaJson as (Thana & { thanaBn: string })[];
 
 // Pre-computed lookup maps for O(1) performance
 const thanaNameSet = new Set(

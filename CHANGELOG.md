@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.1] - 2026-12-08
+
+### Fixed
+- **TypeScript error TS2732.** The type files imported the JSON data files, so a TypeScript project without `resolveJsonModule` or `skipLibCheck` could not compile (`Cannot find module '../json/bd-upazila.json'`). The type files no longer import JSON. `upazilaData` and `thanaData` are now typed as `Upazila[]` and `Thana[]` with the Bengali name as a `string`. This problem was also in 2.x.
+- **`suggest()` now finds an alternative spelling that is incomplete or misspelled.** Before, an alternative spelling of a division or district only matched when it was typed completely and correctly: `suggest("Chittagong")` worked, but `suggest("Chitt")` and `suggest("Chitagong")` returned nothing. All of them now return Chattogram. The same holds for the other alternative spellings, for example `Cumil`, `Jashor` and `Bogur`.
+
+### Changed
+- Because of the `suggest()` fix, a division or district with an alternative spelling can appear in more results or with a higher score than before. No other results change.
+
 ## [3.0.0] - 2026-12-08
 
 Bengali names for every location, a new `suggest()` search, more data files, and a cleaned-up upazila list. See the [migration guide](docs/MIGRATION.md) if you upgrade from 2.x.
