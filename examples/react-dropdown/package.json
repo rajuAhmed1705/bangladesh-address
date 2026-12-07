@@ -10,7 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@bangladeshi/bangladesh-address": "^2.2.0",
+    "@bangladeshi/bangladesh-address": "^3.0.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
