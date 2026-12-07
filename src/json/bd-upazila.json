@@ -871,121 +871,145 @@
     },
     {
         "upazila": "Dhamrai",
+        "upazilaBn": "ধামরাই",
         "district": "Dhaka",
         "division": "Dhaka"
     },
     {
         "upazila": "Dohar",
+        "upazilaBn": "দোহার",
         "district": "Dhaka",
         "division": "Dhaka"
     },
     {
         "upazila": "Keraniganj",
+        "upazilaBn": "কেরাণীগঞ্জ",
         "district": "Dhaka",
         "division": "Dhaka"
     },
     {
         "upazila": "Nawabganj",
+        "upazilaBn": "নবাবগঞ্জ",
         "district": "Dhaka",
         "division": "Dhaka"
     },
     {
         "upazila": "Savar",
+        "upazilaBn": "সাভার",
         "district": "Dhaka",
         "division": "Dhaka"
     },
     {
         "upazila": "Faridpur Sadar",
+        "upazilaBn": "ফরিদপুর সদর",
         "district": "Faridpur",
         "division": "Dhaka"
     },
     {
         "upazila": "Boalmari",
+        "upazilaBn": "বোয়ালমারী",
         "district": "Faridpur",
         "division": "Dhaka"
     },
     {
         "upazila": "Alfadanga",
+        "upazilaBn": "আলফাডাঙ্গা",
         "district": "Faridpur",
         "division": "Dhaka"
     },
     {
         "upazila": "Madhukhali",
+        "upazilaBn": "মধুখালী",
         "district": "Faridpur",
         "division": "Dhaka"
     },
     {
         "upazila": "Bhanga",
+        "upazilaBn": "ভাঙ্গা",
         "district": "Faridpur",
         "division": "Dhaka"
     },
     {
         "upazila": "Nagarkanda",
+        "upazilaBn": "নগরকান্দা",
         "district": "Faridpur",
         "division": "Dhaka"
     },
     {
         "upazila": "Charbhadrasan",
+        "upazilaBn": "চরভদ্রাসন",
         "district": "Faridpur",
         "division": "Dhaka"
     },
     {
         "upazila": "Sadarpur",
+        "upazilaBn": "সদরপুর",
         "district": "Faridpur",
         "division": "Dhaka"
     },
     {
         "upazila": "Shaltha",
+        "upazilaBn": "সালথা",
         "district": "Faridpur",
         "division": "Dhaka"
     },
     {
         "upazila": "Gazipur Sadar-Joydebpur",
+        "upazilaBn": "গাজীপুর সদর",
         "district": "Gazipur",
         "division": "Dhaka"
     },
     {
         "upazila": "Kaliakior",
+        "upazilaBn": "কালিয়াকৈর",
         "district": "Gazipur",
         "division": "Dhaka"
     },
     {
         "upazila": "Kapasia",
+        "upazilaBn": "কাপাসিয়া",
         "district": "Gazipur",
         "division": "Dhaka"
     },
     {
         "upazila": "Sripur",
+        "upazilaBn": "শ্রীপুর",
         "district": "Gazipur",
         "division": "Dhaka"
     },
     {
         "upazila": "Kaliganj",
+        "upazilaBn": "কালীগঞ্জ",
         "district": "Gazipur",
         "division": "Dhaka"
     },
     {
         "upazila": "Gopalganj Sadar",
+        "upazilaBn": "গোপালগঞ্জ সদর",
         "district": "Gopalganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Kashiani",
+        "upazilaBn": "কাশিয়ানী",
         "district": "Gopalganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Kotalipara",
+        "upazilaBn": "কোটালীপাড়া",
         "district": "Gopalganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Muksudpur",
+        "upazilaBn": "মুকসুদপুর",
         "district": "Gopalganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Tungipara",
+        "upazilaBn": "টুঙ্গিপাড়া",
         "district": "Gopalganj",
         "division": "Dhaka"
     },
@@ -1033,156 +1057,187 @@
     },
     {
         "upazila": "Astagram",
+        "upazilaBn": "অষ্টগ্রাম",
         "district": "Kishoreganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Bajitpur",
+        "upazilaBn": "বাজিতপুর",
         "district": "Kishoreganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Bhairab",
+        "upazilaBn": "ভৈরব",
         "district": "Kishoreganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Hossainpur",
+        "upazilaBn": "হোসেনপুর",
         "district": "Kishoreganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Itna",
+        "upazilaBn": "ইটনা",
         "district": "Kishoreganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Karimganj",
+        "upazilaBn": "করিমগঞ্জ",
         "district": "Kishoreganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Katiadi",
+        "upazilaBn": "কটিয়াদী",
         "district": "Kishoreganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Kishoreganj Sadar",
+        "upazilaBn": "কিশোরগঞ্জ সদর",
         "district": "Kishoreganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Kuliarchar",
+        "upazilaBn": "কুলিয়ারচর",
         "district": "Kishoreganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Mithamain",
+        "upazilaBn": "মিঠামইন",
         "district": "Kishoreganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Nikli",
+        "upazilaBn": "নিকলী",
         "district": "Kishoreganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Pakundia",
+        "upazilaBn": "পাকুন্দিয়া",
         "district": "Kishoreganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Tarail",
+        "upazilaBn": "তাড়াইল",
         "district": "Kishoreganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Madaripur Sadar",
+        "upazilaBn": "মাদারীপুর সদর",
         "district": "Madaripur",
         "division": "Dhaka"
     },
     {
         "upazila": "Kalkini",
+        "upazilaBn": "কালকিনি",
         "district": "Madaripur",
         "division": "Dhaka"
     },
     {
         "upazila": "Rajoir",
+        "upazilaBn": "রাজৈর",
         "district": "Madaripur",
         "division": "Dhaka"
     },
     {
         "upazila": "Shibchar",
+        "upazilaBn": "শিবচর",
         "district": "Madaripur",
         "division": "Dhaka"
     },
     {
         "upazila": "Dasar",
+        "upazilaBn": "ডাসার",
         "district": "Madaripur",
         "division": "Dhaka"
     },
     {
         "upazila": "Manikganj Sadar",
+        "upazilaBn": "মানিকগঞ্জ সদর",
         "district": "Manikganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Singair",
+        "upazilaBn": "সিংগাইর",
         "district": "Manikganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Shibalaya",
+        "upazilaBn": "শিবালয়",
         "district": "Manikganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Saturia",
+        "upazilaBn": "সাটুরিয়া",
         "district": "Manikganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Harirampur",
+        "upazilaBn": "হরিরামপুর",
         "district": "Manikganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Ghior",
+        "upazilaBn": "ঘিওর",
         "district": "Manikganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Daulatpur",
+        "upazilaBn": "দৌলতপুর",
         "district": "Manikganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Lohajang",
+        "upazilaBn": "লৌহজং",
         "district": "Munshiganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Sreenagar",
+        "upazilaBn": "শ্রীনগর",
         "district": "Munshiganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Munshiganj Sadar",
+        "upazilaBn": "মুন্সীগঞ্জ সদর",
         "district": "Munshiganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Sirajdikhan",
+        "upazilaBn": "সিরাজদিখান",
         "district": "Munshiganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Tongibari",
+        "upazilaBn": "টংগিবাড়ী",
         "district": "Munshiganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Gazaria",
+        "upazilaBn": "গজারিয়া",
         "district": "Munshiganj",
         "division": "Dhaka"
     },
@@ -1266,56 +1321,67 @@
     },
     {
         "upazila": "Araihazar",
+        "upazilaBn": "আড়াইহাজার",
         "district": "Narayanganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Sonargaon",
+        "upazilaBn": "সোনারগাঁ",
         "district": "Narayanganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Bandar",
+        "upazilaBn": "বন্দর",
         "district": "Narayanganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Naryanganj Sadar",
+        "upazilaBn": "নারায়নগঞ্জ সদর",
         "district": "Narayanganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Rupganj",
+        "upazilaBn": "রূপগঞ্জ",
         "district": "Narayanganj",
         "division": "Dhaka"
     },
     {
         "upazila": "Belabo",
+        "upazilaBn": "বেলাবো",
         "district": "Narsingdi",
         "division": "Dhaka"
     },
     {
         "upazila": "Monohardi",
+        "upazilaBn": "মনোহরদী",
         "district": "Narsingdi",
         "division": "Dhaka"
     },
     {
         "upazila": "Narsingdi Sadar",
+        "upazilaBn": "নরসিংদী সদর",
         "district": "Narsingdi",
         "division": "Dhaka"
     },
     {
         "upazila": "Palash",
+        "upazilaBn": "পলাশ",
         "district": "Narsingdi",
         "division": "Dhaka"
     },
     {
         "upazila": "Raipura",
+        "upazilaBn": "রায়পুরা",
         "district": "Narsingdi",
         "division": "Dhaka"
     },
     {
         "upazila": "Shibpur",
+        "upazilaBn": "শিবপুর",
         "district": "Narsingdi",
         "division": "Dhaka"
     },
@@ -1381,56 +1447,67 @@
     },
     {
         "upazila": "Baliakandi",
+        "upazilaBn": "বালিয়াকান্দি",
         "district": "Rajbari",
         "division": "Dhaka"
     },
     {
         "upazila": "Goalandaghat",
+        "upazilaBn": "গোয়ালন্দ",
         "district": "Rajbari",
         "division": "Dhaka"
     },
     {
         "upazila": "Pangsha",
+        "upazilaBn": "পাংশা",
         "district": "Rajbari",
         "division": "Dhaka"
     },
     {
         "upazila": "Kalukhali",
+        "upazilaBn": "কালুখালী",
         "district": "Rajbari",
         "division": "Dhaka"
     },
     {
         "upazila": "Rajbari Sadar",
+        "upazilaBn": "রাজবাড়ী সদর",
         "district": "Rajbari",
         "division": "Dhaka"
     },
     {
         "upazila": "Shariatpur Sadar",
+        "upazilaBn": "শরিয়তপুর সদর",
         "district": "Shariatpur",
         "division": "Dhaka"
     },
     {
         "upazila": "Damudya",
+        "upazilaBn": "ডামুড্যা",
         "district": "Shariatpur",
         "division": "Dhaka"
     },
     {
         "upazila": "Naria",
+        "upazilaBn": "নড়িয়া",
         "district": "Shariatpur",
         "division": "Dhaka"
     },
     {
         "upazila": "Jajira",
+        "upazilaBn": "জাজিরা",
         "district": "Shariatpur",
         "division": "Dhaka"
     },
     {
         "upazila": "Bhedarganj",
+        "upazilaBn": "ভেদরগঞ্জ",
         "district": "Shariatpur",
         "division": "Dhaka"
     },
     {
         "upazila": "Gosairhat",
+        "upazilaBn": "গোসাইরহাট",
         "district": "Shariatpur",
         "division": "Dhaka"
     },
@@ -1466,61 +1543,73 @@
     },
     {
         "upazila": "Tangail Sadar",
+        "upazilaBn": "টাঙ্গাইল সদর",
         "district": "Tangail",
         "division": "Dhaka"
     },
     {
         "upazila": "Sakhipur",
+        "upazilaBn": "সখিপুর",
         "district": "Tangail",
         "division": "Dhaka"
     },
     {
         "upazila": "Basail",
+        "upazilaBn": "বাসাইল",
         "district": "Tangail",
         "division": "Dhaka"
     },
     {
         "upazila": "Madhupur",
+        "upazilaBn": "মধুপুর",
         "district": "Tangail",
         "division": "Dhaka"
     },
     {
         "upazila": "Ghatail",
+        "upazilaBn": "ঘাটাইল",
         "district": "Tangail",
         "division": "Dhaka"
     },
     {
         "upazila": "Kalihati",
+        "upazilaBn": "কালিহাতী",
         "district": "Tangail",
         "division": "Dhaka"
     },
     {
         "upazila": "Nagarpur",
+        "upazilaBn": "নাগরপুর",
         "district": "Tangail",
         "division": "Dhaka"
     },
     {
         "upazila": "Mirzapur",
+        "upazilaBn": "মির্জাপুর",
         "district": "Tangail",
         "division": "Dhaka"
     },
     {
         "upazila": "Gopalpur",
+        "upazilaBn": "গোপালপুর",
         "district": "Tangail",
         "division": "Dhaka"
     },
     {
         "upazila": "Delduar",
+        "upazilaBn": "দেলদুয়ার",
         "district": "Tangail",
         "division": "Dhaka"
     },
     {
         "upazila": "Bhuapur",
+        "upazilaBn": "ভূঞাপুর",
         "district": "Tangail",
         "division": "Dhaka"
     },
     {
         "upazila": "Dhanbari",
+        "upazilaBn": "ধনবাড়ী",
         "district": "Tangail",
         "division": "Dhaka"
     },
