@@ -5,7 +5,7 @@
 [![CI/CD](https://github.com/rajuAhmed1705/bangladesh-address/actions/workflows/npm.yml/badge.svg)](https://github.com/rajuAhmed1705/bangladesh-address/actions/workflows/npm.yml)
 [![license](https://img.shields.io/npm/l/@bangladeshi/bangladesh-address)](https://github.com/rajuAhmed1705/bangladesh-address/blob/master/LICENSE)
 
-Divisions, districts, upazilas and metropolitan thanas of Bangladesh as a typed npm package with zero dependencies. Use it to build address forms and cascading dropdowns, validate location names, or look up which district and division a place belongs to. The same data is also available as SQL and MongoDB dumps and as plain JSON for projects that do not use JavaScript.
+Divisions, districts, upazilas and thanas of Bangladesh as a typed npm package with zero dependencies. Use it to build address forms and cascading dropdowns, validate location names, or look up which district and division a place belongs to. The same data is also available as SQL and MongoDB dumps and as plain JSON for projects that do not use JavaScript.
 
 ## Quick Start
 
@@ -33,9 +33,9 @@ districtsOf('Dhaka')
 
 // 3. Upazilas of the selected district
 upazilaNamesOf('Gazipur')
-// ['Gazipur Sadar-Joydebpur', 'Kaliakior', 'Kapasia', 'Sripur', 'Kaliganj', 'Tongi']
+// ['Gazipur Sadar-Joydebpur', 'Kaliakior', 'Kapasia', 'Sripur', 'Kaliganj']
 
-// 4. Metropolitan thanas, for the districts that have them (empty array otherwise)
+// 4. Thanas, for the districts that have them (empty array otherwise)
 thanaNamesOf('Dhaka')
 // ['Kotwali', 'Mohammadpur', 'Lalbagh', 'Sutrapur', ...] (15 thanas)
 ```
@@ -54,9 +54,10 @@ A plain-text summary of the whole API for AI coding assistants is in [llms.txt](
 
 - **8 Divisions** - All administrative divisions
 - **64 Districts** - All districts
-- **500 Upazilas** - All upazilas (updated July 2021 with Eidgaon, Dasar, Madhyanagar)
-- **26 Metropolitan Thanas** - Police stations in Dhaka, Chattogram, Rajshahi, Khulna
+- **496 Upazilas** - All upazilas (updated July 2021 with Eidgaon, Dasar, Madhyanagar)
+- **29 Thanas** - Metropolitan police stations in Dhaka, Chattogram, Rajshahi, Khulna, plus Tongi East and Tongi West (Gazipur) and Siddirgonj (Narayanganj)
 - **12 City Corporations** - Urban administrative units from BBS/COD-AB
+- **1,349 Postal Codes** - Post offices, postal thanas, districts and divisions
 
 ## Installation
 
@@ -109,7 +110,7 @@ upazilaNamesOf("Tangail")
 // Returns: Array of upazila names (strings) for Tangail district
 
 allUpazila()
-// Returns: Array of all 500 upazila names
+// Returns: Array of all 496 upazila names
 
 isUpazila("Savar")
 // Returns: true (Savar is an upazila)
@@ -118,14 +119,14 @@ getUpazila("Savar")
 // Returns: { upazila: "Savar", district: "Dhaka", division: "Dhaka" }
 ```
 
-### Thanas (Metropolitan Police Stations)
+### Thanas (Police Stations)
 
 ```javascript
 allThana()
-// Returns: Array of all 26 thana objects
+// Returns: Array of all 29 thana objects
 
 allThanaNames()
-// Returns: Array of all 26 thana names (strings)
+// Returns: Array of all 29 thana names (strings)
 
 thanasOf("Dhaka")
 // Returns: Array of thana objects for Dhaka (15 thanas)
@@ -250,8 +251,10 @@ suggest("kaligonj", { within: { district: "Gazipur" }, limit: 5 })
 //   {
 //     type: "upazila",
 //     name: "Kaliganj",
+//     nameBn: "কালীগঞ্জ",
 //     path: { division: "Dhaka", district: "Gazipur", upazila: "Kaliganj" },
 //     label: "Kaliganj, Gazipur, Dhaka",
+//     labelBn: "কালীগঞ্জ, গাজীপুর, ঢাকা",
 //     score: 0.89
 //   }
 // ]
@@ -281,8 +284,8 @@ Options:
 ```javascript
 import { upazilaData, thanaData } from '@bangladeshi/bangladesh-address'
 
-// upazilaData: Array of all 500 upazila objects
-// thanaData: Array of all 26 thana objects
+// upazilaData: Array of all 496 upazila objects
+// thanaData: Array of all 29 thana objects
 ```
 
 ### Types
@@ -319,14 +322,16 @@ interface Thana {
 }
 ```
 
-## Metropolitan Thana Distribution
+## Thana Distribution
 
-| City | Thana Count |
+| District | Thana Count |
 |------|-------------|
 | Dhaka | 15 |
 | Chattogram | 6 |
 | Khulna | 3 |
 | Rajshahi | 2 |
+| Gazipur | 2 |
+| Narayanganj | 1 |
 
 ## Database Dumps (For Non-JavaScript Projects)
 
@@ -379,6 +384,8 @@ See [examples/react-dropdown/](examples/react-dropdown/) for a small React examp
 City corporation names and BBS codes, plus the division, district and upazila geocodes and centre coordinates in `bd-geo.json`, come from [Bangladesh - Subnational Administrative Boundaries (COD-AB)](https://data.humdata.org/dataset/cod-ab-bgd) on the Humanitarian Data Exchange. The data is published by UN OCHA from Bangladesh Bureau of Statistics (BBS) sources and licensed under [CC BY-IGO](https://creativecommons.org/licenses/by/3.0/igo/legalcode). Coordinates are rounded to five decimal places.
 
 Population figures in `bd-population.json` come from [Bangladesh - Subnational Population Statistics (COD-PS)](https://data.humdata.org/dataset/cod-ps-bgd) on the Humanitarian Data Exchange, published by UNFPA and the US Census Bureau and licensed under [CC BY-IGO](https://creativecommons.org/licenses/by/3.0/igo/legalcode). Reference year: 2022. These are UN population statistics, not BBS census tables.
+
+Postal codes, post-office names and postal thanas come from the [GeoNames postal code file for Bangladesh (`BD.zip`)](https://download.geonames.org/export/zip/BD.zip), published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The estimated coordinates in that file are not included. District and division spellings are mapped to the names used by this package. One row is corrected: the source lists postcode 5470 (Pirganj) under Thakurgaon, but it belongs to Rangpur district.
 
 ## Contribution
 
