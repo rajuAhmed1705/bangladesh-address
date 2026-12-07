@@ -45,8 +45,13 @@ src/
 ├── upazila/           # Upazila and thana functions
 ├── json/              # Data files
 │   ├── bd-division.json
+│   ├── bd-district.json
 │   ├── bd-upazila.json
-│   └── bd-thana.json
+│   ├── bd-thana.json
+│   ├── bd-city-corporation.json
+│   ├── bd-geo.json
+│   ├── bd-population.json
+│   └── bd-postal.json
 ├── types/             # TypeScript type definitions
 └── __tests__/         # Test files
 ```
@@ -79,12 +84,15 @@ When adding or updating location data:
 3. Add tests to verify data integrity
 4. Update data counts in README.md if needed
 
+You do not need to regenerate the database dumps in `db/`. They are regenerated with `npm run generate:db` before each release.
+
 ### Data Format Examples
 
 **Upazila** (in `bd-upazila.json`):
 ```json
 {
   "upazila": "Savar",
+  "upazilaBn": "সাভার",
   "district": "Dhaka",
   "division": "Dhaka"
 }
@@ -94,11 +102,14 @@ When adding or updating location data:
 ```json
 {
   "thana": "Gulshan",
+  "thanaBn": "গুলশান",
   "district": "Dhaka",
   "division": "Dhaka",
   "type": "thana"
 }
 ```
+
+Every upazila needs `upazilaBn` and every thana needs `thanaBn`; the tests check this. Take the Bengali spelling from the [Bangladesh National Portal](https://bangladesh.gov.bd/) or from the government portal of the upazila, district or police unit, not from Wikipedia.
 
 ## Report Bugs
 

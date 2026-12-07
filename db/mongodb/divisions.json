@@ -2,57 +2,57 @@
   {
     "_id": 1,
     "name": "Barisal",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "বরিশাল",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 2,
     "name": "Chattogram",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "চট্টগ্রাম",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 3,
     "name": "Dhaka",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "ঢাকা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 4,
     "name": "Khulna",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "খুলনা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 5,
     "name": "Mymensingh",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "ময়মনসিংহ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 6,
     "name": "Rajshahi",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "রাজশাহী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 7,
     "name": "Rangpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "রংপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 8,
     "name": "Sylhet",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "সিলেট",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   }
 ]

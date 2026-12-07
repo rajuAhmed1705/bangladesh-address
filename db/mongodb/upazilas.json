@@ -3,3960 +3,3968 @@
     "_id": 1,
     "district_id": 3,
     "name": "Amtali",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "আমতলী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 2,
     "district_id": 3,
     "name": "Bamna",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "বামনা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 3,
     "district_id": 3,
     "name": "Barguna Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "বরগুনা সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 4,
     "district_id": 3,
     "name": "Betagi",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "বেতাগী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 5,
     "district_id": 3,
     "name": "Patharghata",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "পাথরঘাটা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 6,
     "district_id": 3,
     "name": "Taltali",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "তালতলী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 7,
     "district_id": 4,
     "name": "Muladi",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "মুলাদী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 8,
     "district_id": 4,
     "name": "Babuganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "বাবুগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 9,
     "district_id": 4,
     "name": "Agailjhara",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "আগৈলঝাড়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 10,
     "district_id": 4,
     "name": "Barisal Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "বরিশাল সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 11,
     "district_id": 4,
     "name": "Bakerganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "বাকেরগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 12,
     "district_id": 4,
     "name": "Banaripara",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "বানারীপাড়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 13,
     "district_id": 4,
     "name": "Gaurnadi",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "গৌরনদী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 14,
     "district_id": 4,
     "name": "Hizla",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "হিজলা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 15,
     "district_id": 4,
     "name": "Mehendiganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "মেহেন্দিগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 16,
     "district_id": 4,
     "name": "Wazirpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "উজিরপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 17,
     "district_id": 5,
     "name": "Bhola Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "ভোলা সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 18,
     "district_id": 5,
     "name": "Burhanuddin",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "বোরহানউদ্দিন",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 19,
     "district_id": 5,
     "name": "Char Fasson",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "চরফ্যাশন",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 20,
     "district_id": 5,
     "name": "Daulatkhan",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "দৌলতখান",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 21,
     "district_id": 5,
     "name": "Lalmohan",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "লালমোহন",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 22,
     "district_id": 5,
     "name": "Manpura",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "মনপুরা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 23,
     "district_id": 5,
     "name": "Tazumuddin",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "তজুমদ্দিন",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 24,
     "district_id": 24,
     "name": "Jhalokati Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "ঝালকাঠি সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 25,
     "district_id": 24,
     "name": "Kathalia",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "কাঁঠালিয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 26,
     "district_id": 24,
     "name": "Nalchity",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "নলছিটি",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 27,
     "district_id": 24,
     "name": "Rajapur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "রাজাপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 28,
     "district_id": 51,
     "name": "Bauphal",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "বাউফল",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 29,
     "district_id": 51,
     "name": "Dashmina",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "দশমিনা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 30,
     "district_id": 51,
     "name": "Galachipa",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "গলাচিপা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 31,
     "district_id": 51,
     "name": "Kalapara",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "কলাপাড়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 32,
     "district_id": 51,
     "name": "Mirzaganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "মির্জাগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 33,
     "district_id": 51,
     "name": "Patuakhali Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "পটুয়াখালী সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 34,
     "district_id": 51,
     "name": "Dumki",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "দুমকি",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 35,
     "district_id": 51,
     "name": "Rangabali",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "রাঙ্গাবালী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 36,
     "district_id": 52,
     "name": "Bhandaria",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "ভান্ডারিয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 37,
     "district_id": 52,
     "name": "Kaukhali",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "কাউখালী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 38,
     "district_id": 52,
     "name": "Mathbaria",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "মঠবাড়িয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 39,
     "district_id": 52,
     "name": "Nazirpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "নাজিরপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 40,
     "district_id": 52,
     "name": "Nesarabad",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "নেছারাবাদ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 41,
     "district_id": 52,
     "name": "Pirojpur Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "পিরোজপুর সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 42,
     "district_id": 52,
     "name": "Zianagar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "জিয়ানগর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 43,
     "district_id": 2,
     "name": "Bandarban Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "বান্দরবান সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 44,
     "district_id": 2,
     "name": "Thanchi",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "থানচি",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 45,
     "district_id": 2,
     "name": "Lama",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "লামা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 46,
     "district_id": 2,
     "name": "Naikhongchhari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "নাইক্ষ্যংছড়ি",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 47,
     "district_id": 2,
     "name": "Ali kadam",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "আলীকদম",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 48,
     "district_id": 2,
     "name": "Rowangchhari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "রোয়াংছড়ি",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 49,
     "district_id": 2,
     "name": "Ruma",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "রুমা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 50,
     "district_id": 7,
     "name": "Brahmanbaria Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "ব্রাহ্মণবাড়িয়া সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 51,
     "district_id": 7,
     "name": "Ashuganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "আশুগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 52,
     "district_id": 7,
     "name": "Nasirnagar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "নাসিরনগর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 53,
     "district_id": 7,
     "name": "Nabinagar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "নবীনগর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 54,
     "district_id": 7,
     "name": "Sarail",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "সরাইল",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 55,
     "district_id": 7,
-    "name": "Shahbazpur Town",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Kasba",
+    "name_bn": "কসবা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 56,
     "district_id": 7,
-    "name": "Kasba",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Akhaura",
+    "name_bn": "আখাউড়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 57,
     "district_id": 7,
-    "name": "Akhaura",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Bancharampur",
+    "name_bn": "বাঞ্ছারামপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 58,
     "district_id": 7,
-    "name": "Bancharampur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Bijoynagar",
+    "name_bn": "বিজয়নগর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 59,
-    "district_id": 7,
-    "name": "Bijoynagar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 8,
+    "name": "Chandpur Sadar",
+    "name_bn": "চাঁদপুর সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 60,
     "district_id": 8,
-    "name": "Chandpur Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Faridganj",
+    "name_bn": "ফরিদগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 61,
     "district_id": 8,
-    "name": "Faridganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Haimchar",
+    "name_bn": "হাইমচর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 62,
     "district_id": 8,
-    "name": "Haimchar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Haziganj",
+    "name_bn": "হাজীগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 63,
     "district_id": 8,
-    "name": "Haziganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Kachua",
+    "name_bn": "কচুয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 64,
     "district_id": 8,
-    "name": "Kachua",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Matlab Uttar",
+    "name_bn": "মতলব উত্তর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 65,
     "district_id": 8,
-    "name": "Matlab Uttar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Matlab Dakkhin",
+    "name_bn": "মতলব দক্ষিণ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 66,
     "district_id": 8,
-    "name": "Matlab Dakkhin",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Shahrasti",
+    "name_bn": "শাহরাস্তি",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 67,
-    "district_id": 8,
-    "name": "Shahrasti",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 10,
+    "name": "Anwara",
+    "name_bn": "আনোয়ারা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 68,
     "district_id": 10,
-    "name": "Anwara",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Banshkhali",
+    "name_bn": "বাঁশখালী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 69,
     "district_id": 10,
-    "name": "Banshkhali",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Boalkhali",
+    "name_bn": "বোয়ালখালী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 70,
     "district_id": 10,
-    "name": "Boalkhali",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Chandanaish",
+    "name_bn": "চন্দনাইশ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 71,
     "district_id": 10,
-    "name": "Chandanaish",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Fatikchhari",
+    "name_bn": "ফটিকছড়ি",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 72,
     "district_id": 10,
-    "name": "Fatikchhari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Hathazari",
+    "name_bn": "হাটহাজারী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 73,
     "district_id": 10,
-    "name": "Hathazari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Lohagara",
+    "name_bn": "লোহাগাড়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 74,
     "district_id": 10,
-    "name": "Lohagara",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Mirsharai",
+    "name_bn": "মীরসরাই",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 75,
     "district_id": 10,
-    "name": "Mirsharai",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Patiya",
+    "name_bn": "পটিয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 76,
     "district_id": 10,
-    "name": "Patiya",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Rangunia",
+    "name_bn": "রাঙ্গুনিয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 77,
     "district_id": 10,
-    "name": "Rangunia",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Raozan",
+    "name_bn": "রাউজান",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 78,
     "district_id": 10,
-    "name": "Raozan",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Sandwip",
+    "name_bn": "সন্দ্বীপ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 79,
     "district_id": 10,
-    "name": "Sandwip",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Satkania",
+    "name_bn": "সাতকানিয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 80,
     "district_id": 10,
-    "name": "Satkania",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Sitakunda",
+    "name_bn": "সীতাকুন্ড",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 81,
     "district_id": 10,
-    "name": "Sitakunda",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Karnaphuli",
+    "name_bn": "কর্ণফুলী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 82,
     "district_id": 12,
     "name": "Barura",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "বরুড়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 83,
     "district_id": 12,
     "name": "Brahmanpara",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "ব্রাহ্মণপাড়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 84,
     "district_id": 12,
     "name": "Burichong",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "বুড়িচং",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 85,
     "district_id": 12,
     "name": "Chandina",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "চান্দিনা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 86,
     "district_id": 12,
     "name": "Chauddagram",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "চৌদ্দগ্রাম",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 87,
     "district_id": 12,
     "name": "Daudkandi",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "দাউদকান্দি",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 88,
     "district_id": 12,
     "name": "Debidwar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "দেবিদ্বার",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 89,
     "district_id": 12,
     "name": "Homna",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "হোমনা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 90,
     "district_id": 12,
     "name": "Comilla Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "আদর্শ সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 91,
     "district_id": 12,
     "name": "Laksam",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "লাকসাম",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 92,
     "district_id": 12,
     "name": "Monohorgonj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "মনোহরগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 93,
     "district_id": 12,
     "name": "Meghna",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "মেঘনা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 94,
     "district_id": 12,
     "name": "Muradnagar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "মুরাদনগর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 95,
     "district_id": 12,
     "name": "Nangalkot",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "নাঙ্গলকোট",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 96,
     "district_id": 12,
     "name": "Comilla Sadar South",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "সদর দক্ষিণ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 97,
     "district_id": 12,
     "name": "Titas",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "তিতাস",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 98,
-    "district_id": 13,
-    "name": "Chakaria",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 12,
+    "name": "Lalmai",
+    "name_bn": "লালমাই",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 99,
     "district_id": 13,
-    "name": "Cox's Bazar Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Chakaria",
+    "name_bn": "চকরিয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 100,
     "district_id": 13,
-    "name": "Kutubdia",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Cox's Bazar Sadar",
+    "name_bn": "কক্সবাজার সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 101,
     "district_id": 13,
-    "name": "Maheshkhali",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Kutubdia",
+    "name_bn": "কুতুবদিয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 102,
     "district_id": 13,
-    "name": "Ramu",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Maheshkhali",
+    "name_bn": "মহেশখালী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 103,
     "district_id": 13,
-    "name": "Teknaf",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Ramu",
+    "name_bn": "রামু",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 104,
     "district_id": 13,
-    "name": "Ukhia",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Teknaf",
+    "name_bn": "টেকনাফ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 105,
     "district_id": 13,
-    "name": "Pekua",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Ukhia",
+    "name_bn": "উখিয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 106,
-    "district_id": 17,
-    "name": "Feni Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 13,
+    "name": "Pekua",
+    "name_bn": "পেকুয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 107,
     "district_id": 17,
-    "name": "Chagalnaiya",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Feni Sadar",
+    "name_bn": "ফেনী সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 108,
     "district_id": 17,
-    "name": "Daganbhyan",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Chagalnaiya",
+    "name_bn": "ছাগলনাইয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 109,
     "district_id": 17,
-    "name": "Parshuram",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Daganbhyan",
+    "name_bn": "দাগনভূঞা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 110,
     "district_id": 17,
-    "name": "Fhulgazi",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Parshuram",
+    "name_bn": "পরশুরাম",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 111,
     "district_id": 17,
-    "name": "Sonagazi",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Fhulgazi",
+    "name_bn": "ফুলগাজী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 112,
-    "district_id": 27,
-    "name": "Dighinala",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 17,
+    "name": "Sonagazi",
+    "name_bn": "সোনাগাজী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 113,
     "district_id": 27,
-    "name": "Khagrachhari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Dighinala",
+    "name_bn": "দীঘিনালা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 114,
     "district_id": 27,
-    "name": "Lakshmichhari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Khagrachhari",
+    "name_bn": "খাগড়াছড়ি সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 115,
     "district_id": 27,
-    "name": "Mahalchhari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Lakshmichhari",
+    "name_bn": "লক্ষীছড়ি",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 116,
     "district_id": 27,
-    "name": "Manikchhari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Mahalchhari",
+    "name_bn": "মহালছড়ি",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 117,
     "district_id": 27,
-    "name": "Matiranga",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Manikchhari",
+    "name_bn": "মানিকছড়ি",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 118,
     "district_id": 27,
-    "name": "Panchhari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Matiranga",
+    "name_bn": "মাটিরাঙ্গা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 119,
     "district_id": 27,
-    "name": "Ramgarh",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Panchhari",
+    "name_bn": "পানছড়ি",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 120,
-    "district_id": 32,
-    "name": "Lakshmipur Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 27,
+    "name": "Ramgarh",
+    "name_bn": "রামগড়",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 121,
-    "district_id": 32,
-    "name": "Raipur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 27,
+    "name": "Guimara",
+    "name_bn": "গুইমারা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 122,
     "district_id": 32,
-    "name": "Ramganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Lakshmipur Sadar",
+    "name_bn": "লক্ষ্মীপুর সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 123,
     "district_id": 32,
-    "name": "Ramgati",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Raipur",
+    "name_bn": "রায়পুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 124,
     "district_id": 32,
-    "name": "Komol Nagar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Ramganj",
+    "name_bn": "রামগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 125,
-    "district_id": 48,
-    "name": "Noakhali Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 32,
+    "name": "Ramgati",
+    "name_bn": "রামগতি",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 126,
-    "district_id": 48,
-    "name": "Begumganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 32,
+    "name": "Komol Nagar",
+    "name_bn": "কমলনগর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 127,
     "district_id": 48,
-    "name": "Chatkhil",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Noakhali Sadar",
+    "name_bn": "নোয়াখালী সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 128,
     "district_id": 48,
-    "name": "Companyganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Begumganj",
+    "name_bn": "বেগমগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 129,
     "district_id": 48,
-    "name": "Shenbag",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Chatkhil",
+    "name_bn": "চাটখিল",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 130,
     "district_id": 48,
-    "name": "Hatia",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Companyganj",
+    "name_bn": "কোম্পানীগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 131,
     "district_id": 48,
-    "name": "Kobirhat",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Shenbag",
+    "name_bn": "সেনবাগ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 132,
     "district_id": 48,
-    "name": "Sonaimuri",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Hatia",
+    "name_bn": "হাতিয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 133,
     "district_id": 48,
-    "name": "Suborno Char",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Kobirhat",
+    "name_bn": "কবিরহাট",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 134,
-    "district_id": 55,
-    "name": "Rangamati Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 48,
+    "name": "Sonaimuri",
+    "name_bn": "সোনাইমুড়ী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 135,
-    "district_id": 55,
-    "name": "Belaichhari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 48,
+    "name": "Suborno Char",
+    "name_bn": "সুবর্ণচর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 136,
     "district_id": 55,
-    "name": "Bagaichhari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Rangamati Sadar",
+    "name_bn": "রাঙ্গামাটি সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 137,
     "district_id": 55,
-    "name": "Barkal",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Belaichhari",
+    "name_bn": "বিলাইছড়ি",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 138,
     "district_id": 55,
-    "name": "Juraichhari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Bagaichhari",
+    "name_bn": "বাঘাইছড়ি",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 139,
     "district_id": 55,
-    "name": "Rajasthali",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Barkal",
+    "name_bn": "বরকল",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 140,
     "district_id": 55,
-    "name": "Kaptai",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Juraichhari",
+    "name_bn": "জুরাছড়ি",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 141,
     "district_id": 55,
-    "name": "Langadu",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Rajasthali",
+    "name_bn": "রাজস্থলী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 142,
     "district_id": 55,
-    "name": "Nannerchar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Kaptai",
+    "name_bn": "কাপ্তাই",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 143,
     "district_id": 55,
-    "name": "Kaukhali",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Langadu",
+    "name_bn": "লংগদু",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 144,
-    "district_id": 14,
-    "name": "Dhamrai",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 55,
+    "name": "Nannerchar",
+    "name_bn": "নানিয়ারচর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 145,
-    "district_id": 14,
-    "name": "Dohar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 55,
+    "name": "Kaukhali",
+    "name_bn": "কাউখালী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 146,
     "district_id": 14,
-    "name": "Keraniganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Dhamrai",
+    "name_bn": "ধামরাই",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 147,
     "district_id": 14,
-    "name": "Nawabganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Dohar",
+    "name_bn": "দোহার",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 148,
     "district_id": 14,
-    "name": "Savar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Keraniganj",
+    "name_bn": "কেরাণীগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 149,
-    "district_id": 16,
-    "name": "Faridpur Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 14,
+    "name": "Nawabganj",
+    "name_bn": "নবাবগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 150,
-    "district_id": 16,
-    "name": "Boalmari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 14,
+    "name": "Savar",
+    "name_bn": "সাভার",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 151,
     "district_id": 16,
-    "name": "Alfadanga",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Faridpur Sadar",
+    "name_bn": "ফরিদপুর সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 152,
     "district_id": 16,
-    "name": "Madhukhali",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Boalmari",
+    "name_bn": "বোয়ালমারী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 153,
     "district_id": 16,
-    "name": "Bhanga",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Alfadanga",
+    "name_bn": "আলফাডাঙ্গা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 154,
     "district_id": 16,
-    "name": "Nagarkanda",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Madhukhali",
+    "name_bn": "মধুখালী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 155,
     "district_id": 16,
-    "name": "Charbhadrasan",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Bhanga",
+    "name_bn": "ভাঙ্গা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 156,
     "district_id": 16,
-    "name": "Sadarpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Nagarkanda",
+    "name_bn": "নগরকান্দা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 157,
     "district_id": 16,
-    "name": "Shaltha",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Charbhadrasan",
+    "name_bn": "চরভদ্রাসন",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 158,
-    "district_id": 19,
-    "name": "Gazipur Sadar-Joydebpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 16,
+    "name": "Sadarpur",
+    "name_bn": "সদরপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 159,
-    "district_id": 19,
-    "name": "Kaliakior",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 16,
+    "name": "Shaltha",
+    "name_bn": "সালথা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 160,
     "district_id": 19,
-    "name": "Kapasia",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Gazipur Sadar-Joydebpur",
+    "name_bn": "গাজীপুর সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 161,
     "district_id": 19,
-    "name": "Sripur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Kaliakior",
+    "name_bn": "কালিয়াকৈর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 162,
     "district_id": 19,
-    "name": "Kaliganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Kapasia",
+    "name_bn": "কাপাসিয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 163,
     "district_id": 19,
-    "name": "Tongi",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Sripur",
+    "name_bn": "শ্রীপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 164,
-    "district_id": 20,
-    "name": "Gopalganj Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 19,
+    "name": "Kaliganj",
+    "name_bn": "কালীগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 165,
     "district_id": 20,
-    "name": "Kashiani",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Gopalganj Sadar",
+    "name_bn": "গোপালগঞ্জ সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 166,
     "district_id": 20,
-    "name": "Kotalipara",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Kashiani",
+    "name_bn": "কাশিয়ানী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 167,
     "district_id": 20,
-    "name": "Muksudpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Kotalipara",
+    "name_bn": "কোটালীপাড়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 168,
     "district_id": 20,
-    "name": "Tungipara",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Muksudpur",
+    "name_bn": "মুকসুদপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 169,
-    "district_id": 22,
-    "name": "Dewanganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 20,
+    "name": "Tungipara",
+    "name_bn": "টুঙ্গিপাড়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 170,
     "district_id": 22,
-    "name": "Baksiganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Dewanganj",
+    "name_bn": "দেওয়ানগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 171,
     "district_id": 22,
-    "name": "Islampur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Baksiganj",
+    "name_bn": "বকশীগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 172,
     "district_id": 22,
-    "name": "Jamalpur Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Islampur",
+    "name_bn": "ইসলামপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 173,
     "district_id": 22,
-    "name": "Madarganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Jamalpur Sadar",
+    "name_bn": "জামালপুর সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 174,
     "district_id": 22,
-    "name": "Melandaha",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Madarganj",
+    "name_bn": "মাদারগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 175,
     "district_id": 22,
-    "name": "Sarishabari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Melandaha",
+    "name_bn": "মেলান্দহ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 176,
     "district_id": 22,
-    "name": "Narundi Police I.C",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Sarishabari",
+    "name_bn": "সরিষাবাড়ী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 177,
     "district_id": 29,
     "name": "Astagram",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "অষ্টগ্রাম",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 178,
     "district_id": 29,
     "name": "Bajitpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "বাজিতপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 179,
     "district_id": 29,
     "name": "Bhairab",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "ভৈরব",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 180,
     "district_id": 29,
     "name": "Hossainpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "হোসেনপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 181,
     "district_id": 29,
     "name": "Itna",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "ইটনা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 182,
     "district_id": 29,
     "name": "Karimganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "করিমগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 183,
     "district_id": 29,
     "name": "Katiadi",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "কটিয়াদী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 184,
     "district_id": 29,
     "name": "Kishoreganj Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "কিশোরগঞ্জ সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 185,
     "district_id": 29,
     "name": "Kuliarchar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "কুলিয়ারচর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 186,
     "district_id": 29,
     "name": "Mithamain",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "মিঠামইন",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 187,
     "district_id": 29,
     "name": "Nikli",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "নিকলী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 188,
     "district_id": 29,
     "name": "Pakundia",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "পাকুন্দিয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 189,
     "district_id": 29,
     "name": "Tarail",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "তাড়াইল",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 190,
     "district_id": 34,
     "name": "Madaripur Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "মাদারীপুর সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 191,
     "district_id": 34,
     "name": "Kalkini",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "কালকিনি",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 192,
     "district_id": 34,
     "name": "Rajoir",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "রাজৈর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 193,
     "district_id": 34,
     "name": "Shibchar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "শিবচর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 194,
     "district_id": 34,
     "name": "Dasar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "ডাসার",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 195,
     "district_id": 36,
     "name": "Manikganj Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "মানিকগঞ্জ সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 196,
     "district_id": 36,
     "name": "Singair",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "সিংগাইর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 197,
     "district_id": 36,
     "name": "Shibalaya",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "শিবালয়",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 198,
     "district_id": 36,
     "name": "Saturia",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "সাটুরিয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 199,
     "district_id": 36,
     "name": "Harirampur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "হরিরামপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 200,
     "district_id": 36,
     "name": "Ghior",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "ঘিওর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 201,
     "district_id": 36,
     "name": "Daulatpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "দৌলতপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 202,
     "district_id": 39,
     "name": "Lohajang",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "লৌহজং",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 203,
     "district_id": 39,
     "name": "Sreenagar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "শ্রীনগর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 204,
     "district_id": 39,
     "name": "Munshiganj Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "মুন্সীগঞ্জ সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 205,
     "district_id": 39,
     "name": "Sirajdikhan",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "সিরাজদিখান",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 206,
     "district_id": 39,
     "name": "Tongibari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "টংগিবাড়ী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 207,
     "district_id": 39,
     "name": "Gazaria",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "গজারিয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 208,
     "district_id": 40,
     "name": "Bhaluka",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "ভালুকা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 209,
     "district_id": 40,
     "name": "Trishal",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "ত্রিশাল",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 210,
     "district_id": 40,
     "name": "Haluaghat",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "হালুয়াঘাট",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 211,
     "district_id": 40,
     "name": "Muktagachha",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "মুক্তাগাছা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 212,
     "district_id": 40,
     "name": "Dhobaura",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "ধোবাউড়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 213,
     "district_id": 40,
     "name": "Fulbaria",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "ফুলবাড়ীয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 214,
     "district_id": 40,
     "name": "Gaffargaon",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "গফরগাঁও",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 215,
     "district_id": 40,
     "name": "Gauripur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "গৌরীপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 216,
     "district_id": 40,
     "name": "Ishwarganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "ঈশ্বরগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 217,
     "district_id": 40,
     "name": "Mymensingh Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "ময়মনসিংহ সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 218,
     "district_id": 40,
     "name": "Nandail",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "নান্দাইল",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 219,
     "district_id": 40,
     "name": "Phulpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "ফুলপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 220,
     "district_id": 40,
     "name": "Tarakanda",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "তারাকান্দা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 221,
     "district_id": 43,
     "name": "Araihazar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "আড়াইহাজার",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 222,
     "district_id": 43,
     "name": "Sonargaon",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "সোনারগাঁ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 223,
     "district_id": 43,
     "name": "Bandar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "বন্দর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 224,
     "district_id": 43,
     "name": "Naryanganj Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "নারায়ণগঞ্জ সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 225,
     "district_id": 43,
     "name": "Rupganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name_bn": "রূপগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 226,
-    "district_id": 43,
-    "name": "Siddirgonj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 44,
+    "name": "Belabo",
+    "name_bn": "বেলাবো",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 227,
     "district_id": 44,
-    "name": "Belabo",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Monohardi",
+    "name_bn": "মনোহরদী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 228,
     "district_id": 44,
-    "name": "Monohardi",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Narsingdi Sadar",
+    "name_bn": "নরসিংদী সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 229,
     "district_id": 44,
-    "name": "Narsingdi Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Palash",
+    "name_bn": "পলাশ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 230,
     "district_id": 44,
-    "name": "Palash",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Raipura",
+    "name_bn": "রায়পুরা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 231,
     "district_id": 44,
-    "name": "Raipura",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Shibpur",
+    "name_bn": "শিবপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 232,
-    "district_id": 44,
-    "name": "Shibpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 46,
+    "name": "Kendua",
+    "name_bn": "কেন্দুয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 233,
     "district_id": 46,
-    "name": "Kendua",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Atpara",
+    "name_bn": "আটপাড়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 234,
     "district_id": 46,
-    "name": "Atpara",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Barhatta",
+    "name_bn": "বারহাট্টা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 235,
     "district_id": 46,
-    "name": "Barhatta",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Durgapur",
+    "name_bn": "দুর্গাপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 236,
     "district_id": 46,
-    "name": "Durgapur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Kalmakanda",
+    "name_bn": "কলমাকান্দা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 237,
     "district_id": 46,
-    "name": "Kalmakanda",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Madan",
+    "name_bn": "মদন",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 238,
     "district_id": 46,
-    "name": "Madan",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Mohanganj",
+    "name_bn": "মোহনগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 239,
     "district_id": 46,
-    "name": "Mohanganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Netrokona Sadar",
+    "name_bn": "নেত্রকোণা সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 240,
     "district_id": 46,
-    "name": "Netrokona Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Purbadhala",
+    "name_bn": "পূর্বধলা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 241,
     "district_id": 46,
-    "name": "Purbadhala",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Khaliajuri",
+    "name_bn": "খালিয়াজুরী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 242,
-    "district_id": 46,
-    "name": "Khaliajuri",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 53,
+    "name": "Baliakandi",
+    "name_bn": "বালিয়াকান্দি",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 243,
     "district_id": 53,
-    "name": "Baliakandi",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Goalandaghat",
+    "name_bn": "গোয়ালন্দ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 244,
     "district_id": 53,
-    "name": "Goalandaghat",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Pangsha",
+    "name_bn": "পাংশা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 245,
     "district_id": 53,
-    "name": "Pangsha",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Kalukhali",
+    "name_bn": "কালুখালী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 246,
     "district_id": 53,
-    "name": "Kalukhali",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Rajbari Sadar",
+    "name_bn": "রাজবাড়ী সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 247,
-    "district_id": 53,
-    "name": "Rajbari Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 58,
+    "name": "Shariatpur Sadar",
+    "name_bn": "শরীয়তপুর সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 248,
     "district_id": 58,
-    "name": "Shariatpur Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Damudya",
+    "name_bn": "ডামুড্যা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 249,
     "district_id": 58,
-    "name": "Damudya",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Naria",
+    "name_bn": "নড়িয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 250,
     "district_id": 58,
-    "name": "Naria",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Jajira",
+    "name_bn": "জাজিরা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 251,
     "district_id": 58,
-    "name": "Jajira",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Bhedarganj",
+    "name_bn": "ভেদরগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 252,
     "district_id": 58,
-    "name": "Bhedarganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Gosairhat",
+    "name_bn": "গোসাইরহাট",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 253,
-    "district_id": 58,
-    "name": "Gosairhat",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 59,
+    "name": "Jhenaigati",
+    "name_bn": "ঝিনাইগাতী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 254,
     "district_id": 59,
-    "name": "Jhenaigati",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Nakla",
+    "name_bn": "নকলা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 255,
     "district_id": 59,
-    "name": "Nakla",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Nalitabari",
+    "name_bn": "নালিতাবাড়ী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 256,
     "district_id": 59,
-    "name": "Nalitabari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Sherpur Sadar",
+    "name_bn": "শেরপুর সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 257,
     "district_id": 59,
-    "name": "Sherpur Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Sreebardi",
+    "name_bn": "শ্রীবরদী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 258,
-    "district_id": 59,
-    "name": "Sreebardi",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 63,
+    "name": "Tangail Sadar",
+    "name_bn": "টাঙ্গাইল সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 259,
     "district_id": 63,
-    "name": "Tangail Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Sakhipur",
+    "name_bn": "সখিপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 260,
     "district_id": 63,
-    "name": "Sakhipur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Basail",
+    "name_bn": "বাসাইল",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 261,
     "district_id": 63,
-    "name": "Basail",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Madhupur",
+    "name_bn": "মধুপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 262,
     "district_id": 63,
-    "name": "Madhupur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Ghatail",
+    "name_bn": "ঘাটাইল",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 263,
     "district_id": 63,
-    "name": "Ghatail",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Kalihati",
+    "name_bn": "কালিহাতী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 264,
     "district_id": 63,
-    "name": "Kalihati",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Nagarpur",
+    "name_bn": "নাগরপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 265,
     "district_id": 63,
-    "name": "Nagarpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Mirzapur",
+    "name_bn": "মির্জাপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 266,
     "district_id": 63,
-    "name": "Mirzapur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Gopalpur",
+    "name_bn": "গোপালপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 267,
     "district_id": 63,
-    "name": "Gopalpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Delduar",
+    "name_bn": "দেলদুয়ার",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 268,
     "district_id": 63,
-    "name": "Delduar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Bhuapur",
+    "name_bn": "ভূঞাপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 269,
     "district_id": 63,
-    "name": "Bhuapur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Dhanbari",
+    "name_bn": "ধনবাড়ী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 270,
-    "district_id": 63,
-    "name": "Dhanbari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 1,
+    "name": "Bagerhat Sadar",
+    "name_bn": "বাগেরহাট সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 271,
     "district_id": 1,
-    "name": "Bagerhat Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Chitalmari",
+    "name_bn": "চিতলমারী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 272,
     "district_id": 1,
-    "name": "Chitalmari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Fakirhat",
+    "name_bn": "ফকিরহাট",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 273,
     "district_id": 1,
-    "name": "Fakirhat",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Kachua",
+    "name_bn": "কচুয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 274,
     "district_id": 1,
-    "name": "Kachua",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Mollahat",
+    "name_bn": "মোল্লাহাট",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 275,
     "district_id": 1,
-    "name": "Mollahat",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Mongla",
+    "name_bn": "মোংলা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 276,
     "district_id": 1,
-    "name": "Mongla",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Morrelganj",
+    "name_bn": "মোরেলগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 277,
     "district_id": 1,
-    "name": "Morrelganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Rampal",
+    "name_bn": "রামপাল",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 278,
     "district_id": 1,
-    "name": "Rampal",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Sarankhola",
+    "name_bn": "শরণখোলা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 279,
-    "district_id": 1,
-    "name": "Sarankhola",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 11,
+    "name": "Damurhuda",
+    "name_bn": "দামুড়হুদা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 280,
     "district_id": 11,
-    "name": "Damurhuda",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Chuadanga Sadar",
+    "name_bn": "চুয়াডাঙ্গা সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 281,
     "district_id": 11,
-    "name": "Chuadanga Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Jibannagar",
+    "name_bn": "জীবননগর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 282,
     "district_id": 11,
-    "name": "Jibannagar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Alamdanga",
+    "name_bn": "আলমডাঙ্গা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 283,
-    "district_id": 11,
-    "name": "Alamdanga",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 23,
+    "name": "Abhaynagar",
+    "name_bn": "অভয়নগর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 284,
     "district_id": 23,
-    "name": "Abhaynagar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Keshabpur",
+    "name_bn": "কেশবপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 285,
     "district_id": 23,
-    "name": "Keshabpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Bagherpara",
+    "name_bn": "বাঘারপাড়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 286,
     "district_id": 23,
-    "name": "Bagherpara",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Jessore Sadar",
+    "name_bn": "যশোর সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 287,
     "district_id": 23,
-    "name": "Jessore Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Chaugachha",
+    "name_bn": "চৌগাছা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 288,
     "district_id": 23,
-    "name": "Chaugachha",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Manirampur",
+    "name_bn": "মণিরামপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 289,
     "district_id": 23,
-    "name": "Manirampur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Jhikargachha",
+    "name_bn": "ঝিকরগাছা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 290,
     "district_id": 23,
-    "name": "Jhikargachha",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Sharsha",
+    "name_bn": "শার্শা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 291,
-    "district_id": 23,
-    "name": "Sharsha",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 25,
+    "name": "Jhenaidah Sadar",
+    "name_bn": "ঝিনাইদহ সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 292,
     "district_id": 25,
-    "name": "Jhenaidah Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Maheshpur",
+    "name_bn": "মহেশপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 293,
     "district_id": 25,
-    "name": "Maheshpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Kaliganj",
+    "name_bn": "কালীগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 294,
     "district_id": 25,
-    "name": "Kaliganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Kotchandpur",
+    "name_bn": "কোটচাঁদপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 295,
     "district_id": 25,
-    "name": "Kotchandpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Shailkupa",
+    "name_bn": "শৈলকুপা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 296,
     "district_id": 25,
-    "name": "Shailkupa",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Harinakunda",
+    "name_bn": "হরিণাকুন্ডু",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 297,
-    "district_id": 25,
-    "name": "Harinakunda",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 28,
+    "name": "Terokhada",
+    "name_bn": "তেরখাদা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 298,
     "district_id": 28,
-    "name": "Terokhada",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Batiaghata",
+    "name_bn": "বটিয়াঘাটা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 299,
     "district_id": 28,
-    "name": "Batiaghata",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Dacope",
+    "name_bn": "দাকোপ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 300,
     "district_id": 28,
-    "name": "Dacope",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Dumuria",
+    "name_bn": "ডুমুরিয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 301,
     "district_id": 28,
-    "name": "Dumuria",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Dighalia",
+    "name_bn": "দিঘলিয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 302,
     "district_id": 28,
-    "name": "Dighalia",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Koyra",
+    "name_bn": "কয়রা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 303,
     "district_id": 28,
-    "name": "Koyra",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Paikgachha",
+    "name_bn": "পাইকগাছা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 304,
     "district_id": 28,
-    "name": "Paikgachha",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Phultala",
+    "name_bn": "ফুলতলা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 305,
     "district_id": 28,
-    "name": "Phultala",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Rupsa",
+    "name_bn": "রূপসা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 306,
-    "district_id": 28,
-    "name": "Rupsa",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 31,
+    "name": "Kushtia Sadar",
+    "name_bn": "কুষ্টিয়া সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 307,
     "district_id": 31,
-    "name": "Kushtia Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Kumarkhali",
+    "name_bn": "কুমারখালী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 308,
     "district_id": 31,
-    "name": "Kumarkhali",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Daulatpur",
+    "name_bn": "দৌলতপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 309,
     "district_id": 31,
-    "name": "Daulatpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Mirpur",
+    "name_bn": "মিরপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 310,
     "district_id": 31,
-    "name": "Mirpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Bheramara",
+    "name_bn": "ভেড়ামারা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 311,
     "district_id": 31,
-    "name": "Bheramara",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Khoksa",
+    "name_bn": "খোকসা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 312,
-    "district_id": 31,
-    "name": "Khoksa",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "district_id": 35,
+    "name": "Magura Sadar",
+    "name_bn": "মাগুরা সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 313,
     "district_id": 35,
-    "name": "Magura Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Mohammadpur",
+    "name_bn": "মহম্মদপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 314,
     "district_id": 35,
-    "name": "Mohammadpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.947Z",
-    "updatedAt": "2025-12-21T19:10:11.947Z"
+    "name": "Shalikha",
+    "name_bn": "শালিখা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 315,
     "district_id": 35,
-    "name": "Shalikha",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Sreepur",
+    "name_bn": "শ্রীপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 316,
-    "district_id": 35,
-    "name": "Sreepur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "district_id": 37,
+    "name": "Gangni",
+    "name_bn": "গাংনী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 317,
     "district_id": 37,
-    "name": "Gangni",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Mujibnagar",
+    "name_bn": "মুজিবনগর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 318,
     "district_id": 37,
-    "name": "Mujibnagar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Meherpur Sadar",
+    "name_bn": "মেহেরপুর সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 319,
-    "district_id": 37,
-    "name": "Meherpur Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "district_id": 42,
+    "name": "Narail Sadar",
+    "name_bn": "নড়াইল সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 320,
     "district_id": 42,
-    "name": "Narail Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Lohagara",
+    "name_bn": "লোহাগড়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 321,
     "district_id": 42,
-    "name": "Lohagara",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Kalia",
+    "name_bn": "কালিয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 322,
-    "district_id": 42,
-    "name": "Kalia",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "district_id": 57,
+    "name": "Satkhira Sadar",
+    "name_bn": "সাতক্ষীরা সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 323,
     "district_id": 57,
-    "name": "Satkhira Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Assasuni",
+    "name_bn": "আশাশুনি",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 324,
     "district_id": 57,
-    "name": "Assasuni",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Debhata",
+    "name_bn": "দেবহাটা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 325,
     "district_id": 57,
-    "name": "Debhata",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Tala",
+    "name_bn": "তালা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 326,
     "district_id": 57,
-    "name": "Tala",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Kalaroa",
+    "name_bn": "কলারোয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 327,
     "district_id": 57,
-    "name": "Kalaroa",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Kaliganj",
+    "name_bn": "কালিগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 328,
     "district_id": 57,
-    "name": "Kaliganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Shyamnagar",
+    "name_bn": "শ্যামনগর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 329,
-    "district_id": 57,
-    "name": "Shyamnagar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "district_id": 6,
+    "name": "Adamdighi",
+    "name_bn": "আদমদীঘি",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 330,
     "district_id": 6,
-    "name": "Adamdighi",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Bogra Sadar",
+    "name_bn": "বগুড়া সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 331,
     "district_id": 6,
-    "name": "Bogra Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Sherpur",
+    "name_bn": "শেরপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 332,
     "district_id": 6,
-    "name": "Sherpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Dhunat",
+    "name_bn": "ধুনট",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 333,
     "district_id": 6,
-    "name": "Dhunat",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Dhupchanchia",
+    "name_bn": "দুপচাঁচিয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 334,
     "district_id": 6,
-    "name": "Dhupchanchia",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Gabtali",
+    "name_bn": "গাবতলী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 335,
     "district_id": 6,
-    "name": "Gabtali",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Kahaloo",
+    "name_bn": "কাহালু",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 336,
     "district_id": 6,
-    "name": "Kahaloo",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Nandigram",
+    "name_bn": "নন্দীগ্রাম",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 337,
     "district_id": 6,
-    "name": "Nandigram",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Sahajanpur",
+    "name_bn": "শাজাহানপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 338,
     "district_id": 6,
-    "name": "Sahajanpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Sariakandi",
+    "name_bn": "সারিয়াকান্দি",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 339,
     "district_id": 6,
-    "name": "Sariakandi",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Shibganj",
+    "name_bn": "শিবগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 340,
     "district_id": 6,
-    "name": "Shibganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Sonatala",
+    "name_bn": "সোনাতলা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 341,
     "district_id": 6,
-    "name": "Sonatala",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Mokamtola",
+    "name_bn": "মোকামতলা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 342,
     "district_id": 26,
     "name": "Joypurhat Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name_bn": "জয়পুরহাট সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 343,
     "district_id": 26,
     "name": "Akkelpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name_bn": "আক্কেলপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 344,
     "district_id": 26,
     "name": "Kalai",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name_bn": "কালাই",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 345,
     "district_id": 26,
     "name": "Khetlal",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name_bn": "ক্ষেতলাল",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 346,
     "district_id": 26,
     "name": "Panchbibi",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name_bn": "পাঁচবিবি",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 347,
     "district_id": 41,
     "name": "Naogaon Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name_bn": "নওগাঁ সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 348,
     "district_id": 41,
     "name": "Mohadevpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name_bn": "মহাদেবপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 349,
     "district_id": 41,
     "name": "Manda",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name_bn": "মান্দা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 350,
     "district_id": 41,
     "name": "Niamatpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name_bn": "নিয়ামতপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 351,
     "district_id": 41,
     "name": "Atrai",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name_bn": "আত্রাই",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 352,
     "district_id": 41,
     "name": "Raninagar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name_bn": "রাণীনগর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 353,
     "district_id": 41,
     "name": "Patnitala",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name_bn": "পত্নীতলা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 354,
     "district_id": 41,
     "name": "Dhamoirhat",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name_bn": "ধামইরহাট",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 355,
     "district_id": 41,
     "name": "Sapahar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name_bn": "সাপাহার",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 356,
     "district_id": 41,
     "name": "Porsha",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name_bn": "পোরশা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 357,
     "district_id": 41,
     "name": "Badalgachhi",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name_bn": "বদলগাছী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 358,
     "district_id": 45,
     "name": "Natore Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name_bn": "নাটোর সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 359,
     "district_id": 45,
     "name": "Baraigram",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name_bn": "বড়াইগ্রাম",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 360,
     "district_id": 45,
     "name": "Bagatipara",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name_bn": "বাগাতিপাড়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 361,
     "district_id": 45,
     "name": "Lalpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name_bn": "লালপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 362,
     "district_id": 45,
     "name": "Gurudaspur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name_bn": "গুরুদাসপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 363,
     "district_id": 45,
     "name": "Singra",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name_bn": "সিংড়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 364,
-    "district_id": 9,
-    "name": "Bholahat",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "district_id": 45,
+    "name": "Naldanga",
+    "name_bn": "নলডাঙ্গা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 365,
     "district_id": 9,
-    "name": "Gomastapur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Bholahat",
+    "name_bn": "ভোলাহাট",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 366,
     "district_id": 9,
-    "name": "Nachole",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Gomastapur",
+    "name_bn": "গোমস্তাপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 367,
     "district_id": 9,
-    "name": "Chapainawabganj Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Nachole",
+    "name_bn": "নাচোল",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 368,
     "district_id": 9,
-    "name": "Shibganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Chapainawabganj Sadar",
+    "name_bn": "চাঁপাইনবাবগঞ্জ সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 369,
-    "district_id": 49,
-    "name": "Atgharia",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "district_id": 9,
+    "name": "Shibganj",
+    "name_bn": "শিবগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 370,
     "district_id": 49,
-    "name": "Bera",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Atgharia",
+    "name_bn": "আটঘরিয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 371,
     "district_id": 49,
-    "name": "Bhangura",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Bera",
+    "name_bn": "বেড়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 372,
     "district_id": 49,
-    "name": "Chatmohar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Bhangura",
+    "name_bn": "ভাঙ্গুড়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 373,
     "district_id": 49,
-    "name": "Faridpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Chatmohar",
+    "name_bn": "চাটমোহর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 374,
     "district_id": 49,
-    "name": "Ishwardi",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Faridpur",
+    "name_bn": "ফরিদপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 375,
     "district_id": 49,
-    "name": "Pabna Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Ishwardi",
+    "name_bn": "ঈশ্বরদী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 376,
     "district_id": 49,
-    "name": "Santhia",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Pabna Sadar",
+    "name_bn": "পাবনা সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 377,
     "district_id": 49,
-    "name": "Sujanagar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Santhia",
+    "name_bn": "সাঁথিয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 378,
-    "district_id": 54,
-    "name": "Bagha",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "district_id": 49,
+    "name": "Sujanagar",
+    "name_bn": "সুজানগর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 379,
     "district_id": 54,
-    "name": "Bagmara",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Bagha",
+    "name_bn": "বাঘা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 380,
     "district_id": 54,
-    "name": "Charghat",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Bagmara",
+    "name_bn": "বাগমারা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 381,
     "district_id": 54,
-    "name": "Durgapur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Charghat",
+    "name_bn": "চারঘাট",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 382,
     "district_id": 54,
-    "name": "Godagari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Durgapur",
+    "name_bn": "দুর্গাপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 383,
     "district_id": 54,
-    "name": "Mohanpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Godagari",
+    "name_bn": "গোদাগাড়ী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 384,
     "district_id": 54,
-    "name": "Paba",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Mohanpur",
+    "name_bn": "মোহনপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 385,
     "district_id": 54,
-    "name": "Puthia",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Paba",
+    "name_bn": "পবা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 386,
     "district_id": 54,
-    "name": "Tanore",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Puthia",
+    "name_bn": "পুঠিয়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 387,
-    "district_id": 60,
-    "name": "Sirajganj Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "district_id": 54,
+    "name": "Tanore",
+    "name_bn": "তানোর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 388,
     "district_id": 60,
-    "name": "Belkuchi",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Sirajganj Sadar",
+    "name_bn": "সিরাজগঞ্জ সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 389,
     "district_id": 60,
-    "name": "Chauhali",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Belkuchi",
+    "name_bn": "বেলকুচি",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 390,
     "district_id": 60,
-    "name": "Kamarkhanda",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Chauhali",
+    "name_bn": "চৌহালী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 391,
     "district_id": 60,
-    "name": "Kazipur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Kamarkhanda",
+    "name_bn": "কামারখন্দ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 392,
     "district_id": 60,
-    "name": "Raiganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Kazipur",
+    "name_bn": "কাজিপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 393,
     "district_id": 60,
-    "name": "Shahjadpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Raiganj",
+    "name_bn": "রায়গঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 394,
     "district_id": 60,
-    "name": "Tarash",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Shahjadpur",
+    "name_bn": "শাহজাদপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 395,
     "district_id": 60,
-    "name": "Ullahpara",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Tarash",
+    "name_bn": "তাড়াশ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 396,
-    "district_id": 15,
-    "name": "Birampur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "district_id": 60,
+    "name": "Ullahpara",
+    "name_bn": "উল্লাপাড়া",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 397,
     "district_id": 15,
-    "name": "Birganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Birampur",
+    "name_bn": "বিরামপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 398,
     "district_id": 15,
-    "name": "Biral",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Birganj",
+    "name_bn": "বীরগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 399,
     "district_id": 15,
-    "name": "Bochaganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Biral",
+    "name_bn": "বিরল",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 400,
     "district_id": 15,
-    "name": "Chirirbandar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Bochaganj",
+    "name_bn": "বোচাগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 401,
     "district_id": 15,
-    "name": "Phulbari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Chirirbandar",
+    "name_bn": "চিরিরবন্দর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 402,
     "district_id": 15,
-    "name": "Ghoraghat",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Phulbari",
+    "name_bn": "ফুলবাড়ী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 403,
     "district_id": 15,
-    "name": "Hakimpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Ghoraghat",
+    "name_bn": "ঘোড়াঘাট",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 404,
     "district_id": 15,
-    "name": "Kaharole",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Hakimpur",
+    "name_bn": "হাকিমপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 405,
     "district_id": 15,
-    "name": "Khansama",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Kaharole",
+    "name_bn": "কাহারোল",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 406,
     "district_id": 15,
-    "name": "Dinajpur Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Khansama",
+    "name_bn": "খানসামা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 407,
     "district_id": 15,
-    "name": "Nawabganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Dinajpur Sadar",
+    "name_bn": "দিনাজপুর সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 408,
     "district_id": 15,
-    "name": "Parbatipur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Nawabganj",
+    "name_bn": "নবাবগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 409,
-    "district_id": 18,
-    "name": "Fulchhari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "district_id": 15,
+    "name": "Parbatipur",
+    "name_bn": "পার্বতীপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 410,
     "district_id": 18,
-    "name": "Gaibandha Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Fulchhari",
+    "name_bn": "ফুলছড়ি",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 411,
     "district_id": 18,
-    "name": "Gobindaganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Gaibandha Sadar",
+    "name_bn": "গাইবান্ধা সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 412,
     "district_id": 18,
-    "name": "Palashbari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Gobindaganj",
+    "name_bn": "গোবিন্দগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 413,
     "district_id": 18,
-    "name": "Sadullapur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Palashbari",
+    "name_bn": "পলাশবাড়ী",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 414,
     "district_id": 18,
-    "name": "Saghata",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Sadullapur",
+    "name_bn": "সাদুল্লাপুর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 415,
     "district_id": 18,
-    "name": "Sundarganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Saghata",
+    "name_bn": "সাঘাটা",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 416,
-    "district_id": 30,
-    "name": "Kurigram Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "district_id": 18,
+    "name": "Sundarganj",
+    "name_bn": "সুন্দরগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.920Z"
   },
   {
     "_id": 417,
     "district_id": 30,
-    "name": "Nageshwari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Kurigram Sadar",
+    "name_bn": "কুড়িগ্রাম সদর",
+    "createdAt": "2026-12-07T23:06:01.920Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 418,
     "district_id": 30,
-    "name": "Bhurungamari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Nageshwari",
+    "name_bn": "নাগেশ্বরী",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 419,
     "district_id": 30,
-    "name": "Phulbari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Bhurungamari",
+    "name_bn": "ভূরুঙ্গামারী",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 420,
     "district_id": 30,
-    "name": "Rajarhat",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Phulbari",
+    "name_bn": "ফুলবাড়ী",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 421,
     "district_id": 30,
-    "name": "Ulipur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Rajarhat",
+    "name_bn": "রাজারহাট",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 422,
     "district_id": 30,
-    "name": "Chilmari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Ulipur",
+    "name_bn": "উলিপুর",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 423,
     "district_id": 30,
-    "name": "Rowmari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Chilmari",
+    "name_bn": "চিলমারী",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 424,
     "district_id": 30,
-    "name": "Char Rajibpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Rowmari",
+    "name_bn": "রৌমারী",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 425,
-    "district_id": 33,
-    "name": "Lalmonirhat Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "district_id": 30,
+    "name": "Char Rajibpur",
+    "name_bn": "চর রাজিবপুর",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 426,
     "district_id": 33,
-    "name": "Aditmari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Lalmonirhat Sadar",
+    "name_bn": "লালমনিরহাট সদর",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 427,
     "district_id": 33,
-    "name": "Kaliganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Aditmari",
+    "name_bn": "আদিতমারী",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 428,
     "district_id": 33,
-    "name": "Hatibandha",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Kaliganj",
+    "name_bn": "কালীগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 429,
     "district_id": 33,
-    "name": "Patgram",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Hatibandha",
+    "name_bn": "হাতীবান্ধা",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 430,
-    "district_id": 47,
-    "name": "Nilphamari Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "district_id": 33,
+    "name": "Patgram",
+    "name_bn": "পাটগ্রাম",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 431,
     "district_id": 47,
-    "name": "Saidpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Nilphamari Sadar",
+    "name_bn": "নীলফামারী সদর",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 432,
     "district_id": 47,
-    "name": "Jaldhaka",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Saidpur",
+    "name_bn": "সৈয়দপুর",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 433,
     "district_id": 47,
-    "name": "Kishoreganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Jaldhaka",
+    "name_bn": "জলঢাকা",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 434,
     "district_id": 47,
-    "name": "Domar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Kishoreganj",
+    "name_bn": "কিশোরগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 435,
     "district_id": 47,
-    "name": "Dimla",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Domar",
+    "name_bn": "ডোমার",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 436,
-    "district_id": 50,
-    "name": "Panchagarh Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "district_id": 47,
+    "name": "Dimla",
+    "name_bn": "ডিমলা",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 437,
     "district_id": 50,
-    "name": "Debiganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Panchagarh Sadar",
+    "name_bn": "পঞ্চগড় সদর",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 438,
     "district_id": 50,
-    "name": "Boda",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Debiganj",
+    "name_bn": "দেবীগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 439,
     "district_id": 50,
-    "name": "Atwari",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Boda",
+    "name_bn": "বোদা",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 440,
     "district_id": 50,
-    "name": "Tetulia",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Atwari",
+    "name_bn": "আটোয়ারী",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 441,
-    "district_id": 56,
-    "name": "Badarganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "district_id": 50,
+    "name": "Tetulia",
+    "name_bn": "তেঁতুলিয়া",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 442,
     "district_id": 56,
-    "name": "Mithapukur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Badarganj",
+    "name_bn": "বদরগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 443,
     "district_id": 56,
-    "name": "Gangachara",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Mithapukur",
+    "name_bn": "মিঠাপুকুর",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 444,
     "district_id": 56,
-    "name": "Kaunia",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Gangachara",
+    "name_bn": "গংগাচড়া",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 445,
     "district_id": 56,
-    "name": "Rangpur Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Kaunia",
+    "name_bn": "কাউনিয়া",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 446,
     "district_id": 56,
-    "name": "Pirgachha",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Rangpur Sadar",
+    "name_bn": "রংপুর সদর",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 447,
     "district_id": 56,
-    "name": "Pirganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Pirgachha",
+    "name_bn": "পীরগাছা",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 448,
     "district_id": 56,
-    "name": "Taraganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Pirganj",
+    "name_bn": "পীরগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 449,
-    "district_id": 64,
-    "name": "Thakurgaon Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "district_id": 56,
+    "name": "Taraganj",
+    "name_bn": "তারাগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 450,
     "district_id": 64,
-    "name": "Pirganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Thakurgaon Sadar",
+    "name_bn": "ঠাকুরগাঁও সদর",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 451,
     "district_id": 64,
-    "name": "Baliadangi",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Pirganj",
+    "name_bn": "পীরগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 452,
     "district_id": 64,
-    "name": "Haripur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Baliadangi",
+    "name_bn": "বালিয়াডাঙ্গী",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 453,
     "district_id": 64,
-    "name": "Ranisankail",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Haripur",
+    "name_bn": "হরিপুর",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 454,
-    "district_id": 21,
-    "name": "Ajmiriganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "district_id": 64,
+    "name": "Ranisankail",
+    "name_bn": "রাণীশংকৈল",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 455,
     "district_id": 21,
-    "name": "Baniachang",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Ajmiriganj",
+    "name_bn": "আজমিরীগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 456,
     "district_id": 21,
-    "name": "Bahubal",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Baniachang",
+    "name_bn": "বানিয়াচং",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 457,
     "district_id": 21,
-    "name": "Chunarughat",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Bahubal",
+    "name_bn": "বাহুবল",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 458,
     "district_id": 21,
-    "name": "Habiganj Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Chunarughat",
+    "name_bn": "চুনারুঘাট",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 459,
     "district_id": 21,
-    "name": "Lakhai",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Habiganj Sadar",
+    "name_bn": "হবিগঞ্জ সদর",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 460,
     "district_id": 21,
-    "name": "Madhabpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Lakhai",
+    "name_bn": "লাখাই",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 461,
     "district_id": 21,
-    "name": "Nabiganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Madhabpur",
+    "name_bn": "মাধবপুর",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 462,
     "district_id": 21,
-    "name": "Shaistagonj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Nabiganj",
+    "name_bn": "নবীগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 463,
-    "district_id": 38,
-    "name": "Moulvibazar Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "district_id": 21,
+    "name": "Shaistagonj",
+    "name_bn": "শায়েস্তাগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 464,
     "district_id": 38,
-    "name": "Barlekha",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Moulvibazar Sadar",
+    "name_bn": "মৌলভীবাজার সদর",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 465,
     "district_id": 38,
-    "name": "Juri",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Barlekha",
+    "name_bn": "বড়লেখা",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 466,
     "district_id": 38,
-    "name": "Kamalganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Juri",
+    "name_bn": "জুড়ী",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 467,
     "district_id": 38,
-    "name": "Kulaura",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Kamalganj",
+    "name_bn": "কমলগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 468,
     "district_id": 38,
-    "name": "Rajnagar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Kulaura",
+    "name_bn": "কুলাউড়া",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 469,
     "district_id": 38,
-    "name": "Sreemangal",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Rajnagar",
+    "name_bn": "রাজনগর",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 470,
-    "district_id": 61,
-    "name": "Bishwamvarpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "district_id": 38,
+    "name": "Sreemangal",
+    "name_bn": "শ্রীমঙ্গল",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 471,
     "district_id": 61,
-    "name": "Chhatak",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Bishwamvarpur",
+    "name_bn": "বিশ্বম্ভরপুর",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 472,
     "district_id": 61,
-    "name": "Derai",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Chhatak",
+    "name_bn": "ছাতক",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 473,
     "district_id": 61,
-    "name": "Dharampasha",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Derai",
+    "name_bn": "দিরাই",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 474,
     "district_id": 61,
-    "name": "Dowarabazar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Dharampasha",
+    "name_bn": "ধর্মপাশা",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 475,
     "district_id": 61,
-    "name": "Jagannathpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Dowarabazar",
+    "name_bn": "দোয়ারাবাজার",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 476,
     "district_id": 61,
-    "name": "Jamalganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Jagannathpur",
+    "name_bn": "জগন্নাথপুর",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 477,
     "district_id": 61,
-    "name": "Sulla",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Jamalganj",
+    "name_bn": "জামালগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 478,
     "district_id": 61,
-    "name": "Sunamganj Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Sulla",
+    "name_bn": "শাল্লা",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 479,
     "district_id": 61,
-    "name": "Shanthiganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Sunamganj Sadar",
+    "name_bn": "সুনামগঞ্জ সদর",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 480,
     "district_id": 61,
-    "name": "Tahirpur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Shanthiganj",
+    "name_bn": "শান্তিগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 481,
-    "district_id": 62,
-    "name": "Sylhet Sadar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "district_id": 61,
+    "name": "Tahirpur",
+    "name_bn": "তাহিরপুর",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 482,
     "district_id": 62,
-    "name": "Beanibazar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Sylhet Sadar",
+    "name_bn": "সিলেট সদর",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 483,
     "district_id": 62,
-    "name": "Bishwanath",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Beanibazar",
+    "name_bn": "বিয়ানীবাজার",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 484,
     "district_id": 62,
-    "name": "Dakshin Surma",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Bishwanath",
+    "name_bn": "বিশ্বনাথ",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 485,
     "district_id": 62,
-    "name": "Balaganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Dakshin Surma",
+    "name_bn": "দক্ষিণ সুরমা",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 486,
     "district_id": 62,
-    "name": "Companiganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Balaganj",
+    "name_bn": "বালাগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 487,
     "district_id": 62,
-    "name": "Fenchuganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Companiganj",
+    "name_bn": "কোম্পানীগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 488,
     "district_id": 62,
-    "name": "Golapganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Fenchuganj",
+    "name_bn": "ফেঞ্চুগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 489,
     "district_id": 62,
-    "name": "Gowainghat",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Golapganj",
+    "name_bn": "গোলাপগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 490,
     "district_id": 62,
-    "name": "Jaintiapur",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Gowainghat",
+    "name_bn": "গোয়াইনঘাট",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 491,
     "district_id": 62,
-    "name": "Kanaighat",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Jaintiapur",
+    "name_bn": "জৈন্তাপুর",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 492,
     "district_id": 62,
-    "name": "Zakiganj",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Kanaighat",
+    "name_bn": "কানাইঘাট",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 493,
     "district_id": 62,
-    "name": "Osmaninagar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name": "Zakiganj",
+    "name_bn": "জকিগঞ্জ",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 494,
-    "district_id": 13,
-    "name": "Eidgaon",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "district_id": 62,
+    "name": "Osmaninagar",
+    "name_bn": "ওসমানীনগর",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   },
   {
     "_id": 495,
+    "district_id": 13,
+    "name": "Eidgaon",
+    "name_bn": "ঈদগাঁও",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
+  },
+  {
+    "_id": 496,
     "district_id": 61,
     "name": "Madhyanagar",
-    "name_bn": null,
-    "createdAt": "2025-12-21T19:10:11.948Z",
-    "updatedAt": "2025-12-21T19:10:11.948Z"
+    "name_bn": "মধ্যনগর",
+    "createdAt": "2026-12-07T23:06:01.921Z",
+    "updatedAt": "2026-12-07T23:06:01.921Z"
   }
 ]
