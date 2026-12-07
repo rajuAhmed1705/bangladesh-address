@@ -251,8 +251,10 @@ suggest("kaligonj", { within: { district: "Gazipur" }, limit: 5 })
 //   {
 //     type: "upazila",
 //     name: "Kaliganj",
+//     nameBn: "কালীগঞ্জ",
 //     path: { division: "Dhaka", district: "Gazipur", upazila: "Kaliganj" },
 //     label: "Kaliganj, Gazipur, Dhaka",
+//     labelBn: "কালীগঞ্জ, গাজীপুর, ঢাকা",
 //     score: 0.89
 //   }
 // ]
