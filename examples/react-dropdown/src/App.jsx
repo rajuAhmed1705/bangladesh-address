@@ -5,6 +5,8 @@ import {
   upazilaNamesOf,
   thanaNamesOf,
 } from '@bangladeshi/bangladesh-address'
+// Only for the line at the bottom of the demo. An address form does not need it.
+import { version } from '@bangladeshi/bangladesh-address/package.json'
 import './App.css'
 
 const App = () => {
@@ -116,6 +118,18 @@ const App = () => {
         {upazila && <span>Upazila: {upazila}</span>}
         {thana && <span>Thana: {thana}</span>}
       </div>
+
+      <footer>
+        Data from{' '}
+        <a href="https://www.npmjs.com/package/@bangladeshi/bangladesh-address">
+          @bangladeshi/bangladesh-address
+        </a>{' '}
+        {version}. See the{' '}
+        <a href="https://github.com/rajuAhmed1705/bangladesh-address/tree/master/examples/react-dropdown">
+          source of this example
+        </a>
+        .
+      </footer>
     </div>
   )
 }
