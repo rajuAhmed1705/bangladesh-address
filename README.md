@@ -7,6 +7,10 @@
 
 Divisions, districts, upazilas and thanas of Bangladesh as a typed npm package with zero dependencies. Use it to build address forms and cascading dropdowns, validate location names, or look up which district and division a place belongs to. The same data is also available as SQL and MongoDB dumps and as plain JSON for projects that do not use JavaScript.
 
+**[Try the live demo](https://rajuahmed1705.github.io/bangladesh-address/)** to see the dropdowns work in your browser.
+
+[![Cascading dropdowns for division, district, upazila and thana](https://raw.githubusercontent.com/rajuAhmed1705/bangladesh-address/master/docs/demo.png)](https://rajuahmed1705.github.io/bangladesh-address/)
+
 ## Quick Start
 
 ```bash
@@ -485,7 +489,7 @@ Notes:
 
 ## Example: cascading dropdown
 
-See [examples/react-dropdown/](examples/react-dropdown/) for a small React example with cascading Division → District → Upazila or Thana `<select>` dropdowns.
+See [examples/react-dropdown/](examples/react-dropdown/) for a small React example with cascading Division → District → Upazila or Thana `<select>` dropdowns. The same example runs as the [live demo](https://rajuahmed1705.github.io/bangladesh-address/).
 
 ## Data sources
 
