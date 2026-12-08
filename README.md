@@ -9,7 +9,7 @@ Divisions, districts, upazilas and thanas of Bangladesh as a typed npm package w
 
 **[Try the live demo](https://rajuahmed1705.github.io/bangladesh-address/)** to see the dropdowns work in your browser.
 
-[![Cascading dropdowns for division, district, upazila and thana](https://raw.githubusercontent.com/rajuAhmed1705/bangladesh-address/master/docs/demo.png)](https://rajuahmed1705.github.io/bangladesh-address/)
+[![Cascading dropdowns for division, district, upazila and thana, with a switch between English and Bengali names](https://raw.githubusercontent.com/rajuAhmed1705/bangladesh-address/master/docs/demo.png)](https://rajuahmed1705.github.io/bangladesh-address/)
 
 ## Quick Start
 
@@ -489,7 +489,7 @@ Notes:
 
 ## Example: cascading dropdown
 
-See [examples/react-dropdown/](examples/react-dropdown/) for a small React example with cascading Division → District → Upazila or Thana `<select>` dropdowns. The same example runs as the [live demo](https://rajuahmed1705.github.io/bangladesh-address/).
+See [examples/react-dropdown/](examples/react-dropdown/) for a small React example with cascading Division → District → Upazila or Thana `<select>` dropdowns and a switch between English and Bengali names. The same example runs as the [live demo](https://rajuahmed1705.github.io/bangladesh-address/).
 
 ## Data sources
 
