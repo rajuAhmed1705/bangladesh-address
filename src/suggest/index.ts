@@ -12,16 +12,25 @@ import {
   SuggestUnitType,
 } from "../types";
 import {
+  districtAliases,
+  divisionAliases,
   expandSearchQuery,
   normalizeDistrictName,
   normalizeDivisionName,
 } from "../aliases";
+
+interface AliasName {
+  lower: string;
+  words: string[];
+  folded: string;
+}
 
 interface IndexedEntry {
   result: Omit<SuggestResult, "score">;
   nameLower: string;
   wordsLower: string[];
   foldedName: string;
+  aliases?: AliasName[];
   nameBnNorm?: string;
   bnWords?: string[];
   divisionLower: string;
@@ -36,6 +45,11 @@ const TYPE_RANK: Record<SuggestUnitType, number> = {
 };
 
 const DEFAULT_LIMIT = 10;
+
+// A match on an alternative spelling counts a little less than the same match on
+// a name, so a place whose real name matches equally well stays first
+// ("khagrachh" finds the upazila Khagrachhari before the district Khagrachari).
+const ALIAS_PENALTY = 0.02;
 const MAX_QUERY_LENGTH = 64;
 
 const cleanText = (value: string): string =>
@@ -54,6 +68,27 @@ const foldSounds = (value: string): string =>
     .replace(/z/g, "j")
     .replace(/oo|ou/g, "u")
     .replace(/g[ou]n[jg]/g, "ganj");
+
+// Alternative spellings of each division or district, by its lower-case dataset name.
+// They are scored like the name itself, so an incomplete or misspelled alternative
+// spelling ("chitt", "chitagong") still finds the place.
+const aliasNamesByCanonical = (
+  aliases: Readonly<Record<string, string>>
+): Map<string, AliasName[]> => {
+  const byCanonical = new Map<string, AliasName[]>();
+  for (const [alias, canonical] of Object.entries(aliases)) {
+    const lower = cleanText(alias).toLowerCase();
+    const key = canonical.toLowerCase();
+    byCanonical.set(key, [
+      ...(byCanonical.get(key) ?? []),
+      { lower, words: lower.split(/[\s-]+/), folded: foldSounds(lower) },
+    ]);
+  }
+  return byCanonical;
+};
+
+const divisionAliasNames = aliasNamesByCanonical(divisionAliases);
+const districtAliasNames = aliasNamesByCanonical(districtAliases);
 
 // Lookup maps for Bengali names of divisions and districts
 const divisionBnByLower = new Map<string, string>(
@@ -91,6 +126,7 @@ const buildIndex = (): IndexedEntry[] => {
       nameLower,
       wordsLower: nameLower.split(/[\s-]+/),
       foldedName: foldSounds(nameLower),
+      aliases: divisionAliasNames.get(nameLower),
       nameBnNorm,
       bnWords: nameBnNorm.split(/[\s-]+/),
       divisionLower: nameLower,
@@ -114,6 +150,7 @@ const buildIndex = (): IndexedEntry[] => {
       nameLower,
       wordsLower: nameLower.split(/[\s-]+/),
       foldedName: foldSounds(nameLower),
+      aliases: districtAliasNames.get(nameLower),
       nameBnNorm,
       bnWords: nameBnNorm.split(/[\s-]+/),
       divisionLower: divLower,
@@ -242,7 +279,8 @@ const scoreTermAgainstCandidate = (
   candidate: string,
   candidateWords: string[],
   foldedQuery?: string,
-  foldedCandidate?: string
+  foldedCandidate?: string,
+  matchInside = true
 ): number => {
   if (!query || !candidate) {
     return 0;
@@ -266,7 +304,7 @@ const scoreTermAgainstCandidate = (
     return 0.89;
   }
 
-  if (candidate.includes(query)) {
+  if (matchInside && candidate.includes(query)) {
     return 0.72 + 0.08 * (query.length / candidate.length);
   }
 
@@ -394,6 +432,23 @@ export const suggest = (
       );
       if (enScore > bestScore) {
         bestScore = enScore;
+      }
+
+      for (const alias of entry.aliases ?? []) {
+        // No match on letters from the middle of an alternative spelling:
+        // "ish" should not find Barisal through "Barishal".
+        const aliasScore =
+          scoreTermAgainstCandidate(
+            queries[i],
+            alias.lower,
+            alias.words,
+            foldedQueries[i],
+            alias.folded,
+            false
+          ) - ALIAS_PENALTY;
+        if (aliasScore > bestScore) {
+          bestScore = aliasScore;
+        }
       }
     }
 
