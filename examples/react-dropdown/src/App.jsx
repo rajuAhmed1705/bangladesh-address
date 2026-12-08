@@ -5,6 +5,7 @@ import {
   upazilaNamesOf,
   thanaNamesOf,
 } from '@bangladeshi/bangladesh-address'
+// Only for the line at the bottom of the demo. An address form does not need it.
 import { version } from '@bangladeshi/bangladesh-address/package.json'
 import './App.css'
 

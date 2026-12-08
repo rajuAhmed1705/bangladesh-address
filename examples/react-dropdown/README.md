@@ -26,3 +26,5 @@ It shows the data of the package version in `package-lock.json`. To move the dem
 ```bash
 npm update @bangladeshi/bangladesh-address
 ```
+
+For a new major version, run `npm install @bangladeshi/bangladesh-address@latest` instead.

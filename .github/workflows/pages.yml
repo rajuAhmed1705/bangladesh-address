@@ -34,13 +34,14 @@ jobs:
       - run: npm run lint
       - run: npm run build
       - uses: actions/upload-pages-artifact@v5
-        if: github.event_name != 'pull_request'
+        if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
         with:
           path: examples/react-dropdown/dist
 
   deploy:
     needs: build
-    if: github.event_name != 'pull_request'
+    # Only master can deploy. A manual run on another branch only builds.
+    if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     permissions:
       pages: write
