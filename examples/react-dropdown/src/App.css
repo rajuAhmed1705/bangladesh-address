@@ -41,13 +41,22 @@ h1 {
 
 .language button:last-child {
   border-radius: 0 6px 6px 0;
-  border-left: 0;
+  /* the two borders in the middle lie on top of each other */
+  margin-left: -1px;
 }
 
 .language button[aria-pressed='true'] {
+  position: relative;
   background: #222;
   border-color: #222;
   color: #fff;
+}
+
+/* keep the whole focus ring visible where the buttons touch */
+.language button:focus-visible {
+  position: relative;
+  z-index: 1;
+  outline-offset: 2px;
 }
 
 .row {
@@ -79,7 +88,7 @@ select:disabled {
   font-size: 14px;
 }
 
-.result span {
+.result > span {
   display: inline-block;
   margin-right: 16px;
 }

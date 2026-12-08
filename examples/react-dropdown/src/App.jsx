@@ -28,7 +28,8 @@ const App = () => {
   // chosen language. So the selection stays when the language changes, and the
   // English name can be passed to the other functions of the package.
 
-  // The Bengali lists have the same order as the English ones
+  // For divisions and districts, the Bengali list has the same order as the
+  // English one
   const divisionOptions = useMemo(() => {
     const namesBn = allDivisionBn()
     return allDivision().map((name, i) => ({
@@ -47,13 +48,14 @@ const App = () => {
     }))
   }, [division, bengali])
 
-  // Upazila and thana objects have both names
+  // Upazila and thana objects have both names. In the types the Bengali name
+  // is optional, so the English name is the fallback.
   const upazilaOptions = useMemo(
     () =>
       district
         ? upazilasOf(district).map((item) => ({
             value: item.upazila,
-            label: bengali ? item.upazilaBn : item.upazila,
+            label: (bengali && item.upazilaBn) || item.upazila,
           }))
         : [],
     [district, bengali],
@@ -63,7 +65,7 @@ const App = () => {
       district
         ? thanasOf(district).map((item) => ({
             value: item.thana,
-            label: bengali ? item.thanaBn : item.thana,
+            label: (bengali && item.thanaBn) || item.thana,
           }))
         : [],
     [district, bengali],
@@ -98,15 +100,22 @@ const App = () => {
     value,
     onChange,
     disabled: options.length === 0,
-    lang: language,
   })
 
+  // lang tells screen readers and browsers which language a name is in
   const renderOptions = (options) =>
     options.map(({ value, label }) => (
-      <option key={value} value={value}>
+      <option key={value} value={value} lang={language}>
         {label}
       </option>
     ))
+
+  const selected = (title, options, value) =>
+    value && (
+      <span>
+        {title}: <span lang={language}>{labelOf(options, value)}</span>
+      </span>
+    )
 
   return (
     <div className="card">
@@ -166,11 +175,11 @@ const App = () => {
         )}
       </div>
 
-      <div className="result" lang={language}>
-        {division && <span>Division: {labelOf(divisionOptions, division)}</span>}
-        {district && <span>District: {labelOf(districtOptions, district)}</span>}
-        {upazila && <span>Upazila: {labelOf(upazilaOptions, upazila)}</span>}
-        {thana && <span>Thana: {labelOf(thanaOptions, thana)}</span>}
+      <div className="result">
+        {selected('Division', divisionOptions, division)}
+        {selected('District', districtOptions, district)}
+        {selected('Upazila', upazilaOptions, upazila)}
+        {selected('Thana', thanaOptions, thana)}
       </div>
 
       <footer>
