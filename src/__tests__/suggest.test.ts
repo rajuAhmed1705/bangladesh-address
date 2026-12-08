@@ -68,6 +68,27 @@ describe("suggest", () => {
       expect(partial.score).toBeLessThan(1);
     });
 
+    it("keeps a real name first when an alternative spelling of another place matches equally well", () => {
+      // "Khagrachhari" is an upazila, and also an alternative spelling of the district Khagrachari
+      const khagrachh = suggest("khagrachh");
+      expect(`${khagrachh[0].type}:${khagrachh[0].name}`).toBe("upazila:Khagrachhari");
+      expect(khagrachh.map((r) => `${r.type}:${r.name}`)).toContain("district:Khagrachari");
+
+      // "chit" starts the upazila Chitalmari and the alternative spelling Chittagong
+      const chit = suggest("chit");
+      expect(chit[0].name).toBe("Chitalmari");
+      expect(chit.map((r) => `${r.type}:${r.name}`)).toContain("division:Chattogram");
+
+      // "jai" starts the upazila Jaintiapur and the alternative spelling Jaipurhat
+      expect(suggest("jai")[0].name).toBe("Jaintiapur");
+    });
+
+    it("does not match letters from the middle of an alternative spelling", () => {
+      // "ish" is inside "Barishal", "hal" is at its end
+      expect(suggest("ish", { types: ["division"] })).toEqual([]);
+      expect(suggest("hal", { types: ["division"] })).toEqual([]);
+    });
+
     it("returns the division and the district for a misspelled alternative spelling of both", () => {
       const results = suggest("chitagong");
       expect(results.map((r) => `${r.type}:${r.name}`)).toEqual([

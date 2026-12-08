@@ -11,8 +11,21 @@ import {
 // The data arrays get explicit types here. Without them the declaration file
 // has to import the JSON files to describe the exported arrays, and TypeScript
 // projects without resolveJsonModule then fail with error TS2732.
-const upazilaData: (Upazila & { upazilaBn: string })[] = upazilaJson;
-const thanaData = thanaJson as (Thana & { thanaBn: string })[];
+// The types are the shapes TypeScript inferred from the JSON before, so the
+// exported types do not change.
+const upazilaData: {
+  upazila: string;
+  upazilaBn: string;
+  district: string;
+  division: string;
+}[] = upazilaJson;
+const thanaData: {
+  thana: string;
+  thanaBn: string;
+  district: string;
+  division: string;
+  type: string;
+}[] = thanaJson;
 
 // Pre-computed lookup maps for O(1) performance
 const thanaNameSet = new Set(

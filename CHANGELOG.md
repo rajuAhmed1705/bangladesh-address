@@ -8,11 +8,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [3.0.1] - 2026-12-08
 
 ### Fixed
-- **TypeScript error TS2732.** The type files imported the JSON data files, so a TypeScript project without `resolveJsonModule` or `skipLibCheck` could not compile (`Cannot find module '../json/bd-upazila.json'`). The type files no longer import JSON. `upazilaData` and `thanaData` are now typed as `Upazila[]` and `Thana[]` with the Bengali name as a `string`. This problem was also in 2.x.
+- **TypeScript error TS2732.** The type files imported the JSON data files, so a TypeScript project without `resolveJsonModule` or `skipLibCheck` could not compile (`Cannot find module '../json/bd-upazila.json'`). The type files no longer import JSON. The types of `upazilaData` and `thanaData` are the same as before. This problem was also in 2.x.
 - **`suggest()` now finds an alternative spelling that is incomplete or misspelled.** Before, an alternative spelling of a division or district only matched when it was typed completely and correctly: `suggest("Chittagong")` worked, but `suggest("Chitt")` and `suggest("Chitagong")` returned nothing. All of them now return Chattogram. The same holds for the other alternative spellings, for example `Cumil`, `Jashor` and `Bogur`.
 
 ### Changed
-- Because of the `suggest()` fix, a division or district with an alternative spelling can appear in more results or with a higher score than before. No other results change.
+- Because of the `suggest()` fix, a division or district with an alternative spelling can appear in more results or with a higher score than before. Other results keep their score and their order among each other, but they can move down, and with a small `limit` one can drop out of the list. A match on an alternative spelling counts a little less than the same match on a real name, so `suggest("khagrachh")` still shows the upazila Khagrachhari before the district Khagrachari.
 
 ## [3.0.0] - 2026-12-08
 

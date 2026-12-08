@@ -4,7 +4,7 @@ This document outlines the development roadmap for `@bangladeshi/bangladesh-addr
 
 ---
 
-## Current Version: v3.0.0
+## Current Version: v3.0.1
 
 ### What's Working
 - 8 divisions of Bangladesh
