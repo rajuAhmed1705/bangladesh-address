@@ -46,9 +46,9 @@ thanas (29 records)
 
 `name_bn` is filled for every row: the Bengali name of the division, district, upazila or thana (MongoDB uses the same field name).
 
-The `id` values are positions in the data, not permanent codes. Division and district ids are the alphabetical position of the name, so they stay the same as long as no division or district is added or renamed. Upazila and thana ids can change when a row is added or removed. If you keep your own tables that point to these rows, match on district and name after an update, not on `id`.
+The `id` values are positions in the data, not permanent codes. Division and district ids are the alphabetical position of the name, so they stay the same as long as no division or district is added, removed or renamed. Upazila and thana ids can change when a row is added or removed. If you keep your own tables that point to these rows, match on district and name after an update, not on `id`.
 
-Every SQL dump drops the tables and creates them again. The MongoDB files are plain lists of documents; import them with `--drop` to replace an older import. If your tables point to these ids, do not import a new dump over an old one without the steps in the [migration guide](../docs/MIGRATION.md#3-database-dumps).
+Every SQL dump drops the tables and creates them again. The four MongoDB files for one collection each are plain lists of documents; import them with `--drop` to replace an older import. If your tables point to these ids, do not import a new dump over an old one without the steps in the [migration guide](../docs/MIGRATION.md#3-database-dumps).
 
 ## Import Instructions
 
@@ -76,6 +76,8 @@ Or in psql:
 \i /path/to/db/postgresql/bangladesh-address.sql
 ```
 
+`\i` alone has neither protection: it goes on after an error and keeps what it did until then. Prefer the command above for a database that already has data.
+
 ### SQLite
 
 ```bash
@@ -87,7 +89,7 @@ Or create a new database:
 sqlite3 bangladesh.db < db/sqlite/bangladesh-address.sql
 ```
 
-Run the file directly, as shown. Do not run it inside a transaction or through a migration tool that opens one: SQLite then ignores the line of the dump that turns foreign key checks off, and dropping the tables fails or deletes the rows of your own tables that use `ON DELETE CASCADE`.
+Run the file directly, as shown. Do not run it inside a transaction or through a migration tool that opens one: SQLite then ignores the line of the dump that turns foreign key checks off. If the connection has foreign keys turned on, as many ORMs and migration tools do, dropping the tables fails or deletes the rows of your own tables that use `ON DELETE CASCADE`.
 
 ### MongoDB
 
@@ -99,7 +101,7 @@ mongoimport --db bangladesh --collection upazilas --drop --file db/mongodb/upazi
 mongoimport --db bangladesh --collection thanas --drop --file db/mongodb/thanas.json --jsonArray
 ```
 
-`--drop` removes the collection before the import. Without it, `mongoimport` skips every document whose `_id` already exists, so an import over an older version would keep the old documents.
+`--drop` removes the collection before the import, together with any index or document you added to it yourself. Without it, `mongoimport` skips every document whose `_id` already exists, so an import over an older version would keep the old documents.
 
 Or use the combined file in your application:
 ```javascript

@@ -89,7 +89,7 @@ const address = require('@bangladeshi/bangladesh-address')
 import { allDivision, districtsOf, upazilasOf, DivisionName } from '@bangladeshi/bangladesh-address'
 ```
 
-There is no default export. Use named imports, or `import * as address from '@bangladeshi/bangladesh-address'`.
+The package is CommonJS and has no `default` export of its own. Use named imports, or `import * as address from '@bangladeshi/bangladesh-address'`.
 
 ## API Reference
 
@@ -458,8 +458,8 @@ const postal = require('@bangladeshi/bangladesh-address/build/json/bd-postal.jso
 
 With `import` instead of `require`:
 
-- TypeScript needs `"resolveJsonModule": true` in `tsconfig.json`.
-- A Node ES module needs the JSON attribute: `import postal from '@bangladeshi/bangladesh-address/build/json/bd-postal.json' with { type: 'json' }`.
+- TypeScript needs `"resolveJsonModule": true` in `tsconfig.json`. With `"module": "commonjs"` it also needs `"esModuleInterop": true`, or write `import * as postal from ...`.
+- A Node ES module needs the JSON attribute: `import postal from '@bangladeshi/bangladesh-address/build/json/bd-postal.json' with { type: 'json' }`. The same holds for TypeScript with `"module": "nodenext"` in an ES module file. `with` needs Node 18.20, 20.10 or later.
 - Bundlers such as Vite need nothing extra.
 
 One record from each file:

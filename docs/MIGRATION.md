@@ -80,8 +80,8 @@ Do not just import the new dump. Every SQL dump drops the four tables and create
 
 - **MySQL and SQLite do not stop you.** The dumps turn foreign key checks off while they load. The import ends without an error, and your rows now point to the wrong upazila.
 - **PostgreSQL stops halfway.** `DROP TABLE` fails because of your foreign key, and `psql` then goes on with the rest of the file. Run it with `--single-transaction -v ON_ERROR_STOP=1`, so it stops at the first error and leaves your database as it was.
-- **SQLite inside a transaction is different.** If a migration tool runs the file inside a transaction, SQLite ignores the line that turns foreign key checks off. The import then fails, or it deletes the rows of your tables that use `ON DELETE CASCADE`. Run the file directly with `sqlite3`.
-- **MongoDB keeps the old documents.** `mongoimport` skips every document whose `_id` already exists. Import with `--drop`. The warning about changed ids is the same.
+- **SQLite inside a transaction is different.** If a migration tool runs the file inside a transaction, SQLite ignores the line that turns foreign key checks off. If the connection has foreign keys turned on, as many tools do, the import then fails, or it deletes the rows of your tables that use `ON DELETE CASCADE`. Run the file directly with `sqlite3`.
+- **MongoDB keeps the old documents.** `mongoimport` skips every document whose `_id` already exists. Import with `--drop`; this also removes any index or document you added to those collections. The warning about changed ids is the same.
 
 Update in this order:
 
