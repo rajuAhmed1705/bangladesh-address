@@ -7,9 +7,56 @@
   border-radius: 12px;
 }
 
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
 h1 {
   font-size: 20px;
-  margin-top: 0;
+  margin: 0;
+}
+
+/* The language switch: two buttons that look like one control */
+.language {
+  display: flex;
+}
+
+.language button {
+  padding: 6px 12px;
+  font-size: 14px;
+  border: 1px solid #888;
+  background: #fff;
+  color: #222;
+  cursor: pointer;
+}
+
+.language button:first-child {
+  border-radius: 6px 0 0 6px;
+}
+
+.language button:last-child {
+  border-radius: 0 6px 6px 0;
+  /* the two borders in the middle lie on top of each other */
+  margin-left: -1px;
+}
+
+.language button[aria-pressed='true'] {
+  position: relative;
+  background: #222;
+  border-color: #222;
+  color: #fff;
+}
+
+/* keep the whole focus ring visible where the buttons touch */
+.language button:focus-visible {
+  position: relative;
+  z-index: 1;
+  outline-offset: 2px;
 }
 
 .row {
@@ -41,7 +88,7 @@ select:disabled {
   font-size: 14px;
 }
 
-.result span {
+.result > span {
   display: inline-block;
   margin-right: 16px;
 }

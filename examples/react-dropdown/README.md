@@ -1,6 +1,6 @@
 # React Dropdown Example
 
-A small React example of cascading dropdowns (Division → District → Upazila or Thana) using the published `@bangladeshi/bangladesh-address` npm package.
+A small React example of cascading dropdowns (Division → District → Upazila or Thana) using the published `@bangladeshi/bangladesh-address` npm package. A switch changes the names in the lists between English and Bengali.
 
 **Live demo:** https://rajuahmed1705.github.io/bangladesh-address/
 
