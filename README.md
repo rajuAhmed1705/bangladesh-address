@@ -129,7 +129,15 @@ isUpazila("Savar")
 
 getUpazila("Savar")
 // Returns: { upazila: "Savar", upazilaBn: "সাভার", district: "Dhaka", division: "Dhaka" }
+
+getUpazila("Kaliganj", "Satkhira")
+// Returns: { upazila: "Kaliganj", upazilaBn: "কালিগঞ্জ", district: "Satkhira", division: "Khulna" }
+
+findUpazilas("Kaliganj")
+// Returns: the 4 upazila objects with this name, in Gazipur, Jhenaidah, Satkhira and Lalmonirhat
 ```
+
+Ten upazila names exist in more than one district. For such a name, `getUpazila(name)` and `getDistrictOfUpazila(name)` return only one of the upazilas. Pass the district as the second argument, or use `findUpazilas(name)` to get all of them.
 
 ### Thanas (Police Stations)
 
@@ -160,6 +168,9 @@ getThana("Gulshan")
 
 getThana("Kotwali", "Chattogram")
 // Returns: { thana: "Kotwali", thanaBn: "কোতোয়ালী", district: "Chattogram", division: "Chattogram", type: "thana" }
+
+findThanas("Kotwali")
+// Returns: the 2 thana objects with this name, in Dhaka and Chattogram
 ```
 
 ### Bengali Names
@@ -250,9 +261,11 @@ getDivisionOfDistrict("Cox's Bazar")
 getDistrictOfUpazila("Savar")
 // Returns: "Dhaka"
 
-getDistrictOfUpazila("Mohammadpur", "Khulna")
-// Returns: "Magura" (disambiguate with division context)
+getDistrictOfUpazila("Kaliganj", "Dhaka")
+// Returns: "Gazipur" (the division narrows the search)
 ```
+
+The division is not always enough: Kaliganj, Phulbari, Pirganj and Shibganj each exist twice in one division. To be sure, use `getUpazila(name, district)` or `findUpazilas(name)`.
 
 ### Get Upazilas by Division
 

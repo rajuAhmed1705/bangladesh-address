@@ -69,5 +69,7 @@
 
         "resolveJsonModule": true
     },
-    "include": ["src/**/*"]
+    // The JSON files are named here so that all of them are copied to build/json,
+    // also the ones that no source file imports (they are documented for direct use).
+    "include": ["src/**/*", "src/json/*.json"]
 }

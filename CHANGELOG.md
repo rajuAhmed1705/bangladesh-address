@@ -5,6 +5,24 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.1.0] - 2026-12-08
+
+### Added
+- **`findUpazilas(name)` and `findThanas(name)`** return every upazila or thana with a name. Ten upazila names exist in more than one district (`Kaliganj` in four), and the thana `Kotwali` exists in Dhaka and in Chattogram. `getUpazila(name)`, `getDistrictOfUpazila(name)` and `getThana(name)` return only one of them.
+
+### Fixed
+- **The upazila `Naryanganj Sadar` is now `Narayanganj Sadar`**, as its district is spelt and as the source has it (UN OCHA COD-AB, code `BD30670058`). Lists and results give the corrected name, also in `bd-geo.json` and in the database dumps. `isUpazila`, `getUpazila`, `getDistrictOfUpazila` and `findUpazilas` still accept the former spelling as input. If your code compares a returned name with the text `"Naryanganj Sadar"`, or your database has rows with it, update them.
+- **The docs said the division is enough to tell shared upazila names apart.** It is not for Kaliganj, Phulbari, Pirganj and Shibganj, which exist twice in one division: `getDistrictOfUpazila("Shibganj", "Rajshahi")` can only return one of the two districts. The README and the function comments now say this and point to `getUpazila(name, district)` and `findUpazilas(name)`. The behaviour of the functions is unchanged.
+- **Results are copies.** `allThana()` returned the array of the package itself, and `getUpazila`, `getThana`, `upazilasOf`, `thanasOf`, `upazilasOfDivision` and `getDivision` returned its objects, so code that changed a result (for example sorted `allThana()` in place or added a field to an upazila) changed the data for every later call in the same process. These functions now return new objects on every call.
+- **A second argument that is not a string no longer throws.** `isUpazila`, `isThana`, `getUpazila`, `getThana` and `getDistrictOfUpazila` threw `name.trim is not a function` for a number, an array or an object as district or division, which a web framework can produce from a query string. Such a value now matches nothing.
+- **`thanaData` can be used as `Thana[]` in TypeScript.** Its `type` field was typed as `string` and is now `"thana"`.
+- **Four data files no longer depend on a test file.** `bd-city-corporation.json`, `bd-geo.json`, `bd-population.json` and `bd-postal.json` were in `build/json` only because a test imported them. The build now copies every JSON data file by itself, and a test checks it.
+
+### Changed
+- `suggest()` is faster for typos and long queries. It skips the costly comparison when the lengths alone rule a match out. A 64-letter query took about 29 ms and now takes about 0.1 ms; a five-letter typo went from about 3 ms to 1 ms. The results are the same.
+- Because results are copies, two calls no longer return the same object: `getUpazila("Savar") === getUpazila("Savar")` is now `false`. Compare the fields.
+- `searchLocations("Narayanganj")` now also returns the upazila Narayanganj Sadar, and `searchLocations("Naryanganj")` returns nothing. `suggest("Naryanganj Sadar")` still finds it.
+
 ## [3.0.1] - 2026-12-08
 
 ### Fixed

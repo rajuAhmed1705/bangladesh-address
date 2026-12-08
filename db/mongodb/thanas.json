@@ -4,231 +4,231 @@
     "district_id": 14,
     "name": "Kotwali",
     "name_bn": "কোতোয়ালী",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 2,
     "district_id": 14,
     "name": "Mohammadpur",
     "name_bn": "মোহাম্মদপুর",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 3,
     "district_id": 14,
     "name": "Lalbagh",
     "name_bn": "লালবাগ",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 4,
     "district_id": 14,
     "name": "Sutrapur",
     "name_bn": "সূত্রাপুর",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 5,
     "district_id": 14,
     "name": "Motijheel",
     "name_bn": "মতিঝিল",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 6,
     "district_id": 14,
     "name": "Demra",
     "name_bn": "ডেমরা",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 7,
     "district_id": 14,
     "name": "Sabujbagh",
     "name_bn": "সবুজবাগ",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 8,
     "district_id": 14,
     "name": "Mirpur",
     "name_bn": "মিরপুর",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 9,
     "district_id": 14,
     "name": "Gulshan",
     "name_bn": "গুলশান",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 10,
     "district_id": 14,
     "name": "Uttara",
     "name_bn": "উত্তরা",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 11,
     "district_id": 14,
     "name": "Pallabi",
     "name_bn": "পল্লবী",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 12,
     "district_id": 14,
     "name": "Cantonment",
     "name_bn": "ক্যান্টনমেন্ট",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 13,
     "district_id": 14,
     "name": "Dhanmondi",
     "name_bn": "ধানমন্ডি",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 14,
     "district_id": 14,
     "name": "Tejgaon",
     "name_bn": "তেজগাঁও",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 15,
     "district_id": 14,
     "name": "Ramna",
     "name_bn": "রমনা",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 16,
     "district_id": 10,
     "name": "Kotwali",
     "name_bn": "কোতোয়ালী",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 17,
     "district_id": 10,
     "name": "Panchlaish",
     "name_bn": "পাঁচলাইশ",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 18,
     "district_id": 10,
     "name": "Chandgaon",
     "name_bn": "চান্দগাঁও",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 19,
     "district_id": 10,
     "name": "Bandar",
     "name_bn": "বন্দর",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 20,
     "district_id": 10,
     "name": "Pahartali",
     "name_bn": "পাহাড়তলী",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 21,
     "district_id": 10,
     "name": "Double Mooring",
     "name_bn": "ডবলমুরিং",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 22,
     "district_id": 54,
     "name": "Boalia",
     "name_bn": "বোয়ালিয়া",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 23,
     "district_id": 54,
     "name": "Rajpara",
     "name_bn": "রাজপাড়া",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 24,
     "district_id": 28,
     "name": "Khulna Sadar",
     "name_bn": "খুলনা সদর",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 25,
     "district_id": 28,
     "name": "Sonadanga",
     "name_bn": "সোনাডাঙ্গা",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 26,
     "district_id": 28,
     "name": "Daulatpur",
     "name_bn": "দৌলতপুর",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 27,
     "district_id": 19,
     "name": "Tongi East",
     "name_bn": "টঙ্গী পূর্ব",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 28,
     "district_id": 19,
     "name": "Tongi West",
     "name_bn": "টঙ্গী পশ্চিম",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   },
   {
     "_id": 29,
     "district_id": 43,
     "name": "Siddirgonj",
     "name_bn": "সিদ্ধিরগঞ্জ",
-    "createdAt": "2026-12-07T23:06:01.921Z",
-    "updatedAt": "2026-12-07T23:06:01.921Z"
+    "createdAt": "2026-12-08T16:56:12.307Z",
+    "updatedAt": "2026-12-08T16:56:12.307Z"
   }
 ]

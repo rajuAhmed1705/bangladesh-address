@@ -4,7 +4,7 @@ This document outlines the development roadmap for `@bangladeshi/bangladesh-addr
 
 ---
 
-## Current Version: v3.0.1
+## Current Version: v3.1.0
 
 ### What's Working
 - 8 divisions of Bangladesh
@@ -13,7 +13,7 @@ This document outlines the development roadmap for `@bangladeshi/bangladesh-addr
 - 29 thanas (Dhaka, Chattogram, Rajshahi, Khulna, Gazipur, Narayanganj)
 - Bengali names for every division, district, upazila and thana
 - Data files: 12 city corporations, 1,349 postal codes, BBS geocodes with centre coordinates, 2022 population
-- Functions: `allDivision()`, `divisionalDataOf()`, `districtsOf()`, `allDistricts()`, `upazilasOf()`, `upazilaNamesOf()`, `allUpazila()`, `isUpazila()`, `getUpazila()`, `allThana()`, `allThanaNames()`, `thanasOf()`, `thanaNamesOf()`, `isThana()`, `getThana()`, `isValidDivision()`, `isValidDistrict()`, `getDivisionOfDistrict()`, `getDistrictOfUpazila()`, `upazilasOfDivision()`, `upazilaNamesOfDivision()`, `searchLocations()`, `suggest()`, `allDivisionBn()`, `allDistrictsBn()`, `districtsOfBn()`
+- Functions: `allDivision()`, `divisionalDataOf()`, `districtsOf()`, `allDistricts()`, `upazilasOf()`, `upazilaNamesOf()`, `allUpazila()`, `isUpazila()`, `getUpazila()`, `allThana()`, `allThanaNames()`, `thanasOf()`, `thanaNamesOf()`, `isThana()`, `getThana()`, `isValidDivision()`, `isValidDistrict()`, `getDivisionOfDistrict()`, `getDistrictOfUpazila()`, `findUpazilas()`, `findThanas()`, `upazilasOfDivision()`, `upazilaNamesOfDivision()`, `searchLocations()`, `suggest()`, `allDivisionBn()`, `allDistrictsBn()`, `districtsOfBn()`
 
 ---
 

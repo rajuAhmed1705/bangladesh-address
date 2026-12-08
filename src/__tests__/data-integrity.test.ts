@@ -541,4 +541,14 @@ describe("Data Integrity", () => {
       });
     });
   });
+
+  describe("Sadar upazilas", () => {
+    it("should spell the district in the name as the district itself is spelt", () => {
+      const sadar = upazilaData.filter((item) => item.upazila.endsWith(" Sadar"));
+      expect(sadar.length).toBeGreaterThan(50);
+      sadar.forEach((item) => {
+        expect(item.upazila).toBe(`${item.district} Sadar`);
+      });
+    });
+  });
 });

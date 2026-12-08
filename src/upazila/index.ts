@@ -11,8 +11,8 @@ import {
 // The data arrays get explicit types here. Without them the declaration file
 // has to import the JSON files to describe the exported arrays, and TypeScript
 // projects without resolveJsonModule then fail with error TS2732.
-// The types are the shapes TypeScript inferred from the JSON before, so the
-// exported types do not change.
+// The types are the shapes of the JSON records. thanaData can be used as
+// Thana[] and upazilaData as Upazila[].
 const upazilaData: {
   upazila: string;
   upazilaBn: string;
@@ -24,22 +24,46 @@ const thanaData: {
   thanaBn: string;
   district: string;
   division: string;
-  type: string;
-}[] = thanaJson;
+  type: "thana";
+}[] = thanaJson as {
+  thana: string;
+  thanaBn: string;
+  district: string;
+  division: string;
+  type: "thana";
+}[];
 
-// Pre-computed lookup maps for O(1) performance
-const thanaNameSet = new Set(
-  (thanaData as Thana[]).map((t) => t.thana.toLowerCase())
-);
-const upazilaNameSet = new Set(
-  (upazilaData as Upazila[]).map((u) => u.upazila.toLowerCase())
-);
-const thanaByName = new Map(
-  (thanaData as Thana[]).map((t) => [t.thana.toLowerCase(), t])
-);
-const upazilaByName = new Map(
-  (upazilaData as Upazila[]).map((u) => [u.upazila.toLowerCase(), u])
-);
+// A former spelling of an upazila name -> the name in the data. The lookups
+// by name accept both, so data stored with the former spelling still matches.
+const formerUpazilaNames = new Map([["naryanganj sadar", "narayanganj sadar"]]);
+
+// Lower-case key of an upazila name for the lookups
+const upazilaKey = (name: string): string => {
+  const key = name.trim().toLowerCase();
+  return formerUpazilaNames.get(key) ?? key;
+};
+
+// Results are copies. A caller that changes a result does not change the data
+// of the package for every other caller in the same process.
+const copy = <T extends object>(item: T): T => ({ ...item });
+
+// Pre-computed lookup maps: lower-case name -> every record with that name,
+// in the order of the data. Some names exist in more than one district.
+const byName = <T>(items: T[], nameOf: (item: T) => string): Map<string, T[]> => {
+  const map = new Map<string, T[]>();
+  items.forEach((item) => {
+    const key = nameOf(item).toLowerCase();
+    const list = map.get(key);
+    if (list) {
+      list.push(item);
+    } else {
+      map.set(key, [item]);
+    }
+  });
+  return map;
+};
+const thanasByName = byName(thanaData as Thana[], (item) => item.thana);
+const upazilasByName = byName(upazilaData as Upazila[], (item) => item.upazila);
 
 // Pre-computed set for O(1) division validation
 const divisionNameSet = new Set(
@@ -56,9 +80,9 @@ export const upazilasOf = (district: string): Upazila[] => {
     return [];
   }
   const normalizedDistrict = normalizeDistrictName(district);
-  return (upazilaData as Upazila[]).filter(
-    (item) => item.district.toLowerCase() === normalizedDistrict
-  );
+  return (upazilaData as Upazila[])
+    .filter((item) => item.district.toLowerCase() === normalizedDistrict)
+    .map(copy);
 };
 
 /**
@@ -83,7 +107,7 @@ export const allUpazila = (): string[] => {
  * @returns Array of thana objects (29 thanas)
  */
 export const allThana = (): Thana[] => {
-  return thanaData as Thana[];
+  return (thanaData as Thana[]).map(copy);
 };
 
 /**
@@ -104,9 +128,9 @@ export const thanasOf = (district: string): Thana[] => {
     return [];
   }
   const normalizedDistrict = normalizeDistrictName(district);
-  return (thanaData as Thana[]).filter(
-    (item) => item.district.toLowerCase() === normalizedDistrict
-  );
+  return (thanaData as Thana[])
+    .filter((item) => item.district.toLowerCase() === normalizedDistrict)
+    .map(copy);
 };
 
 /**
@@ -118,6 +142,48 @@ export const thanaNamesOf = (district: string): string[] => {
   return thanasOf(district).map((t) => t.thana);
 };
 
+// The thanas with a name, and only those in a district when one is given.
+// No district (undefined or "") means no filter. A district that is not a
+// string matches nothing.
+const thanasNamed = (name: string, district?: string): Thana[] => {
+  if (!name || typeof name !== "string") {
+    return [];
+  }
+  const found = thanasByName.get(name.trim().toLowerCase()) ?? [];
+  if (!district) {
+    return found;
+  }
+  if (typeof district !== "string") {
+    return [];
+  }
+  const normalizedDistrict = normalizeDistrictName(district);
+  return found.filter(
+    (item) => item.district.toLowerCase() === normalizedDistrict
+  );
+};
+
+// The same for upazilas
+const upazilasNamed = (name: string, district?: string): Upazila[] => {
+  if (!name || typeof name !== "string") {
+    return [];
+  }
+  const found = upazilasByName.get(upazilaKey(name)) ?? [];
+  if (!district) {
+    return found;
+  }
+  if (typeof district !== "string") {
+    return [];
+  }
+  const normalizedDistrict = normalizeDistrictName(district);
+  return found.filter(
+    (item) => item.district.toLowerCase() === normalizedDistrict
+  );
+};
+
+// Without a district, the functions that return one result return the last
+// record with the name in the order of the data. This has been so since 1.4.0.
+const last = <T>(items: T[]): T | undefined => items[items.length - 1];
+
 /**
  * Check if a location is a thana (police station)
  * @param name - The location name to check
@@ -125,119 +191,79 @@ export const thanaNamesOf = (district: string): string[] => {
  * @returns true if the location is a thana, false otherwise
  */
 export const isThana = (name: string, district?: string): boolean => {
-  if (!name || typeof name !== "string") {
-    return false;
-  }
-  const normalizedName = name.trim().toLowerCase();
-
-  if (district) {
-    const normalizedDistrict = normalizeDistrictName(district);
-    return (thanaData as Thana[]).some(
-      (item) =>
-        item.thana.toLowerCase() === normalizedName &&
-        item.district.toLowerCase() === normalizedDistrict
-    );
-  }
-
-  return thanaNameSet.has(normalizedName);
+  return thanasNamed(name, district).length > 0;
 };
 
 /**
- * Check if a location is an upazila
+ * Check if a location is an upazila (sub-district)
  * @param name - The location name to check
  * @param district - Optional district name to disambiguate
  * @returns true if the location is an upazila, false otherwise
  */
 export const isUpazila = (name: string, district?: string): boolean => {
-  if (!name || typeof name !== "string") {
-    return false;
-  }
-  const normalizedName = name.trim().toLowerCase();
-
-  if (district) {
-    const normalizedDistrict = normalizeDistrictName(district);
-    return (upazilaData as Upazila[]).some(
-      (item) =>
-        item.upazila.toLowerCase() === normalizedName &&
-        item.district.toLowerCase() === normalizedDistrict
-    );
-  }
-
-  return upazilaNameSet.has(normalizedName);
+  return upazilasNamed(name, district).length > 0;
 };
 
 /**
  * Get a thana by name
  * @param name - The thana name to find
- * @param district - Optional district name to disambiguate (e.g., "Kotwali" exists in both Dhaka and Chattogram)
+ * @param district - Optional district name to disambiguate (e.g., "Kotwali" exists in both Dhaka and Chattogram). Without it, a shared name gives one of the thanas; use findThanas() to get all of them
  * @returns The thana object if found, undefined otherwise
  */
 export const getThana = (name: string, district?: string): Thana | undefined => {
-  if (!name || typeof name !== "string") {
-    return undefined;
-  }
-  const normalizedName = name.trim().toLowerCase();
-
-  if (district) {
-    const normalizedDistrict = normalizeDistrictName(district);
-    return (thanaData as Thana[]).find(
-      (item) =>
-        item.thana.toLowerCase() === normalizedName &&
-        item.district.toLowerCase() === normalizedDistrict
-    );
-  }
-
-  return thanaByName.get(normalizedName);
+  const found = last(thanasNamed(name, district));
+  return found && copy(found);
 };
 
 /**
  * Get an upazila by name
  * @param name - The upazila name to find
- * @param district - Optional district name to disambiguate
+ * @param district - Optional district name to disambiguate. Ten upazila names exist in more than one district; without the district, such a name gives one of the upazilas. Use findUpazilas() to get all of them
  * @returns The upazila object if found, undefined otherwise
  */
 export const getUpazila = (name: string, district?: string): Upazila | undefined => {
-  if (!name || typeof name !== "string") {
-    return undefined;
-  }
-  const normalizedName = name.trim().toLowerCase();
-
-  if (district) {
-    const normalizedDistrict = normalizeDistrictName(district);
-    return (upazilaData as Upazila[]).find(
-      (item) =>
-        item.upazila.toLowerCase() === normalizedName &&
-        item.district.toLowerCase() === normalizedDistrict
-    );
-  }
-
-  return upazilaByName.get(normalizedName);
+  const found = last(upazilasNamed(name, district));
+  return found && copy(found);
 };
 
 /**
  * Get the district for a given upazila (reverse lookup)
  * @param upazila - The upazila name
- * @param division - Optional division name to disambiguate if upazila name exists in multiple districts
- * @returns The district name if found, undefined otherwise
+ * @param division - Optional division name to narrow the search. Ten upazila names exist in more than one district, and the division is not always enough: Kaliganj, Phulbari, Pirganj and Shibganj exist twice in one division. Use findUpazilas() to get every upazila with the name
+ * @returns The district name if found, undefined otherwise. For a shared name it is the district of one of the upazilas
  */
 export const getDistrictOfUpazila = (upazila: string, division?: string): string | undefined => {
-  if (!upazila || typeof upazila !== "string") {
+  const found = upazilasNamed(upazila);
+  if (!division) {
+    return last(found)?.district;
+  }
+  if (typeof division !== "string") {
     return undefined;
   }
-  const normalizedName = upazila.trim().toLowerCase();
+  const normalizedDivision = normalizeDivisionName(division);
+  return found.find(
+    (item) => item.division.toLowerCase() === normalizedDivision
+  )?.district;
+};
 
-  if (division) {
-    const normalizedDivision = normalizeDivisionName(division);
-    const found = (upazilaData as Upazila[]).find(
-      (item) =>
-        item.upazila.toLowerCase() === normalizedName &&
-        item.division.toLowerCase() === normalizedDivision
-    );
-    return found?.district;
-  }
+/**
+ * Get every upazila with a given name. Ten upazila names exist in more than
+ * one district (for example "Kaliganj" in four districts), and for four of
+ * them two of the districts are in the same division.
+ * @param name - The upazila name. Case-insensitive
+ * @returns Array of upazila objects in the order of the data, empty when there is no upazila with the name
+ */
+export const findUpazilas = (name: string): Upazila[] => {
+  return upazilasNamed(name).map(copy);
+};
 
-  const found = upazilaByName.get(normalizedName);
-  return found?.district;
+/**
+ * Get every thana with a given name ("Kotwali" exists in Dhaka and in Chattogram)
+ * @param name - The thana name. Case-insensitive
+ * @returns Array of thana objects in the order of the data, empty when there is no thana with the name
+ */
+export const findThanas = (name: string): Thana[] => {
+  return thanasNamed(name).map(copy);
 };
 
 /**
@@ -253,9 +279,9 @@ export const upazilasOfDivision = (division: string): Upazila[] => {
   if (!divisionNameSet.has(normalizedDivision)) {
     return [];
   }
-  return (upazilaData as Upazila[]).filter(
-    (item) => item.division.toLowerCase() === normalizedDivision
-  );
+  return (upazilaData as Upazila[])
+    .filter((item) => item.division.toLowerCase() === normalizedDivision)
+    .map(copy);
 };
 
 /**
@@ -351,5 +377,6 @@ export const searchLocations = (query: string): SearchResult[] => {
   return results;
 };
 
-// Export raw data for advanced use cases
+// The raw data for advanced use cases. These two arrays are the data the
+// functions above read, not copies: do not change them.
 export { upazilaData, thanaData };

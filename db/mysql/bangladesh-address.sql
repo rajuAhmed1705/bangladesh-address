@@ -1,5 +1,5 @@
 -- Bangladesh Address Database
--- Generated: 2026-12-07T23:06:01.918Z
+-- Generated: 2026-12-08T16:56:12.302Z
 -- Source: https://github.com/rajuAhmed1705/bangladesh-address
 
 SET NAMES utf8mb4;
@@ -381,7 +381,7 @@ INSERT INTO `upazilas` (`id`, `district_id`, `name`, `name_bn`) VALUES
 (221, 43, 'Araihazar', 'আড়াইহাজার'),
 (222, 43, 'Sonargaon', 'সোনারগাঁ'),
 (223, 43, 'Bandar', 'বন্দর'),
-(224, 43, 'Naryanganj Sadar', 'নারায়ণগঞ্জ সদর'),
+(224, 43, 'Narayanganj Sadar', 'নারায়ণগঞ্জ সদর'),
 (225, 43, 'Rupganj', 'রূপগঞ্জ'),
 (226, 44, 'Belabo', 'বেলাবো'),
 (227, 44, 'Monohardi', 'মনোহরদী'),
