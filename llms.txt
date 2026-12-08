@@ -87,6 +87,8 @@ Search and raw data:
 
 ## Data files
 
+With `import` instead of `require`, TypeScript needs `"resolveJsonModule": true`, and a Node ES module needs `with { type: 'json' }` after the path. The package has no default export: use named imports.
+
 Plain JSON, inside the package at `build/json/` and on the CDN at `https://cdn.jsdelivr.net/npm/@bangladeshi/bangladesh-address/build/json/<file>`. In Node: `require('@bangladeshi/bangladesh-address/build/json/bd-postal.json')`.
 
 - `bd-division.json` - 8 records: `{ name: "Barisal", nameBn: "বরিশাল" }`

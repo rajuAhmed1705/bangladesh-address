@@ -76,10 +76,12 @@ This only matters if you compare whole objects, for example with `toEqual()` in 
 
 ### If your own tables point to `upazilas.id`
 
-Do not just import the new dump. Every dump drops the four tables and creates them again with the new ids, so your saved ids would then point to other upazilas. For example, id 148 was Savar in v2.2.0 and is Keraniganj in v3.0.0.
+Do not just import the new dump. Every SQL dump drops the four tables and creates them again with the new ids, so your saved ids would then point to other upazilas. For example, id 148 was Savar in v2.2.0 and is Keraniganj in v3.0.0.
 
 - **MySQL and SQLite do not stop you.** The dumps turn foreign key checks off while they load. The import ends without an error, and your rows now point to the wrong upazila.
-- **PostgreSQL stops halfway.** `DROP TABLE` fails because of your foreign key, and `psql` then goes on with the rest of the file. Run it with `-v ON_ERROR_STOP=1`, so it stops at the first error.
+- **PostgreSQL stops halfway.** `DROP TABLE` fails because of your foreign key, and `psql` then goes on with the rest of the file. Run it with `--single-transaction -v ON_ERROR_STOP=1`, so it stops at the first error and leaves your database as it was.
+- **SQLite inside a transaction is different.** If a migration tool runs the file inside a transaction, SQLite ignores the line that turns foreign key checks off. The import then fails, or it deletes the rows of your tables that use `ON DELETE CASCADE`. Run the file directly with `sqlite3`.
+- **MongoDB keeps the old documents.** `mongoimport` skips every document whose `_id` already exists. Import with `--drop`. The warning about changed ids is the same.
 
 Update in this order:
 
@@ -276,7 +278,7 @@ const thanaNames = thanaNamesOf("Dhaka");
 
 // Get all upazila names in Sylhet division
 const sylhetUpazilas = upazilaNamesOfDivision("Sylhet");
-// Returns: ["Beanibazar", "Bishwanath", "Companiganj", ...]
+// Returns: ["Ajmiriganj", "Baniachang", "Bahubal", ...]
 ```
 
 ---
@@ -296,5 +298,5 @@ const sylhetUpazilas = upazilaNamesOfDivision("Sylhet");
 If you encounter issues during migration:
 
 1. Check [GitHub Issues](https://github.com/rajuAhmed1705/bangladesh-address/issues)
-2. Open a new issue with the `migration` label
+2. Open a new issue
 3. Include the version you are upgrading from and the error message

@@ -46,9 +46,9 @@ thanas (29 records)
 
 `name_bn` is filled for every row: the Bengali name of the division, district, upazila or thana (MongoDB uses the same field name).
 
-The `id` values are positions in the data, not permanent codes. Division and district ids are stable, but upazila and thana ids can change when a row is added or removed. If you keep your own tables that point to these rows, match on district and name after an update, not on `id`.
+The `id` values are positions in the data, not permanent codes. Division and district ids are the alphabetical position of the name, so they stay the same as long as no division or district is added or renamed. Upazila and thana ids can change when a row is added or removed. If you keep your own tables that point to these rows, match on district and name after an update, not on `id`.
 
-Every dump drops the tables and creates them again. If your tables point to these ids, do not import a new dump over an old one without the steps in the [migration guide](../docs/MIGRATION.md#3-database-dumps).
+Every SQL dump drops the tables and creates them again. The MongoDB files are plain lists of documents; import them with `--drop` to replace an older import. If your tables point to these ids, do not import a new dump over an old one without the steps in the [migration guide](../docs/MIGRATION.md#3-database-dumps).
 
 ## Import Instructions
 
@@ -66,8 +66,10 @@ SOURCE /path/to/db/mysql/bangladesh-address.sql;
 ### PostgreSQL
 
 ```bash
-psql -U username -d database_name -f db/postgresql/bangladesh-address.sql
+psql --single-transaction -v ON_ERROR_STOP=1 -U username -d database_name -f db/postgresql/bangladesh-address.sql
 ```
+
+With these two options the import stops at the first error and changes nothing in that case.
 
 Or in psql:
 ```sql
@@ -85,15 +87,19 @@ Or create a new database:
 sqlite3 bangladesh.db < db/sqlite/bangladesh-address.sql
 ```
 
+Run the file directly, as shown. Do not run it inside a transaction or through a migration tool that opens one: SQLite then ignores the line of the dump that turns foreign key checks off, and dropping the tables fails or deletes the rows of your own tables that use `ON DELETE CASCADE`.
+
 ### MongoDB
 
 Import all collections:
 ```bash
-mongoimport --db bangladesh --collection divisions --file db/mongodb/divisions.json --jsonArray
-mongoimport --db bangladesh --collection districts --file db/mongodb/districts.json --jsonArray
-mongoimport --db bangladesh --collection upazilas --file db/mongodb/upazilas.json --jsonArray
-mongoimport --db bangladesh --collection thanas --file db/mongodb/thanas.json --jsonArray
+mongoimport --db bangladesh --collection divisions --drop --file db/mongodb/divisions.json --jsonArray
+mongoimport --db bangladesh --collection districts --drop --file db/mongodb/districts.json --jsonArray
+mongoimport --db bangladesh --collection upazilas --drop --file db/mongodb/upazilas.json --jsonArray
+mongoimport --db bangladesh --collection thanas --drop --file db/mongodb/thanas.json --jsonArray
 ```
+
+`--drop` removes the collection before the import. Without it, `mongoimport` skips every document whose `_id` already exists, so an import over an older version would keep the old documents.
 
 Or use the combined file in your application:
 ```javascript
@@ -109,8 +115,8 @@ const data = require('./db/mongodb/bangladesh-address.json');
 -- Get all districts in Dhaka division
 SELECT d.name as district
 FROM districts d
-JOIN divisions div ON d.division_id = div.id
-WHERE div.name = 'Dhaka';
+JOIN divisions dv ON d.division_id = dv.id
+WHERE dv.name = 'Dhaka';
 
 -- Get all upazilas in a district
 SELECT u.name as upazila
@@ -119,10 +125,10 @@ JOIN districts d ON u.district_id = d.id
 WHERE d.name = 'Tangail';
 
 -- Get district and division for an upazila
-SELECT u.name as upazila, d.name as district, div.name as division
+SELECT u.name as upazila, d.name as district, dv.name as division
 FROM upazilas u
 JOIN districts d ON u.district_id = d.id
-JOIN divisions div ON d.division_id = div.id
+JOIN divisions dv ON d.division_id = dv.id
 WHERE u.name = 'Savar';
 
 -- Count upazilas per district
