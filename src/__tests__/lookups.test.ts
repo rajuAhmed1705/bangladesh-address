@@ -1,5 +1,6 @@
 import {
   allThana,
+  allThanaNames,
   allUpazila,
   findThanas,
   findUpazilas,
@@ -123,6 +124,27 @@ describe("Names shared by several places", () => {
       expect(getThana("Kotwali", "Dhaka")?.district).toBe("Dhaka");
       expect(getThana("Kotwali", "Chattogram")?.district).toBe("Chattogram");
     });
+
+    // Which record a shared name gives must not change without a major
+    // version: code in use depends on it.
+    it("without a district, a shared name gives the last record in the data", () => {
+      sharedUpazilaNames.forEach((districts, name) => {
+        const lastDistrict = districts[districts.length - 1];
+        expect(getUpazila(name)?.district).toBe(lastDistrict);
+        expect(getDistrictOfUpazila(name)).toBe(lastDistrict);
+      });
+      expect(getUpazila("Kaliganj")?.district).toBe("Lalmonirhat");
+      expect(getDistrictOfUpazila("Kaliganj")).toBe("Lalmonirhat");
+      expect(getThana("Kotwali")?.district).toBe("Chattogram");
+    });
+
+    it("getDistrictOfUpazila with a division gives the first record in that division", () => {
+      expect(findUpazilas("Shibganj").map((item) => item.district)).toEqual([
+        "Bogra",
+        "Chapainawabganj",
+      ]);
+      expect(getDistrictOfUpazila("Shibganj", "Rajshahi")).toBe("Bogra");
+    });
   });
 });
 
@@ -223,5 +245,32 @@ describe("A second argument that is not a string", () => {
     expect(isUpazila("Savar", "")).toBe(true);
     expect(isUpazila("Savar", undefined)).toBe(true);
     expect(getDistrictOfUpazila("Savar", "")).toBe("Dhaka");
+  });
+
+  const emptyValues: unknown[] = [0, NaN, false, null];
+
+  it.each(emptyValues)("%p means no filter, as before", (value) => {
+    const other = value as string;
+    expect(isUpazila("Savar", other)).toBe(true);
+    expect(isThana("Gulshan", other)).toBe(true);
+    expect(getUpazila("Savar", other)?.district).toBe("Dhaka");
+    expect(getThana("Gulshan", other)?.district).toBe("Dhaka");
+    expect(getDistrictOfUpazila("Savar", other)).toBe("Dhaka");
+  });
+
+  it("a first argument that is not a string gives undefined, also with a division", () => {
+    expect(getDistrictOfUpazila(5 as unknown as string, "Dhaka")).toBeUndefined();
+    expect(getDistrictOfUpazila(["Savar"] as unknown as string, "Dhaka")).toBeUndefined();
+  });
+});
+
+describe("Lists of names", () => {
+  it("allUpazila and allThanaNames return a new array on every call", () => {
+    const upazilas = allUpazila();
+    const thanas = allThanaNames();
+    upazilas.length = 0;
+    thanas.length = 0;
+    expect(allUpazila().length).toBe(upazilaData.length);
+    expect(allThanaNames().length).toBe(thanaData.length);
   });
 });

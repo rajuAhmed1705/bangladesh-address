@@ -182,6 +182,8 @@ const upazilasNamed = (name: string, district?: string): Upazila[] => {
 
 // Without a district, the functions that return one result return the last
 // record with the name in the order of the data. This has been so since 1.4.0.
+// With a district there is at most one record: no district has a name twice,
+// and a test in data-integrity.test.ts checks that.
 const last = <T>(items: T[]): T | undefined => items[items.length - 1];
 
 /**
