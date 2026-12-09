@@ -311,8 +311,13 @@ const scoreTermAgainstCandidate = (
   // Fuzzy matching for typos / missing vowels (e.g. "mirpr" -> "Mirpur", "dhnmondi" -> "Dhanmondi")
   if (query.length >= 3) {
     const maxLen = Math.max(query.length, candidate.length);
-    const dist = damerauLevenshtein(query, candidate);
     const maxAllowedDist = Math.max(1, Math.floor(maxLen / 3));
+    // The distance is never smaller than the difference in length, so the
+    // costly comparison is skipped when the lengths alone rule a match out.
+    const dist =
+      Math.abs(query.length - candidate.length) > maxAllowedDist
+        ? Infinity
+        : damerauLevenshtein(query, candidate);
 
     if (dist <= maxAllowedDist) {
       const similarity = 1 - dist / maxLen;
@@ -328,8 +333,9 @@ const scoreTermAgainstCandidate = (
     for (const word of candidateWords) {
       if (word.length < 3) continue;
       const wMaxLen = Math.max(query.length, word.length);
-      const wDist = damerauLevenshtein(query, word);
       const wAllowed = Math.max(1, Math.floor(wMaxLen / 3));
+      if (Math.abs(query.length - word.length) > wAllowed) continue;
+      const wDist = damerauLevenshtein(query, word);
       if (wDist <= wAllowed) {
         const wSim = 1 - wDist / wMaxLen;
         const prefixBonus = query[0] === word[0] ? 0.04 : 0;

@@ -541,4 +541,35 @@ describe("Data Integrity", () => {
       });
     });
   });
+
+  describe("Names within one district", () => {
+    // getUpazila(name, district) and getThana(name, district) return one
+    // record. That is only right while a district has no name twice.
+    const twice = (keys: string[]): string[] =>
+      keys.filter((key, index) => keys.indexOf(key) !== index);
+
+    it("should have no upazila name twice in one district", () => {
+      const keys = upazilaData.map(
+        (item) => `${item.upazila.toLowerCase()} | ${item.district.toLowerCase()}`
+      );
+      expect(twice(keys)).toEqual([]);
+    });
+
+    it("should have no thana name twice in one district", () => {
+      const keys = thanaData.map(
+        (item) => `${item.thana.toLowerCase()} | ${item.district.toLowerCase()}`
+      );
+      expect(twice(keys)).toEqual([]);
+    });
+  });
+
+  describe("Sadar upazilas", () => {
+    it("should spell the district in the name as the district itself is spelt", () => {
+      const sadar = upazilaData.filter((item) => item.upazila.endsWith(" Sadar"));
+      expect(sadar.length).toBeGreaterThan(50);
+      sadar.forEach((item) => {
+        expect(item.upazila).toBe(`${item.district} Sadar`);
+      });
+    });
+  });
 });

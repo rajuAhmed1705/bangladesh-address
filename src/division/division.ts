@@ -8,7 +8,8 @@ import { normalizeDivisionName } from "../aliases";
  */
 export const getDivision = (name: DivisionName | string): Upazila[] => {
   const normalizedName = normalizeDivisionName(String(name));
-  return (data as Upazila[]).filter(
-    (item) => item.division.toLowerCase() === normalizedName
-  );
+  // Copies, so a caller that changes a result does not change the data
+  return (data as Upazila[])
+    .filter((item) => item.division.toLowerCase() === normalizedName)
+    .map((item) => ({ ...item }));
 };

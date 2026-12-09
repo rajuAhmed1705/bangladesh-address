@@ -1,5 +1,5 @@
 -- Bangladesh Address Database
--- Generated: 2026-12-07T23:06:01.920Z
+-- Generated: 2026-12-08T16:56:12.305Z
 -- Source: https://github.com/rajuAhmed1705/bangladesh-address
 
 PRAGMA foreign_keys = OFF;
@@ -375,7 +375,7 @@ INSERT INTO upazilas (id, district_id, name, name_bn) VALUES (220, 40, 'Tarakand
 INSERT INTO upazilas (id, district_id, name, name_bn) VALUES (221, 43, 'Araihazar', 'আড়াইহাজার');
 INSERT INTO upazilas (id, district_id, name, name_bn) VALUES (222, 43, 'Sonargaon', 'সোনারগাঁ');
 INSERT INTO upazilas (id, district_id, name, name_bn) VALUES (223, 43, 'Bandar', 'বন্দর');
-INSERT INTO upazilas (id, district_id, name, name_bn) VALUES (224, 43, 'Naryanganj Sadar', 'নারায়ণগঞ্জ সদর');
+INSERT INTO upazilas (id, district_id, name, name_bn) VALUES (224, 43, 'Narayanganj Sadar', 'নারায়ণগঞ্জ সদর');
 INSERT INTO upazilas (id, district_id, name, name_bn) VALUES (225, 43, 'Rupganj', 'রূপগঞ্জ');
 INSERT INTO upazilas (id, district_id, name, name_bn) VALUES (226, 44, 'Belabo', 'বেলাবো');
 INSERT INTO upazilas (id, district_id, name, name_bn) VALUES (227, 44, 'Monohardi', 'মনোহরদী');

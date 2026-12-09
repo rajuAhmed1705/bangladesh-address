@@ -13,10 +13,11 @@
 ## Rules that prevent wrong code
 
 - Input names are case-insensitive and trimmed. Unknown names return `[]`, `false` or `undefined`. With string arguments, nothing throws.
+- Results are new objects on every call, so they are safe to change, and two results are never `===`. The exported arrays `upazilaData` and `thanaData` are the data itself: do not change them.
 - Returned names always use the dataset spelling: `Barisal`, `Bogra`, `Comilla`, `Jessore`, `Chattogram`, `Cox's Bazar`.
-- District and division inputs also accept `Barishal`, `Bogura`, `Cumilla`, `Jashore`, `Chittagong` and other variants listed in the exported `districtAliases` and `divisionAliases`. Upazila and thana names have no aliases.
+- District and division inputs also accept `Barishal`, `Bogura`, `Cumilla`, `Jashore`, `Chittagong` and other variants listed in the exported `districtAliases` and `divisionAliases`. Upazila and thana names have no aliases; the only exception is the former spelling `Naryanganj Sadar` (corrected to `Narayanganj Sadar` in 3.1.0), which the upazila lookups still accept as input.
 - Compare against returned values, not against your own spelling: `upazilasOf("Cumilla")[0].district` is `"Comilla"`.
-- Upazila names are not unique across districts (for example `Kaliganj` is in four districts and `Nawabganj` in two). Pass the district as the second argument to `getUpazila`, `isUpazila`, `getThana` and `isThana` when it is known.
+- Upazila names are not unique across districts (for example `Kaliganj` is in four districts and `Nawabganj` in two). Pass the district as the second argument to `getUpazila`, `isUpazila`, `getThana` and `isThana` when it is known. Without it, `getUpazila`, `getDistrictOfUpazila` and `getThana` return only one of the matches. `findUpazilas(name)` and `findThanas(name)` (since 3.1.0) return all of them. The division argument of `getDistrictOfUpazila` is not always enough: `Kaliganj`, `Phulbari`, `Pirganj` and `Shibganj` exist twice in one division.
 - Most districts have no thanas; `thanasOf(district)` returns `[]` for them.
 - `Tongi` and `Siddirgonj` are thanas, not upazilas (changed in 3.0.0): use `thanasOf("Gazipur")` and `thanasOf("Narayanganj")`. `Tongi` is two thanas, `Tongi East` and `Tongi West`.
 - Bengali names are output fields: `upazilaBn` on upazila objects, `thanaBn` on thana objects, and `allDivisionBn()`, `allDistrictsBn()`, `districtsOfBn()` for divisions and districts. Functions take English names as input. Only `suggest()` accepts Bengali text.
@@ -63,6 +64,7 @@ Upazilas:
 - `upazilaNamesOfDivision(division: string): string[]`
 - `isUpazila(name: string, district?: string): boolean`
 - `getUpazila(name: string, district?: string): Upazila | undefined` - for example `{ upazila: "Savar", upazilaBn: "সাভার", district: "Dhaka", division: "Dhaka" }`
+- `findUpazilas(name: string): Upazila[]` - every upazila with the name, for example 4 for `"Kaliganj"`; `[]` when there is none
 - `getDistrictOfUpazila(upazila: string, division?: string): string | undefined`
 
 Thanas:
@@ -73,6 +75,7 @@ Thanas:
 - `thanaNamesOf(district: string): string[]`
 - `isThana(name: string, district?: string): boolean`
 - `getThana(name: string, district?: string): Thana | undefined`
+- `findThanas(name: string): Thana[]` - every thana with the name, for example 2 for `"Kotwali"`
 
 Search and raw data:
 
