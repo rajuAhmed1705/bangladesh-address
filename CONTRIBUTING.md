@@ -6,7 +6,7 @@ We love your input! We want to make contributing to this project as easy and tra
 - Discussing the current state of the code
 - Submitting a fix
 - Proposing new features
-- Adding new data (unions, postal codes, coordinates)
+- Adding new data (unions, thanas of more cities)
 
 ## Development Setup
 
@@ -43,6 +43,8 @@ src/
 ├── division/          # Division-related functions
 ├── district/          # District-related functions
 ├── upazila/           # Upazila and thana functions
+├── suggest/           # suggest(): search with typos, other spellings and Bengali
+├── aliases.ts         # Other spellings of district and division names
 ├── json/              # Data files
 │   ├── bd-division.json
 │   ├── bd-district.json

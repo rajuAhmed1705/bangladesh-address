@@ -4,7 +4,7 @@
 
 - Install: `npm install @bangladeshi/bangladesh-address`
 - The package name is scoped. Import from `@bangladeshi/bangladesh-address`.
-- Works with `require`, `import` and TypeScript. Type definitions are bundled.
+- Works with `require`, `import` and TypeScript. Type definitions are bundled. The package is CommonJS and has no `default` export of its own: use named imports or `import * as address`.
 - All functions are synchronous. The data is bundled; nothing is fetched at runtime.
 - Coverage: 8 divisions, 64 districts, 496 upazilas, 29 thanas (the metropolitan thanas of Dhaka, Chattogram, Khulna and Rajshahi, plus Tongi East and Tongi West in Gazipur and Siddirgonj in Narayanganj). Every one of them has a Bengali name.
 - Also bundled as JSON data files, without functions: 12 city corporations, 1,349 postal codes, BBS geocodes with centre coordinates, and 2022 population. See "Data files" below. No unions.
@@ -91,6 +91,8 @@ Search and raw data:
 ## Data files
 
 Plain JSON, inside the package at `build/json/` and on the CDN at `https://cdn.jsdelivr.net/npm/@bangladeshi/bangladesh-address/build/json/<file>`. In Node: `require('@bangladeshi/bangladesh-address/build/json/bd-postal.json')`.
+
+With `import` instead of `require`, TypeScript needs `"resolveJsonModule": true` (and `"esModuleInterop": true` when `"module"` is `"commonjs"`), and a Node ES module needs `with { type: 'json' }` after the path.
 
 - `bd-division.json` - 8 records: `{ name: "Barisal", nameBn: "বরিশাল" }`
 - `bd-district.json` - 64 records: `{ name: "Bagerhat", division: "Khulna", nameBn: "বাগেরহাট" }`

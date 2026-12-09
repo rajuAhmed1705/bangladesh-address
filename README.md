@@ -89,6 +89,8 @@ const address = require('@bangladeshi/bangladesh-address')
 import { allDivision, districtsOf, upazilasOf, DivisionName } from '@bangladeshi/bangladesh-address'
 ```
 
+The package is CommonJS and has no `default` export of its own. Use named imports, or `import * as address from '@bangladeshi/bangladesh-address'`.
+
 ## API Reference
 
 ### Division
@@ -100,6 +102,9 @@ allDivision()
 divisionalDataOf("Dhaka")
 // Returns: All districts and upazilas of Dhaka division
 // Division names can be passed as a string or as DivisionName.Dhaka
+
+getDivision("Dhaka")
+// Returns: Array of all upazila objects in Dhaka division (the same as upazilasOfDivision("Dhaka"))
 ```
 
 ### Districts
@@ -464,6 +469,12 @@ The same files are inside the npm package, so you can also load them directly:
 const postal = require('@bangladeshi/bangladesh-address/build/json/bd-postal.json')
 ```
 
+With `import` instead of `require`:
+
+- TypeScript needs `"resolveJsonModule": true` in `tsconfig.json`. With `"module": "commonjs"` it also needs `"esModuleInterop": true`, or write `import * as postal from ...`.
+- A Node ES module needs the JSON attribute: `import postal from '@bangladeshi/bangladesh-address/build/json/bd-postal.json' with { type: 'json' }`. The same holds for TypeScript with `"module": "nodenext"` in an ES module file. `with` needs Node 18.20, 20.10 or later.
+- Bundlers such as Vite need nothing extra.
+
 One record from each file:
 
 ```javascript
@@ -511,6 +522,8 @@ City corporation names and BBS codes, plus the division, district and upazila ge
 Population figures in `bd-population.json` come from [Bangladesh - Subnational Population Statistics (COD-PS)](https://data.humdata.org/dataset/cod-ps-bgd) on the Humanitarian Data Exchange, published by UNFPA and the US Census Bureau and licensed under [CC BY-IGO](https://creativecommons.org/licenses/by/3.0/igo/legalcode). Reference year: 2022. These are UN population statistics, not BBS census tables.
 
 Postal codes, post-office names and postal thanas come from the [GeoNames postal code file for Bangladesh (`BD.zip`)](https://download.geonames.org/export/zip/BD.zip), published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The estimated coordinates in that file are not included. District and division spellings are mapped to the names used by this package. One row is corrected: the source lists postcode 5470 (Pirganj) under Thakurgaon, but it belongs to Rangpur district.
+
+The code of this package is under the MIT licence. The data in `bd-geo.json`, `bd-city-corporation.json`, `bd-population.json` and `bd-postal.json` comes from the sources above and keeps their CC BY licences. If you pass these files on, keep the credit to the source.
 
 ## Contribution
 

@@ -34,28 +34,66 @@ upazilaData.forEach((u: any) => {
 });
 const districts = Array.from(districtsMap.entries())
   .map(([name, division]) => ({ name, division }))
-  .sort((a, b) => a.name.localeCompare(b.name));
+  // Plain comparison of the characters, not localeCompare: the order, and with
+  // it the district ids, must not depend on the language settings of the
+  // machine that runs this script.
+  .sort((a, b) => (a.name < b.name ? -1 : a.name > b.name ? 1 : 0));
 
 // Stop before writing anything if a row would get no Bengali name or no parent id
 const problems: string[] = [];
+
+// Every name is written into the dumps as text between single quotes, and only
+// single quotes are escaped. So a name must not have a backslash (an escape
+// character in MySQL), a control character or a line separator, and it must
+// fit the name columns. Zero width joiners are allowed: Bengali uses them.
+const CONTROL = /[\u0000-\u001f\u007f-\u009f\u2028\u2029]/; // eslint-disable-line no-control-regex
+const MAX_NAME_LENGTH = 50;
+const checkName = (value: unknown, where: string): void => {
+  if (typeof value !== "string") {
+    problems.push(`not a text: ${where}`);
+    return;
+  }
+  if (value === "") problems.push(`empty name: ${where}`);
+  if (value !== value.trim()) problems.push(`space at the start or end: ${where}`);
+  if (value.length > MAX_NAME_LENGTH) problems.push(`longer than ${MAX_NAME_LENGTH} characters: ${where}`);
+  if (value.includes("\\") || CONTROL.test(value)) {
+    problems.push(`backslash or control character: ${where}`);
+  }
+};
 divisions.forEach((d) => {
   if (!divisionBn.get(d as string)) problems.push(`division without nameBn: ${d}`);
+  checkName(d, `division ${d}`);
+  if (divisionBn.get(d as string)) checkName(divisionBn.get(d as string), `nameBn of division ${d}`);
 });
 districts.forEach((d) => {
   if (!districtBn.get(d.name)) problems.push(`district without nameBn: ${d.name}`);
+  checkName(d.name, `district ${d.name}`);
+  if (districtBn.get(d.name)) checkName(districtBn.get(d.name), `nameBn of district ${d.name}`);
 });
 upazilaData.forEach((u: any) => {
   if (!u.upazilaBn) problems.push(`upazila without upazilaBn: ${u.upazila} (${u.district})`);
+  checkName(u.upazila, `upazila ${u.upazila} (${u.district})`);
+  if (u.upazilaBn) checkName(u.upazilaBn, `upazilaBn of ${u.upazila} (${u.district})`);
 });
 thanaData.forEach((t: any) => {
   if (!t.thanaBn) problems.push(`thana without thanaBn: ${t.thana} (${t.district})`);
   if (!districtsMap.has(t.district)) problems.push(`thana in an unknown district: ${t.thana} (${t.district})`);
+  checkName(t.thana, `thana ${t.thana} (${t.district})`);
+  if (t.thanaBn) checkName(t.thanaBn, `thanaBn of ${t.thana} (${t.district})`);
 });
 if (problems.length > 0) {
-  throw new Error(`Cannot generate the database dumps:\n- ${problems.join("\n- ")}`);
+  // Show a control character as \uXXXX, so that every problem stays on one line
+  const readable = problems.map((problem) =>
+    problem.replace(
+      new RegExp(CONTROL.source, "g"),
+      (c) => "\\u" + ("000" + c.charCodeAt(0).toString(16)).slice(-4)
+    )
+  );
+  throw new Error(`Cannot generate the database dumps:\n- ${readable.join("\n- ")}`);
 }
 
-// Helper to escape SQL strings
+// Helper to escape SQL strings. Doubling the single quote is enough in all
+// three SQL dialects because checkName above lets no backslash through.
 const escapeSQL = (str: string): string => str.replace(/'/g, "''");
 
 // Quoted SQL string, or NULL when there is no value (used for name_bn)
