@@ -24,7 +24,10 @@ jobs:
         with:
           node-version: ${{ matrix.node-version }}
       - run: npm ci
+      # The lint tools declare support for Node 20.19 and newer only. The
+      # package itself is still tested and built on Node 18 by the steps below.
       - run: npm run lint
+        if: matrix.node-version != 18
       - run: npm run test:coverage
       - run: npm run build
       - name: Verify "main" and "types" resolve to built files
