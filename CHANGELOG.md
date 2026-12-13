@@ -5,10 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [3.2.0] - 2026-12-13
 
 ### Added
-- **`bd-changes.json`: a record of administrative changes, each with its official source** ([#58](https://github.com/rajuAhmed1705/bangladesh-address/issues/58)). A JSON data file in `build/json/`, without functions. It starts with two records: the creation of Mokamtola upazila (Bogra), with its gazette, and of Naldanga upazila (Natore), with the official list as its source. A record has `type` (`created`, `renamed`, `split` or `upgraded`), `level`, `name` and `source`, and where known `date`, `district`, `division`, `from` and `addedIn`. The `source` has its own `type` (`gazette` or `official-list`), a `title` and a `url`. A record with a gazette always has a `date`.
+- **`bd-changes.json`: a record of administrative changes, each with its official source** ([#58](https://github.com/rajuAhmed1705/bangladesh-address/issues/58)). A JSON data file in `build/json/`, without functions. It starts with two records: the creation of Mokamtola upazila (Bogra), with its gazette, and of Naldanga upazila (Natore), with the official list as its source. A record has `type` (`created`, `renamed`, `split` or `upgraded`), `level`, `name` and `source`, and where known `date`, `district`, `division`, `from` and `addedIn`. The `source` has its own `type` (`gazette` or `official-list`), a `title` and a `url`. A record with a gazette always has a `date`. The file has few records so far and is not a complete history; the open ones are listed in the issue.
+
+### Changed
+- **Safer import commands in the docs of the database dumps.** The README, `db/README.md` and the migration guide now use `psql --single-transaction -v ON_ERROR_STOP=1` and `mongoimport --drop`, and say what happens without them. The dump files are the same as in 3.1.0.
 
 ## [3.1.0] - 2026-12-08
 

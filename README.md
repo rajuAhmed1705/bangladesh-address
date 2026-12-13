@@ -460,6 +460,7 @@ The data can also be fetched directly, without installing anything:
 | Geocodes and coordinates | `https://cdn.jsdelivr.net/npm/@bangladeshi/bangladesh-address/build/json/bd-geo.json` |
 | Population (2022) | `https://cdn.jsdelivr.net/npm/@bangladeshi/bangladesh-address/build/json/bd-population.json` |
 | Postal codes | `https://cdn.jsdelivr.net/npm/@bangladeshi/bangladesh-address/build/json/bd-postal.json` |
+| Change history (since 3.2.0) | `https://cdn.jsdelivr.net/npm/@bangladeshi/bangladesh-address/build/json/bd-changes.json` |
 
 Add a version after the package name (for example `bangladesh-address@3.0.0`) to pin the data to a release.
 
@@ -505,6 +506,9 @@ One record from each file:
 
 // bd-postal.json (1,349 records)
 { postcode: "1000", postOffice: "Dhaka GPO", thana: "Palton", district: "Dhaka", division: "Dhaka" }
+
+// bd-changes.json (one record per change, see "Change history" below; since 3.2.0)
+{ date: "2026-05-18", type: "created", level: "upazila", name: "Mokamtola", district: "Bogra", from: ["Shibganj"], source: { type: "gazette", title: "Bangladesh Gazette, Extraordinary, 12 August 2026", url: "https://www.dpp.gov.bd/upload_file/gazettes/62632_37900.pdf" }, addedIn: "3.0.0" }
 ```
 
 Notes:
@@ -512,6 +516,7 @@ Notes:
 - `bd-geo.json` has a code and coordinates for 495 of the 496 upazilas. Mokamtola (Bogra) is not in the source yet, so its row has only the names.
 - City corporation names use the current official spelling of the source (`Barishal`, `Cumilla`), while their `district` and `division` use the dataset spelling.
 - In `bd-postal.json`, `thana` is the postal thana from the source. It is not always one of the 29 thanas of this package.
+- In `bd-changes.json`, `date`, `district`, `division`, `from` and `addedIn` are optional. A record with a gazette as its source always has a `date`. The file has few records so far and is not a complete history.
 
 ## Example: cascading dropdown
 
@@ -531,7 +536,7 @@ See [examples/react-dropdown/](examples/react-dropdown/) for a small React examp
 - A news report or Wikipedia is never a source.
 - The date is the date of the change. A gazette can be printed later, as for Mokamtola.
 
-The file is not in version 3.1.0 of the npm package. It will be in the package as `build/json/bd-changes.json` from the next release.
+The file is in the npm package as `build/json/bd-changes.json` since version 3.2.0.
 
 ## Data sources
 

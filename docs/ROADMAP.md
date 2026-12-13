@@ -4,7 +4,7 @@ This document outlines the development roadmap for `@bangladeshi/bangladesh-addr
 
 ---
 
-## Current Version: v3.1.0
+## Current Version: v3.2.0
 
 ### What's Working
 - 8 divisions of Bangladesh
@@ -12,7 +12,7 @@ This document outlines the development roadmap for `@bangladeshi/bangladesh-addr
 - 496 upazilas
 - 29 thanas (Dhaka, Chattogram, Rajshahi, Khulna, Gazipur, Narayanganj)
 - Bengali names for every division, district, upazila and thana
-- Data files: 12 city corporations, 1,349 postal codes, BBS geocodes with centre coordinates, 2022 population
+- Data files: 12 city corporations, 1,349 postal codes, BBS geocodes with centre coordinates, 2022 population, the first records of the change history
 - Functions: `allDivision()`, `divisionalDataOf()`, `getDivision()`, `districtsOf()`, `allDistricts()`, `upazilasOf()`, `upazilaNamesOf()`, `allUpazila()`, `isUpazila()`, `getUpazila()`, `allThana()`, `allThanaNames()`, `thanasOf()`, `thanaNamesOf()`, `isThana()`, `getThana()`, `isValidDivision()`, `isValidDistrict()`, `getDivisionOfDistrict()`, `getDistrictOfUpazila()`, `findUpazilas()`, `findThanas()`, `upazilasOfDivision()`, `upazilaNamesOfDivision()`, `searchLocations()`, `suggest()`, `allDivisionBn()`, `allDistrictsBn()`, `districtsOfBn()`
 
 ---
@@ -262,6 +262,18 @@ Focus: Names that exist in more than one district, and results that are safe to 
 
 ---
 
+## v3.2.0 - Change History (Completed)
+
+Focus: The start of a record of how the administrative units changed, each change with its official source. Issue: [#58](https://github.com/rajuAhmed1705/bangladesh-address/issues/58).
+
+- [x] `bd-changes.json` with the first two records: Mokamtola (with its gazette) and Naldanga (with the official list as its source)
+- [x] Tests for the format, the dates, the names and the sources
+- [x] Safer import commands in the docs of the database dumps
+
+The other changes named in the issue are still open, see "Maps & Smart Address Tools" below.
+
+---
+
 ## Coordinate Functions (Planned)
 
 Focus: Functions on top of `bd-geo.json`. The data itself (BBS geocode and centre point for divisions, districts and upazilas) shipped in v3.0.0.
@@ -334,7 +346,7 @@ These are not tied to a version number yet. Map data will be a separate package,
 
 ### Foundation
 - [x] Official codes and centre points, in v3.0.0 ([#35](https://github.com/rajuAhmed1705/bangladesh-address/issues/35))
-- [ ] History of administrative changes, each with its official source ([#58](https://github.com/rajuAhmed1705/bangladesh-address/issues/58))
+- [ ] History of administrative changes, each with its official source ([#58](https://github.com/rajuAhmed1705/bangladesh-address/issues/58)). The file and its first two records are in v3.2.0; the other changes named in the issue are open.
 
 ### Maps and location
 - [ ] Map data for divisions, districts and upazilas, small enough for the web ([#54](https://github.com/rajuAhmed1705/bangladesh-address/issues/54))
