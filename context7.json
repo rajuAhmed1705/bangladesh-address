@@ -19,6 +19,7 @@
     "Bengali names are output fields: upazilaBn on upazila objects, thanaBn on thana objects, and allDivisionBn(), allDistrictsBn() and districtsOfBn() for divisions and districts. Functions take English names as input; only suggest() accepts Bengali text.",
     "Use suggest(query, options) for autocomplete: it ranks English and Bengali matches and tolerates aliases and typos. searchLocations(query) is a plain English substring search.",
     "Tongi East, Tongi West and Siddirgonj are thanas, not upazilas, since 3.0.0, and there is no 'Tongi' entry any more. Use thanasOf('Gazipur') and thanasOf('Narayanganj').",
-    "Postal codes, city corporations, BBS geocodes with coordinates and 2022 population are JSON data files in build/json (bd-postal.json, bd-city-corporation.json, bd-geo.json, bd-population.json). There are no functions for them, and there is no union data."
+    "Postal codes, city corporations, BBS geocodes with coordinates and 2022 population are JSON data files in build/json (bd-postal.json, bd-city-corporation.json, bd-geo.json, bd-population.json). There are no functions for them, and there is no union data.",
+    "bd-changes.json in build/json (since 3.2.0) records administrative changes, each with its official source (a gazette or the official list). It has few records so far and is not a complete history. There is no function for it."
   ]
 }
