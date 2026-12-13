@@ -6,10 +6,23 @@
     "name": "Mokamtola",
     "district": "Bogra",
     "from": ["Shibganj"],
-    "document": {
+    "source": {
+      "type": "gazette",
       "title": "Bangladesh Gazette, Extraordinary, 12 August 2026",
       "url": "https://www.dpp.gov.bd/upload_file/gazettes/62632_37900.pdf"
     },
-    "addedIn": "2.3.0"
+    "addedIn": "3.0.0"
+  },
+  {
+    "type": "created",
+    "level": "upazila",
+    "name": "Naldanga",
+    "district": "Natore",
+    "source": {
+      "type": "official-list",
+      "title": "Bangladesh - Subnational Administrative Boundaries (COD-AB)",
+      "url": "https://data.humdata.org/dataset/cod-ab-bgd"
+    },
+    "addedIn": "3.0.0"
   }
 ]
