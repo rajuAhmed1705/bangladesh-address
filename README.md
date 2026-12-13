@@ -66,8 +66,9 @@ A plain-text summary of the whole API for AI coding assistants is in [llms.txt](
 - **Bengali names** - For every division, district, upazila and thana
 - **Geocodes and coordinates** - BBS geocode and centre point for divisions, districts and upazilas
 - **Population** - 2022 figures for divisions and districts
+- **Change history** - The first records of how the units changed, each with its official source
 
-City corporations, postal codes, geocodes and population are data files without functions yet. See [Data files](#data-files).
+City corporations, postal codes, geocodes, population and the change history are data files without functions yet. See [Data files](#data-files).
 
 ## Installation
 
@@ -462,7 +463,7 @@ The data can also be fetched directly, without installing anything:
 | Postal codes | `https://cdn.jsdelivr.net/npm/@bangladeshi/bangladesh-address/build/json/bd-postal.json` |
 | Change history (since 3.2.0) | `https://cdn.jsdelivr.net/npm/@bangladeshi/bangladesh-address/build/json/bd-changes.json` |
 
-Add a version after the package name (for example `bangladesh-address@3.0.0`) to pin the data to a release.
+Add a version after the package name (for example `bangladesh-address@3.2.0`) to pin the data to a release.
 
 ### Data files
 
@@ -516,7 +517,7 @@ Notes:
 - `bd-geo.json` has a code and coordinates for 495 of the 496 upazilas. Mokamtola (Bogra) is not in the source yet, so its row has only the names.
 - City corporation names use the current official spelling of the source (`Barishal`, `Cumilla`), while their `district` and `division` use the dataset spelling.
 - In `bd-postal.json`, `thana` is the postal thana from the source. It is not always one of the 29 thanas of this package.
-- In `bd-changes.json`, `date`, `district`, `division`, `from` and `addedIn` are optional. A record with a gazette as its source always has a `date`. The file has few records so far and is not a complete history.
+- In `bd-changes.json`, `date`, `district`, `division`, `from` and `addedIn` are optional. A record with a gazette as its source always has a `date`. `addedIn` is the version of this package whose data first has the change, not the version in which the record was written. The file has few records so far and is not a complete history.
 
 ## Example: cascading dropdown
 

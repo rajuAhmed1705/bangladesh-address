@@ -7,7 +7,7 @@
 - Works with `require`, `import` and TypeScript. Type definitions are bundled. The package is CommonJS and has no `default` export of its own: use named imports or `import * as address`.
 - All functions are synchronous. The data is bundled; nothing is fetched at runtime.
 - Coverage: 8 divisions, 64 districts, 496 upazilas, 29 thanas (the metropolitan thanas of Dhaka, Chattogram, Khulna and Rajshahi, plus Tongi East and Tongi West in Gazipur and Siddirgonj in Narayanganj). Every one of them has a Bengali name.
-- Also bundled as JSON data files, without functions: 12 city corporations, 1,349 postal codes, BBS geocodes with centre coordinates, and 2022 population. See "Data files" below. No unions.
+- Also bundled as JSON data files, without functions: 12 city corporations, 1,349 postal codes, BBS geocodes with centre coordinates, 2022 population, and the first records of a change history (since 3.2.0). See "Data files" below. No unions.
 - Hierarchy: division > district > upazila. Thanas are police station areas inside a district, listed separately from upazilas.
 
 ## Rules that prevent wrong code
@@ -21,7 +21,7 @@
 - Most districts have no thanas; `thanasOf(district)` returns `[]` for them.
 - `Tongi` and `Siddirgonj` are thanas, not upazilas (changed in 3.0.0): use `thanasOf("Gazipur")` and `thanasOf("Narayanganj")`. `Tongi` is two thanas, `Tongi East` and `Tongi West`.
 - Bengali names are output fields: `upazilaBn` on upazila objects, `thanaBn` on thana objects, and `allDivisionBn()`, `allDistrictsBn()`, `districtsOfBn()` for divisions and districts. Functions take English names as input. Only `suggest()` accepts Bengali text.
-- There are no functions for postal codes, city corporations, coordinates or population. Read the JSON data files; do not call functions such as `getPostalCode()` or `getCoordinates()`, they do not exist.
+- There are no functions for postal codes, city corporations, coordinates, population or the change history. Read the JSON data files; do not call functions such as `getPostalCode()` or `getCoordinates()`, they do not exist.
 
 ## Cascading dropdown
 
@@ -102,7 +102,7 @@ With `import` instead of `require`, TypeScript needs `"resolveJsonModule": true`
 - `bd-geo.json` - an object `{ divisions, districts, upazilas }` with the BBS geocode and centre point: `{ name: "Barisal", bbsCode: "BD10", lat: 22.39284, lng: 90.40639 }`, `{ name: "Bagerhat", division: "Khulna", bbsCode: "BD4001", lat: 22.32885, lng: 89.74397 }`, `{ upazila: "Amtali", district: "Barguna", division: "Barisal", bbsCode: "BD10040009", lat: 22.1465, lng: 90.27004 }`. One upazila, Mokamtola (Bogra), has no `bbsCode`, `lat` or `lng`.
 - `bd-population.json` - 72 records, 2022 population of the 8 divisions and 64 districts: `{ code: "BD10", level: "division", year: 2022, total: 8110723, female: 4243339, male: 3867384 }`. `code` is the `bbsCode` in `bd-geo.json`.
 - `bd-postal.json` - 1,349 records: `{ postcode: "1000", postOffice: "Dhaka GPO", thana: "Palton", district: "Dhaka", division: "Dhaka" }`. `postcode` is a 4-digit string. `thana` is the postal thana of the source and is not always one of the 29 thanas of this package.
-- `bd-changes.json` - since 3.2.0, one record per administrative change, with its official source: `{ date: "2026-05-18", type: "created", level: "upazila", name: "Mokamtola", district: "Bogra", from: ["Shibganj"], source: { type: "gazette", title: "Bangladesh Gazette, Extraordinary, 12 August 2026", url: "https://www.dpp.gov.bd/upload_file/gazettes/62632_37900.pdf" }, addedIn: "3.0.0" }`. `type` is `created`, `renamed`, `split` or `upgraded`. `source.type` is `gazette` or `official-list`. `date`, `district`, `division`, `from` and `addedIn` are optional. The file has few records so far and is not a complete history.
+- `bd-changes.json` - since 3.2.0, one record per administrative change, with its official source: `{ date: "2026-05-18", type: "created", level: "upazila", name: "Mokamtola", district: "Bogra", from: ["Shibganj"], source: { type: "gazette", title: "Bangladesh Gazette, Extraordinary, 12 August 2026", url: "https://www.dpp.gov.bd/upload_file/gazettes/62632_37900.pdf" }, addedIn: "3.0.0" }`. `type` is `created`, `renamed`, `split` or `upgraded`. `source.type` is `gazette` or `official-list`. `date`, `district`, `division`, `from` and `addedIn` are optional. `addedIn` is the version of this package whose data first has the change, not the version in which the record was written. The file has few records so far and is not a complete history.
 
 ## Without npm
 
