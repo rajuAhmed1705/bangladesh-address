@@ -433,14 +433,16 @@ If you're using PHP, Python, Java, Go, Ruby, or any other language, you can use 
 mysql -u username -p database_name < db/mysql/bangladesh-address.sql
 
 # PostgreSQL
-psql -U username -d database_name -f db/postgresql/bangladesh-address.sql
+psql --single-transaction -v ON_ERROR_STOP=1 -U username -d database_name -f db/postgresql/bangladesh-address.sql
 
 # SQLite
 sqlite3 bangladesh.db < db/sqlite/bangladesh-address.sql
 
-# MongoDB
-mongoimport --db bangladesh --collection divisions --file db/mongodb/divisions.json --jsonArray
+# MongoDB (repeat for districts, upazilas and thanas)
+mongoimport --db bangladesh --collection divisions --drop --file db/mongodb/divisions.json --jsonArray
 ```
+
+With the two `psql` options the import stops at the first error and changes nothing in that case. `--drop` removes the collection before the import, together with any index or document you added to it yourself; without it, an import over an older version keeps the old documents.
 
 See [db/README.md](db/README.md) for full documentation, schema details, and example queries.
 
