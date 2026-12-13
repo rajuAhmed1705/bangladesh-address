@@ -13,7 +13,7 @@ This document outlines the development roadmap for `@bangladeshi/bangladesh-addr
 - 29 thanas (Dhaka, Chattogram, Rajshahi, Khulna, Gazipur, Narayanganj)
 - Bengali names for every division, district, upazila and thana
 - Data files: 12 city corporations, 1,349 postal codes, BBS geocodes with centre coordinates, 2022 population
-- Functions: `allDivision()`, `divisionalDataOf()`, `districtsOf()`, `allDistricts()`, `upazilasOf()`, `upazilaNamesOf()`, `allUpazila()`, `isUpazila()`, `getUpazila()`, `allThana()`, `allThanaNames()`, `thanasOf()`, `thanaNamesOf()`, `isThana()`, `getThana()`, `isValidDivision()`, `isValidDistrict()`, `getDivisionOfDistrict()`, `getDistrictOfUpazila()`, `findUpazilas()`, `findThanas()`, `upazilasOfDivision()`, `upazilaNamesOfDivision()`, `searchLocations()`, `suggest()`, `allDivisionBn()`, `allDistrictsBn()`, `districtsOfBn()`
+- Functions: `allDivision()`, `divisionalDataOf()`, `getDivision()`, `districtsOf()`, `allDistricts()`, `upazilasOf()`, `upazilaNamesOf()`, `allUpazila()`, `isUpazila()`, `getUpazila()`, `allThana()`, `allThanaNames()`, `thanasOf()`, `thanaNamesOf()`, `isThana()`, `getThana()`, `isValidDivision()`, `isValidDistrict()`, `getDivisionOfDistrict()`, `getDistrictOfUpazila()`, `findUpazilas()`, `findThanas()`, `upazilasOfDivision()`, `upazilaNamesOfDivision()`, `searchLocations()`, `suggest()`, `allDivisionBn()`, `allDistrictsBn()`, `districtsOfBn()`
 
 ---
 
@@ -236,9 +236,37 @@ Focus: Bengali names for all locations (tracking issue: [#17](https://github.com
 
 ---
 
-## v3.1.0 - Coordinate Functions (Planned)
+## v3.0.1 - Fixes (Completed)
+
+- [x] TypeScript error TS2732 fixed: the type files no longer import the JSON data files
+- [x] `suggest()` finds an alternative spelling that is incomplete or misspelled (`Chitt`, `Chitagong`)
+
+---
+
+## v3.1.0 - Lookups for Shared Names (Completed)
+
+Focus: Names that exist in more than one district, and results that are safe to change.
+
+### New Functions
+- [x] `findUpazilas(name)` - Every upazila with a name (`Kaliganj` exists in four districts)
+- [x] `findThanas(name)` - Every thana with a name (`Kotwali` exists in Dhaka and in Chattogram)
+
+### Fixes
+- [x] The upazila `Naryanganj Sadar` is now `Narayanganj Sadar`; the former spelling is still accepted as input
+- [x] Results are copies, so changing a result no longer changes the data of the package
+- [x] A second argument that is not a string no longer throws
+- [x] `thanaData` can be used as `Thana[]` in TypeScript
+
+### Performance
+- [x] A faster `suggest()` for typos and long queries
+
+---
+
+## Coordinate Functions (Planned)
 
 Focus: Functions on top of `bd-geo.json`. The data itself (BBS geocode and centre point for divisions, districts and upazilas) shipped in v3.0.0.
+
+This is not tied to a version number yet.
 
 ### Data Updates
 - [ ] Add `lat`, `lng` for thanas (not covered by #35, needs its own source)
@@ -254,11 +282,11 @@ Focus: Functions on top of `bd-geo.json`. The data itself (BBS geocode and centr
 
 ---
 
-## v3.2.0 - Union Data (Planned)
+## Union Data (Planned)
 
 Focus: Add the 4th administrative level - unions. Issue: [#30](https://github.com/rajuAhmed1705/bangladesh-address/issues/30).
 
-This is about union names. Union boundaries (map shapes) are not planned: the source says that level is not officially confirmed, and the only open set is from 2020.
+This is about union names. Union boundaries (map shapes) are not planned: the source says that level is not officially confirmed, and the only open set is from 2020. It is not tied to a version number yet.
 
 ### Data Addition
 - [ ] Compile union data (~4,500 unions) from the source named in the issue
@@ -281,9 +309,11 @@ This is about union names. Union boundaries (map shapes) are not planned: the so
 
 ---
 
-## v3.3.0 - Postal Code Functions (Planned)
+## Postal Code Functions (Planned)
 
 Focus: Functions on top of `bd-postal.json`. The data itself (1,349 postal codes) shipped in v3.0.0.
+
+This is not tied to a version number yet.
 
 ### Data Addition
 - [ ] Map postal codes to upazilas/thanas
@@ -375,7 +405,7 @@ Not planned: union boundaries, street-level address search, courier area lists, 
 ## Known Issues
 
 ### Duplicate Names
-Some thana names appear in multiple districts (e.g., "Kotwali" in both Dhaka and Chattogram). Use `thanasOf(district)` to disambiguate.
+Ten upazila names exist in more than one district (`Kaliganj` in four), and the thana `Kotwali` exists in Dhaka and in Chattogram. `findUpazilas(name)` and `findThanas(name)` return all of them. To get one, pass the district: `getUpazila(name, district)`, `getThana(name, district)`.
 
 ---
 
