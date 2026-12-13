@@ -26,7 +26,7 @@ We love your input! We want to make contributing to this project as easy and tra
    npm test
    ```
 
-4. **Run linter**
+4. **Run linter** (needs Node 20 or newer; tests and build also work on Node 18)
    ```bash
    npm run lint
    ```
