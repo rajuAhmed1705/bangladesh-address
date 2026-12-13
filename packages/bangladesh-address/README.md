@@ -1,10 +1,12 @@
 # bangladesh-address
 
-This is an alias of [`@bangladeshi/bangladesh-address`](https://www.npmjs.com/package/@bangladeshi/bangladesh-address): divisions, districts, upazilas and metropolitan thanas of Bangladesh as a typed npm package.
+This is an alias of [`@bangladeshi/bangladesh-address`](https://www.npmjs.com/package/@bangladeshi/bangladesh-address): divisions, districts, upazilas and thanas of Bangladesh, in English and Bengali, as a typed npm package.
 
 It re-exports the scoped package unchanged, so both names give you the same API and the same data.
 
-This alias has its own version number. It depends on `@bangladeshi/bangladesh-address@^2.1.1`, so a fresh install always gets the latest 2.x release of the data and API.
+The raw JSON data files (postal codes, geocodes, population, city corporations) are only in the scoped package. Load them from `@bangladeshi/bangladesh-address/build/json/...`, and add the scoped package to your own dependencies when you do.
+
+This alias has its own version number. It depends on `@bangladeshi/bangladesh-address@^3.0.0`, so a fresh install always gets the latest 3.x release of the data and API. Version 1.x of this alias gives you the 2.x data. If you upgrade from it, read the [migration guide](https://github.com/rajuAhmed1705/bangladesh-address/blob/master/docs/MIGRATION.md).
 
 ```bash
 npm install bangladesh-address

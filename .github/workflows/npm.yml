@@ -6,6 +6,10 @@ on:
   pull_request:
     branches: [master, main]
 
+# The default for every job. The two publish jobs set their own, wider permissions.
+permissions:
+  contents: read
+
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -13,12 +17,17 @@ jobs:
       matrix:
         node-version: [18, 20, 24] # 24 is what the npm publish job builds on
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false # no later step needs git access
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ matrix.node-version }}
       - run: npm ci
+      # The lint tools declare support for Node 20.19 and newer only. The
+      # package itself is still tested and built on Node 18 by the steps below.
       - run: npm run lint
+        if: matrix.node-version != 18
       - run: npm run test:coverage
       - run: npm run build
       - name: Verify "main" and "types" resolve to built files
@@ -35,8 +44,10 @@ jobs:
       contents: read
       id-token: write
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false # no later step needs git access
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24 # trusted publishing needs npm >= 11.5.1
           registry-url: https://registry.npmjs.org/
@@ -44,7 +55,7 @@ jobs:
       - run: npm run build
       # Skips publishing when this version is already on npm.
       # Pinned to a commit because this step can publish the package.
-      - uses: JS-DevTools/npm-publish@0fd2f4369c5d6bcfcde6091a7c527d810b9b5c3f # v4.1.5
+      - uses: JS-DevTools/npm-publish@adb65b3e0d15329b47ad3b279d8b5afd05ef77ad # v4.1.6
 
   publish-github:
     needs: test
@@ -54,8 +65,10 @@ jobs:
       contents: read
       packages: write
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false # no later step needs git access
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 20
           registry-url: https://npm.pkg.github.com/

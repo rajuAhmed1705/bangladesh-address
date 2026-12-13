@@ -6,7 +6,7 @@ We love your input! We want to make contributing to this project as easy and tra
 - Discussing the current state of the code
 - Submitting a fix
 - Proposing new features
-- Adding new data (unions, postal codes, coordinates)
+- Adding new data (unions, thanas of more cities)
 
 ## Development Setup
 
@@ -26,7 +26,7 @@ We love your input! We want to make contributing to this project as easy and tra
    npm test
    ```
 
-4. **Run linter**
+4. **Run linter** (the lint tools support Node 20.19 and newer; tests and build also work on Node 18)
    ```bash
    npm run lint
    ```
@@ -43,10 +43,17 @@ src/
 ├── division/          # Division-related functions
 ├── district/          # District-related functions
 ├── upazila/           # Upazila and thana functions
+├── suggest/           # suggest(): search with typos, other spellings and Bengali
+├── aliases.ts         # Other spellings of district and division names
 ├── json/              # Data files
 │   ├── bd-division.json
+│   ├── bd-district.json
 │   ├── bd-upazila.json
-│   └── bd-thana.json
+│   ├── bd-thana.json
+│   ├── bd-city-corporation.json
+│   ├── bd-geo.json
+│   ├── bd-population.json
+│   └── bd-postal.json
 ├── types/             # TypeScript type definitions
 └── __tests__/         # Test files
 ```
@@ -79,12 +86,15 @@ When adding or updating location data:
 3. Add tests to verify data integrity
 4. Update data counts in README.md if needed
 
+You do not need to regenerate the database dumps in `db/`. They are regenerated with `npm run generate:db` before each release.
+
 ### Data Format Examples
 
 **Upazila** (in `bd-upazila.json`):
 ```json
 {
   "upazila": "Savar",
+  "upazilaBn": "সাভার",
   "district": "Dhaka",
   "division": "Dhaka"
 }
@@ -94,11 +104,14 @@ When adding or updating location data:
 ```json
 {
   "thana": "Gulshan",
+  "thanaBn": "গুলশান",
   "district": "Dhaka",
   "division": "Dhaka",
   "type": "thana"
 }
 ```
+
+Every upazila needs `upazilaBn` and every thana needs `thanaBn`; the tests check this. Take the Bengali spelling from the [Bangladesh National Portal](https://bangladesh.gov.bd/) or from the government portal of the upazila, district or police unit, not from Wikipedia.
 
 ## Report Bugs
 

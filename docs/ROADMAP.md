@@ -4,14 +4,16 @@ This document outlines the development roadmap for `@bangladeshi/bangladesh-addr
 
 ---
 
-## Current Version: v2.2.0
+## Current Version: v3.1.0
 
 ### What's Working
 - 8 divisions of Bangladesh
 - 64 districts
-- 495 upazilas (updated July 2021)
-- 26 metropolitan thanas (Dhaka, Chattogram, Rajshahi, Khulna)
-- Functions: `allDivision()`, `divisionalDataOf()`, `districtsOf()`, `allDistricts()`, `upazilasOf()`, `upazilaNamesOf()`, `allUpazila()`, `isUpazila()`, `getUpazila()`, `allThana()`, `allThanaNames()`, `thanasOf()`, `thanaNamesOf()`, `isThana()`, `getThana()`, `isValidDivision()`, `isValidDistrict()`, `getDivisionOfDistrict()`, `getDistrictOfUpazila()`, `upazilasOfDivision()`, `upazilaNamesOfDivision()`, `searchLocations()`
+- 496 upazilas
+- 29 thanas (Dhaka, Chattogram, Rajshahi, Khulna, Gazipur, Narayanganj)
+- Bengali names for every division, district, upazila and thana
+- Data files: 12 city corporations, 1,349 postal codes, BBS geocodes with centre coordinates, 2022 population
+- Functions: `allDivision()`, `divisionalDataOf()`, `getDivision()`, `districtsOf()`, `allDistricts()`, `upazilasOf()`, `upazilaNamesOf()`, `allUpazila()`, `isUpazila()`, `getUpazila()`, `allThana()`, `allThanaNames()`, `thanasOf()`, `thanaNamesOf()`, `isThana()`, `getThana()`, `isValidDivision()`, `isValidDistrict()`, `getDivisionOfDistrict()`, `getDistrictOfUpazila()`, `findUpazilas()`, `findThanas()`, `upazilasOfDivision()`, `upazilaNamesOfDivision()`, `searchLocations()`, `suggest()`, `allDivisionBn()`, `allDistrictsBn()`, `districtsOfBn()`
 
 ---
 
@@ -190,38 +192,101 @@ Focus: Make the package work on the first try, for people and for AI coding assi
 
 ---
 
-## v2.3.0 - Bengali Language Support (In Progress)
+## v3.0.0 - Bengali Names, More Data & suggest() (Completed)
 
-Focus: Add Bengali names for all locations. Tracking issue: [#17](https://github.com/rajuAhmed1705/bangladesh-address/issues/17).
-
-The finished parts are merged on `master` but not released on npm yet.
+Focus: Bengali names for all locations (tracking issue: [#17](https://github.com/rajuAhmed1705/bangladesh-address/issues/17)), new data files, a ranked search, and a corrected upazila list. It is a major version because four records left the upazila list, see the [migration guide](MIGRATION.md).
 
 ### Data
 - [x] `nameBn` for the 8 divisions and 64 districts ([#18](https://github.com/rajuAhmed1705/bangladesh-address/issues/18))
 - [x] `thanaBn` for the 26 metropolitan thanas ([#19](https://github.com/rajuAhmed1705/bangladesh-address/issues/19))
-- [x] `upazilaBn` for Rajshahi division, 66 upazilas ([#25](https://github.com/rajuAhmed1705/bangladesh-address/issues/25))
-- [ ] `upazilaBn` for Barisal division, 42 upazilas ([#20](https://github.com/rajuAhmed1705/bangladesh-address/issues/20))
-- [ ] `upazilaBn` for Chattogram division, 102 upazilas ([#21](https://github.com/rajuAhmed1705/bangladesh-address/issues/21))
-- [ ] `upazilaBn` for Dhaka division, 91 upazilas ([#22](https://github.com/rajuAhmed1705/bangladesh-address/issues/22))
-- [ ] `upazilaBn` for Khulna division, 59 upazilas ([#23](https://github.com/rajuAhmed1705/bangladesh-address/issues/23))
-- [ ] `upazilaBn` for Mymensingh division, 36 upazilas ([#24](https://github.com/rajuAhmed1705/bangladesh-address/issues/24))
-- [ ] `upazilaBn` for Rangpur division, 58 upazilas ([#26](https://github.com/rajuAhmed1705/bangladesh-address/issues/26))
-- [ ] `upazilaBn` for Sylhet division, 41 upazilas ([#27](https://github.com/rajuAhmed1705/bangladesh-address/issues/27))
+- [x] `upazilaBn` for Barisal division ([#20](https://github.com/rajuAhmed1705/bangladesh-address/issues/20))
+- [x] `upazilaBn` for Rajshahi division ([#25](https://github.com/rajuAhmed1705/bangladesh-address/issues/25))
+- [x] `upazilaBn` for Sylhet division ([#27](https://github.com/rajuAhmed1705/bangladesh-address/issues/27))
+- [x] `upazilaBn` for Chattogram division ([#21](https://github.com/rajuAhmed1705/bangladesh-address/issues/21))
+- [x] `upazilaBn` for Dhaka division ([#22](https://github.com/rajuAhmed1705/bangladesh-address/issues/22))
+- [x] `upazilaBn` for Khulna division ([#23](https://github.com/rajuAhmed1705/bangladesh-address/issues/23))
+- [x] `upazilaBn` for Mymensingh division ([#24](https://github.com/rajuAhmed1705/bangladesh-address/issues/24))
+- [x] `upazilaBn` for Rangpur division ([#26](https://github.com/rajuAhmed1705/bangladesh-address/issues/26))
 
-### After the data is in
-- [ ] Add the Bengali fields to the TypeScript interfaces
-- [ ] Add `LocalizedName` type for bilingual support
-- [ ] `allDivisionBn()` - Get all division names in Bengali
-- [ ] `allDistrictsBn()` - Get all district names in Bengali
-- [ ] `searchLocationsBn(query)` - Search using Bengali text
-- [ ] Fill `name_bn` in the database dumps
-- [ ] Document the Bengali fields in the README
+### Types and functions
+- [x] Add the Bengali fields to the TypeScript interfaces
+- [x] Add `LocalizedName` type for bilingual support
+- [x] `allDivisionBn()` - Get all division names in Bengali
+- [x] `allDistrictsBn()` - Get all district names in Bengali
+- [x] `districtsOfBn(division)` - Get the district names of a division in Bengali
+- [x] Fill `name_bn` in the database dumps
+- [x] Document the Bengali fields and functions in the README
+
+### Search
+- [x] `suggest(query, options?)` - One ranked search for Bengali and English names, with aliases and typo tolerance ([#55](https://github.com/rajuAhmed1705/bangladesh-address/issues/55))
+
+### New data files (no functions yet)
+- [x] `bd-geo.json` - BBS geocode and centre point for divisions, districts and upazilas ([#35](https://github.com/rajuAhmed1705/bangladesh-address/issues/35))
+- [x] `bd-population.json` - 2022 population for divisions and districts ([#60](https://github.com/rajuAhmed1705/bangladesh-address/issues/60))
+- [x] `bd-postal.json` - 1,349 postal codes ([#34](https://github.com/rajuAhmed1705/bangladesh-address/issues/34))
+
+### Data corrections
+- [x] Add the 12 city corporations ([#36](https://github.com/rajuAhmed1705/bangladesh-address/issues/36))
+- [x] Add the missing upazilas Naldanga and Mokamtola ([#45](https://github.com/rajuAhmed1705/bangladesh-address/issues/45))
+- [x] Add the missing upazilas Karnaphuli, Lalmai and Guimara ([#46](https://github.com/rajuAhmed1705/bangladesh-address/issues/46))
+- [x] Remove Shahbazpur Town and Narundi Police I.C, and move Tongi and Siddirgonj to the thana data ([#48](https://github.com/rajuAhmed1705/bangladesh-address/issues/48))
+
+### Examples
+- [x] A runnable React dropdown example in `examples/react-dropdown/` ([#29](https://github.com/rajuAhmed1705/bangladesh-address/issues/29))
 
 ---
 
-## v2.4.0 - Union Data (Planned)
+## v3.0.1 - Fixes (Completed)
+
+- [x] TypeScript error TS2732 fixed: the type files no longer import the JSON data files
+- [x] `suggest()` finds an alternative spelling that is incomplete or misspelled (`Chitt`, `Chitagong`)
+
+---
+
+## v3.1.0 - Lookups for Shared Names (Completed)
+
+Focus: Names that exist in more than one district, and results that are safe to change.
+
+### New Functions
+- [x] `findUpazilas(name)` - Every upazila with a name (`Kaliganj` exists in four districts)
+- [x] `findThanas(name)` - Every thana with a name (`Kotwali` exists in Dhaka and in Chattogram)
+
+### Fixes
+- [x] The upazila `Naryanganj Sadar` is now `Narayanganj Sadar`; the former spelling is still accepted as input
+- [x] Results are copies, so changing a result no longer changes the data of the package
+- [x] A second argument that is not a string no longer throws
+- [x] `thanaData` can be used as `Thana[]` in TypeScript
+
+### Performance
+- [x] A faster `suggest()` for typos and long queries
+
+---
+
+## Coordinate Functions (Planned)
+
+Focus: Functions on top of `bd-geo.json`. The data itself (BBS geocode and centre point for divisions, districts and upazilas) shipped in v3.0.0.
+
+This is not tied to a version number yet.
+
+### Data Updates
+- [ ] Add `lat`, `lng` for thanas (not covered by #35, needs its own source)
+
+### New Functions
+- [ ] `getCoordinates(location)` - Get lat/lng for any location
+- [ ] `findNearbyLocations(lat, lng, radius)` - Find locations within radius
+- [ ] `getDistanceBetween(location1, location2)` - Calculate distance
+
+### Interfaces
+- [ ] Add `Coordinates` interface `{ lat: number, lng: number }`
+- [ ] Update location interfaces to include optional coordinates
+
+---
+
+## Union Data (Planned)
 
 Focus: Add the 4th administrative level - unions. Issue: [#30](https://github.com/rajuAhmed1705/bangladesh-address/issues/30).
+
+This is about union names. Union boundaries (map shapes) are not planned: the source says that level is not officially confirmed, and the only open set is from 2020. It is not tied to a version number yet.
 
 ### Data Addition
 - [ ] Compile union data (~4,500 unions) from the source named in the issue
@@ -244,12 +309,13 @@ Focus: Add the 4th administrative level - unions. Issue: [#30](https://github.co
 
 ---
 
-## v2.5.0 - Postal Codes (Planned)
+## Postal Code Functions (Planned)
 
-Focus: Add postal code data for Bangladesh. Issue: [#34](https://github.com/rajuAhmed1705/bangladesh-address/issues/34).
+Focus: Functions on top of `bd-postal.json`. The data itself (1,349 postal codes) shipped in v3.0.0.
+
+This is not tied to a version number yet.
 
 ### Data Addition
-- [ ] Create `bd-postal.json` with postal code mappings (4-digit codes)
 - [ ] Map postal codes to upazilas/thanas
 
 ### New Functions
@@ -260,22 +326,34 @@ Focus: Add postal code data for Bangladesh. Issue: [#34](https://github.com/raju
 
 ---
 
-## v2.6.0 - BBS Geocodes & Coordinates (Planned)
+## Maps & Smart Address Tools (Planned)
 
-Focus: Add official BBS geocodes and latitude/longitude for divisions, districts and upazilas. Issue: [#35](https://github.com/rajuAhmed1705/bangladesh-address/issues/35).
+Focus: Maps, location lookup and smarter address entry, all from static files with no server and no API key. Tracking issue: [#53](https://github.com/rajuAhmed1705/bangladesh-address/issues/53).
 
-### Data Updates
-- [ ] Create `bd-geo.json` with `bbsCode`, `lat` and `lng` for the 8 divisions, 64 districts and 495 upazilas
-- [ ] Add `lat`, `lng` for thanas (not covered by #35, needs its own source)
+These are not tied to a version number yet. Map data will be a separate package, so the main package stays small.
 
-### New Functions
-- [ ] `getCoordinates(location)` - Get lat/lng for any location
-- [ ] `findNearbyLocations(lat, lng, radius)` - Find locations within radius
-- [ ] `getDistanceBetween(location1, location2)` - Calculate distance
+### Foundation
+- [x] Official codes and centre points, in v3.0.0 ([#35](https://github.com/rajuAhmed1705/bangladesh-address/issues/35))
+- [ ] History of administrative changes, each with its official source ([#58](https://github.com/rajuAhmed1705/bangladesh-address/issues/58))
 
-### Interfaces
-- [ ] Add `Coordinates` interface `{ lat: number, lng: number }`
-- [ ] Update location interfaces to include optional coordinates
+### Maps and location
+- [ ] Map data for divisions, districts and upazilas, small enough for the web ([#54](https://github.com/rajuAhmed1705/bangladesh-address/issues/54))
+- [ ] Find the division, district and upazila of a GPS point, offline ([#56](https://github.com/rajuAhmed1705/bangladesh-address/issues/56))
+
+### Address entry
+- [x] `suggest(query)` - One search box for Bengali and English names, in v3.0.0 ([#55](https://github.com/rajuAhmed1705/bangladesh-address/issues/55))
+- [ ] `parseAddress(text)` - Paste a whole address and get the fields ([#59](https://github.com/rajuAhmed1705/bangladesh-address/issues/59))
+
+### Use from any language
+- [ ] Static JSON API and demo site on GitHub Pages ([#57](https://github.com/rajuAhmed1705/bangladesh-address/issues/57))
+
+### Extra data
+- [x] 2022 population for divisions and districts, in v3.0.0 ([#60](https://github.com/rajuAhmed1705/bangladesh-address/issues/60))
+- [ ] Research: bank routing number format ([#61](https://github.com/rajuAhmed1705/bangladesh-address/issues/61))
+
+### Sources and licences
+- Boundaries will come from the HDX dataset COD-AB (from BBS, published by UN OCHA) and population from the HDX dataset COD-PS (from UNFPA and the US Census Bureau). Both are CC BY-IGO and will be credited separately from the MIT-licensed code.
+- Only primary sources are used. New administrative units are added only after their gazette is published.
 
 ---
 
@@ -283,13 +361,12 @@ Focus: Add official BBS geocodes and latitude/longitude for divisions, districts
 
 Smaller items that are not tied to a version:
 
-- [ ] Add the 12 city corporations ([#36](https://github.com/rajuAhmed1705/bangladesh-address/issues/36))
 - [ ] Add thanas for more metropolitan areas and check the existing cities are complete ([#28](https://github.com/rajuAhmed1705/bangladesh-address/issues/28))
-- [ ] Add a runnable React dropdown example in `examples/react-dropdown/` ([#29](https://github.com/rajuAhmed1705/bangladesh-address/issues/29))
+- [ ] Add the units created in 2026, each one only after its gazette is published ([#47](https://github.com/rajuAhmed1705/bangladesh-address/issues/47))
 
 ---
 
-## v3.0.0 - ESM & Modern JavaScript (Planned)
+## v4.0.0 - ESM & Modern JavaScript (Planned)
 
 Focus: Modern module system and build improvements.
 
@@ -301,6 +378,7 @@ Focus: Modern module system and build improvements.
 ### Package Updates
 - [ ] Add `"type": "module"` to package.json
 - [ ] Add `exports` field for proper module resolution
+- [ ] Keep `build/json/*` in the `exports` map, because the data files are loaded with deep requires since v3.0.0
 - [ ] Maintain backward compatibility with CommonJS
 
 ### Developer Experience
@@ -315,15 +393,19 @@ Focus: Modern module system and build improvements.
 These items are under consideration but not yet planned:
 
 - **Ward data**: Ward mappings for the city corporations
-- **Autocomplete helpers**: Fuzzy matching and suggestion algorithms
+- **Address form component**: A ready-made form that works in any framework
+- **Plus Codes**: Short location codes for places that have no street address
+- **Other languages**: Packages for Laravel, Flutter and Python generated from the same data
 - **Offline-first**: Service worker support for offline access
+
+Not planned: union boundaries, street-level address search, courier area lists, bank branch lists, and data from GADM or OpenStreetMap inside the package. The reasons are in [#53](https://github.com/rajuAhmed1705/bangladesh-address/issues/53).
 
 ---
 
 ## Known Issues
 
 ### Duplicate Names
-Some thana names appear in multiple districts (e.g., "Kotwali" in both Dhaka and Chattogram). Use `thanasOf(district)` to disambiguate.
+Ten upazila names exist in more than one district (`Kaliganj` in four), and the thana `Kotwali` exists in Dhaka and in Chattogram. `findUpazilas(name)` and `findThanas(name)` return all of them. To get one, pass the district: `getUpazila(name, district)`, `getThana(name, district)`.
 
 ---
 

@@ -1,22 +1,27 @@
 # @bangladeshi/bangladesh-address
 
-> Divisions, districts, upazilas and metropolitan thanas of Bangladesh as a typed npm package with zero dependencies. Use it for address forms, cascading dropdowns, validating location names and reverse lookups. The same data ships as MySQL, PostgreSQL, SQLite and MongoDB dumps and as plain JSON.
+> Divisions, districts, upazilas and thanas of Bangladesh, in English and Bengali, as a typed npm package with zero dependencies. Use it for address forms, cascading dropdowns, autocomplete search, validating location names and reverse lookups. The same data ships as MySQL, PostgreSQL, SQLite and MongoDB dumps and as plain JSON.
 
 - Install: `npm install @bangladeshi/bangladesh-address`
 - The package name is scoped. Import from `@bangladeshi/bangladesh-address`.
-- Works with `require`, `import` and TypeScript. Type definitions are bundled.
+- Works with `require`, `import` and TypeScript. Type definitions are bundled. The package is CommonJS and has no `default` export of its own: use named imports or `import * as address`.
 - All functions are synchronous. The data is bundled; nothing is fetched at runtime.
-- Coverage: 8 divisions, 64 districts, 500 upazilas, 26 metropolitan thanas (Dhaka, Chattogram, Khulna, Rajshahi). No unions, postcodes or Bengali names yet.
-- Hierarchy: division > district > upazila. Thanas are metropolitan police areas inside a district, listed separately from upazilas.
+- Coverage: 8 divisions, 64 districts, 496 upazilas, 29 thanas (the metropolitan thanas of Dhaka, Chattogram, Khulna and Rajshahi, plus Tongi East and Tongi West in Gazipur and Siddirgonj in Narayanganj). Every one of them has a Bengali name.
+- Also bundled as JSON data files, without functions: 12 city corporations, 1,349 postal codes, BBS geocodes with centre coordinates, and 2022 population. See "Data files" below. No unions.
+- Hierarchy: division > district > upazila. Thanas are police station areas inside a district, listed separately from upazilas.
 
 ## Rules that prevent wrong code
 
 - Input names are case-insensitive and trimmed. Unknown names return `[]`, `false` or `undefined`. With string arguments, nothing throws.
+- Results are new objects on every call, so they are safe to change, and two results are never `===`. The exported arrays `upazilaData` and `thanaData` are the data itself: do not change them.
 - Returned names always use the dataset spelling: `Barisal`, `Bogra`, `Comilla`, `Jessore`, `Chattogram`, `Cox's Bazar`.
-- District and division inputs also accept `Barishal`, `Bogura`, `Cumilla`, `Jashore`, `Chittagong` and other variants listed in the exported `districtAliases` and `divisionAliases`. Upazila and thana names have no aliases.
+- District and division inputs also accept `Barishal`, `Bogura`, `Cumilla`, `Jashore`, `Chittagong` and other variants listed in the exported `districtAliases` and `divisionAliases`. Upazila and thana names have no aliases; the only exception is the former spelling `Naryanganj Sadar` (corrected to `Narayanganj Sadar` in 3.1.0), which the upazila lookups still accept as input.
 - Compare against returned values, not against your own spelling: `upazilasOf("Cumilla")[0].district` is `"Comilla"`.
-- Upazila names are not unique across districts (for example `Kaliganj` is in four districts and `Nawabganj` in two). Pass the district as the second argument to `getUpazila`, `isUpazila`, `getThana` and `isThana` when it is known.
-- Most districts have no metropolitan thanas; `thanasOf(district)` returns `[]` for them.
+- Upazila names are not unique across districts (for example `Kaliganj` is in four districts and `Nawabganj` in two). Pass the district as the second argument to `getUpazila`, `isUpazila`, `getThana` and `isThana` when it is known. Without it, `getUpazila`, `getDistrictOfUpazila` and `getThana` return only one of the matches. `findUpazilas(name)` and `findThanas(name)` (since 3.1.0) return all of them. The division argument of `getDistrictOfUpazila` is not always enough: `Kaliganj`, `Phulbari`, `Pirganj` and `Shibganj` exist twice in one division.
+- Most districts have no thanas; `thanasOf(district)` returns `[]` for them.
+- `Tongi` and `Siddirgonj` are thanas, not upazilas (changed in 3.0.0): use `thanasOf("Gazipur")` and `thanasOf("Narayanganj")`. `Tongi` is two thanas, `Tongi East` and `Tongi West`.
+- Bengali names are output fields: `upazilaBn` on upazila objects, `thanaBn` on thana objects, and `allDivisionBn()`, `allDistrictsBn()`, `districtsOfBn()` for divisions and districts. Functions take English names as input. Only `suggest()` accepts Bengali text.
+- There are no functions for postal codes, city corporations, coordinates or population. Read the JSON data files; do not call functions such as `getPostalCode()` or `getCoordinates()`, they do not exist.
 
 ## Cascading dropdown
 
@@ -25,17 +30,18 @@ import { allDivision, districtsOf, upazilaNamesOf, thanaNamesOf } from '@banglad
 
 allDivision()              // ['Barisal', 'Chattogram', 'Dhaka', 'Mymensingh', 'Khulna', 'Rajshahi', 'Rangpur', 'Sylhet']
 districtsOf('Dhaka')       // ['Dhaka', 'Faridpur', 'Gazipur', ...] 13 districts
-upazilaNamesOf('Gazipur')  // ['Gazipur Sadar-Joydebpur', 'Kaliakior', 'Kapasia', 'Sripur', 'Kaliganj', 'Tongi']
+upazilaNamesOf('Gazipur')  // ['Gazipur Sadar-Joydebpur', 'Kaliakior', 'Kapasia', 'Sripur', 'Kaliganj']
 thanaNamesOf('Dhaka')      // ['Kotwali', 'Mohammadpur', 'Lalbagh', ...] 15 thanas
 ```
 
 ## API
 
-Types: `Upazila = { upazila: string; district: string; division: string }`, `Thana = { thana: string; district: string; division: string; type: "thana" }`, `DivisionalData = { district: string; upazila: string }`, `SearchResult = { name: string; type: "division" | "district" | "upazila" | "thana"; district?: string; division?: string }`. `DivisionName` is an enum of the 8 divisions and `DistrictName` is a union type of the 64 districts.
+Types: `Upazila = { upazila: string; upazilaBn?: string; district: string; division: string }`, `Thana = { thana: string; thanaBn?: string; district: string; division: string; type: "thana" }`, `DivisionalData = { district: string; upazila: string }`, `SearchResult = { name: string; type: "division" | "district" | "upazila" | "thana"; district?: string; division?: string }`. `DivisionName` is an enum of the 8 divisions and `DistrictName` is a union type of the 64 districts. The Bengali fields are optional in the types, but every bundled upazila and thana has one.
 
 Divisions:
 
 - `allDivision(): string[]` - the 8 division names
+- `allDivisionBn(): string[]` - the same 8 names in Bengali, in the same order
 - `isValidDivision(name: string): boolean`
 - `divisionalDataOf(division: DivisionName | string): DivisionalData[]` - every district and upazila pair in a division
 - `getDivision(division: DivisionName | string): Upazila[]` - every upazila record in a division
@@ -43,44 +49,69 @@ Divisions:
 Districts:
 
 - `allDistricts(): string[]` - the 64 district names
+- `allDistrictsBn(): string[]` - the same 64 names in Bengali, in the same order
 - `districtsOf(division: DivisionName | string): string[]` - district names in a division
+- `districtsOfBn(division: DivisionName | string): string[]` - the same names in Bengali, in the same order
 - `isValidDistrict(name: string): boolean`
 - `getDivisionOfDistrict(district: string): string | undefined`
 
 Upazilas:
 
-- `allUpazila(): string[]` - 500 entries, one per upazila; some names repeat because they exist in more than one district
+- `allUpazila(): string[]` - 496 entries, one per upazila; some names repeat because they exist in more than one district
 - `upazilasOf(district: string): Upazila[]`
 - `upazilaNamesOf(district: string): string[]`
 - `upazilasOfDivision(division: string): Upazila[]`
 - `upazilaNamesOfDivision(division: string): string[]`
 - `isUpazila(name: string, district?: string): boolean`
-- `getUpazila(name: string, district?: string): Upazila | undefined`
+- `getUpazila(name: string, district?: string): Upazila | undefined` - for example `{ upazila: "Savar", upazilaBn: "সাভার", district: "Dhaka", division: "Dhaka" }`
+- `findUpazilas(name: string): Upazila[]` - every upazila with the name, for example 4 for `"Kaliganj"`; `[]` when there is none
 - `getDistrictOfUpazila(upazila: string, division?: string): string | undefined`
 
 Thanas:
 
-- `allThana(): Thana[]` - the 26 thana records
+- `allThana(): Thana[]` - the 29 thana records
 - `allThanaNames(): string[]`
 - `thanasOf(district: string): Thana[]`
 - `thanaNamesOf(district: string): string[]`
 - `isThana(name: string, district?: string): boolean`
 - `getThana(name: string, district?: string): Thana | undefined`
+- `findThanas(name: string): Thana[]` - every thana with the name, for example 2 for `"Kotwali"`
 
 Search and raw data:
 
-- `searchLocations(query: string): SearchResult[]` - case-insensitive substring search across all four levels
+- `suggest(query: string, options?: SuggestOptions): SuggestResult[]` - ranked autocomplete across all four levels. The query can be English or Bengali, and spelling aliases, sound-alike spellings and typos still match. Returns `[]` for an empty query or one longer than 64 characters.
+  - `SuggestOptions = { within?: { division?: string; district?: string }; types?: ("division" | "district" | "upazila" | "thana")[]; limit?: number }`. `limit` defaults to 10. `within` accepts English names, aliases or Bengali names.
+  - `SuggestResult = { type; name: string; nameBn?: string; path: { division: string; district?: string; upazila?: string; thana?: string }; label: string; labelBn?: string; score: number }`. `score` is between 0 and 1, and 1 is an exact match.
+  - `suggest("sabhar", { limit: 1 })` returns `[{ type: "upazila", name: "Savar", nameBn: "সাভার", path: { division: "Dhaka", district: "Dhaka", upazila: "Savar" }, label: "Savar, Dhaka, Dhaka", labelBn: "সাভার, ঢাকা, ঢাকা", score: 0.89 }]`.
+  - Results are sorted by score. On a tie, divisions come first, then districts, upazilas and thanas.
+- `searchLocations(query: string): SearchResult[]` - case-insensitive substring search across all four levels, English only, no ranking
 - `upazilaData: Upazila[]` and `thanaData: Thana[]` - the raw records
 - `districtAliases` and `divisionAliases: Record<string, string>` - accepted alternative spellings mapped to the dataset spelling
 
+## Data files
+
+Plain JSON, inside the package at `build/json/` and on the CDN at `https://cdn.jsdelivr.net/npm/@bangladeshi/bangladesh-address/build/json/<file>`. In Node: `require('@bangladeshi/bangladesh-address/build/json/bd-postal.json')`.
+
+With `import` instead of `require`, TypeScript needs `"resolveJsonModule": true` (and `"esModuleInterop": true` when `"module"` is `"commonjs"`), and a Node ES module needs `with { type: 'json' }` after the path.
+
+- `bd-division.json` - 8 records: `{ name: "Barisal", nameBn: "বরিশাল" }`
+- `bd-district.json` - 64 records: `{ name: "Bagerhat", division: "Khulna", nameBn: "বাগেরহাট" }`
+- `bd-upazila.json` - 496 records: `{ upazila: "Amtali", upazilaBn: "আমতলী", district: "Barguna", division: "Barisal" }`
+- `bd-thana.json` - 29 records: `{ thana: "Kotwali", thanaBn: "কোতোয়ালী", district: "Dhaka", division: "Dhaka", type: "thana" }`
+- `bd-city-corporation.json` - 12 records: `{ name: "Barishal City Corporation", district: "Barisal", division: "Barisal", bbsCode: "BD10065000" }`. The `name` uses the current official spelling (`Barishal`, `Cumilla`); `district` and `division` use the dataset spelling.
+- `bd-geo.json` - an object `{ divisions, districts, upazilas }` with the BBS geocode and centre point: `{ name: "Barisal", bbsCode: "BD10", lat: 22.39284, lng: 90.40639 }`, `{ name: "Bagerhat", division: "Khulna", bbsCode: "BD4001", lat: 22.32885, lng: 89.74397 }`, `{ upazila: "Amtali", district: "Barguna", division: "Barisal", bbsCode: "BD10040009", lat: 22.1465, lng: 90.27004 }`. One upazila, Mokamtola (Bogra), has no `bbsCode`, `lat` or `lng`.
+- `bd-population.json` - 72 records, 2022 population of the 8 divisions and 64 districts: `{ code: "BD10", level: "division", year: 2022, total: 8110723, female: 4243339, male: 3867384 }`. `code` is the `bbsCode` in `bd-geo.json`.
+- `bd-postal.json` - 1,349 records: `{ postcode: "1000", postOffice: "Dhaka GPO", thana: "Palton", district: "Dhaka", division: "Dhaka" }`. `postcode` is a 4-digit string. `thana` is the postal thana of the source and is not always one of the 29 thanas of this package.
+
 ## Without npm
 
-- Raw JSON: `https://cdn.jsdelivr.net/npm/@bangladeshi/bangladesh-address/build/json/bd-upazila.json` and `.../build/json/bd-thana.json`
-- SQL and MongoDB dumps with a normalized schema (divisions, districts, upazilas, thanas tables): [db/README.md](https://github.com/rajuAhmed1705/bangladesh-address/blob/master/db/README.md)
+- Raw JSON: the data files above, from the CDN. Add a version to pin a release, for example `.../npm/@bangladeshi/bangladesh-address@3.0.0/build/json/bd-upazila.json`.
+- SQL and MongoDB dumps with a normalized schema (divisions, districts, upazilas, thanas tables, each with `name` and the Bengali `name_bn`): [db/README.md](https://github.com/rajuAhmed1705/bangladesh-address/blob/master/db/README.md)
 
 ## Links
 
 - [README with full examples](https://github.com/rajuAhmed1705/bangladesh-address/blob/master/README.md)
 - [npm package](https://www.npmjs.com/package/@bangladeshi/bangladesh-address)
 - [Changelog](https://github.com/rajuAhmed1705/bangladesh-address/blob/master/CHANGELOG.md)
+- [Migration guide, 2.x to 3.0.0](https://github.com/rajuAhmed1705/bangladesh-address/blob/master/docs/MIGRATION.md)
 - [Contributing](https://github.com/rajuAhmed1705/bangladesh-address/blob/master/CONTRIBUTING.md)

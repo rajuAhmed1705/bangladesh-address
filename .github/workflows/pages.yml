@@ -1,0 +1,60 @@
+name: Demo
+
+# Builds examples/react-dropdown and puts it on GitHub Pages:
+# https://rajuahmed1705.github.io/bangladesh-address/
+# On pull requests it only builds, so a broken example is seen before the merge.
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - examples/react-dropdown/**
+      - .github/workflows/pages.yml
+  pull_request:
+    paths:
+      - examples/react-dropdown/**
+      - .github/workflows/pages.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: examples/react-dropdown
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false # no later step needs git access
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
+        with:
+          path: examples/react-dropdown/dist
+
+  deploy:
+    needs: build
+    # Only master can deploy. A manual run on another branch only builds.
+    if: github.ref == 'refs/heads/master' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    # One deployment at a time; a running one is allowed to finish
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

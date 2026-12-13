@@ -1,6 +1,6 @@
 {
   "name": "@bangladeshi/bangladesh-address",
-  "version": "2.2.0",
+  "version": "3.1.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/rajuAhmed1705/bangladesh-address.git"
@@ -9,13 +9,24 @@
   "bugs": {
     "url": "https://github.com/rajuAhmed1705/bangladesh-address/issues"
   },
+  "funding": [
+    {
+      "type": "ko-fi",
+      "url": "https://ko-fi.com/raju1705"
+    },
+    {
+      "type": "paypal",
+      "url": "https://www.paypal.me/raju1705"
+    }
+  ],
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },
   "main": "./build/index.js",
   "types": "./build/index.d.ts",
   "files": [
-    "build/**/*"
+    "build/**/*",
+    "!build/__tests__"
   ],
   "scripts": {
     "clean": "del-cli ./build/*",
@@ -33,6 +44,8 @@
     "bangladesh-address",
     "bd-address",
     "bd",
+    "bangla",
+    "bengali",
     "address",
     "division",
     "district",
@@ -49,11 +62,11 @@
   ],
   "author": "Raju Ahmed",
   "license": "MIT",
-  "description": "Divisions, districts, upazilas and metropolitan thanas of Bangladesh. Typed, zero dependencies, with helpers for cascading address dropdowns, validation and reverse lookups.",
+  "description": "Divisions, districts, upazilas and thanas of Bangladesh, in English and Bengali. Typed, zero dependencies, with helpers for cascading address dropdowns, autocomplete search, validation and reverse lookups.",
   "devDependencies": {
     "@types/jest": "^29.5.14",
-    "@typescript-eslint/eslint-plugin": "^6.21.0",
-    "@typescript-eslint/parser": "^6.21.0",
+    "@typescript-eslint/eslint-plugin": "^8.75.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "del-cli": "^5.1.0",
     "eslint": "^8.57.0",
     "jest": "^29.7.0",

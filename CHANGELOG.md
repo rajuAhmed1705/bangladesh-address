@@ -5,6 +5,69 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.1.0] - 2026-12-08
+
+### Added
+- **`findUpazilas(name)` and `findThanas(name)`** return every upazila or thana with a name. Ten upazila names exist in more than one district (`Kaliganj` in four), and the thana `Kotwali` exists in Dhaka and in Chattogram. `getUpazila(name)`, `getDistrictOfUpazila(name)` and `getThana(name)` return only one of them.
+
+### Fixed
+- **The upazila `Naryanganj Sadar` is now `Narayanganj Sadar`**, as its district is spelt and as the source has it (UN OCHA COD-AB, code `BD30670058`). Lists and results give the corrected name, also in `bd-geo.json` and in the database dumps. `isUpazila`, `getUpazila`, `getDistrictOfUpazila` and `findUpazilas` still accept the former spelling as input. If your code compares a returned name with the text `"Naryanganj Sadar"`, or your database has rows with it, update them. For a database made from the SQL dumps: `UPDATE upazilas SET name = 'Narayanganj Sadar' WHERE name = 'Naryanganj Sadar';`
+- **The docs said the division is enough to tell shared upazila names apart.** It is not for Kaliganj, Phulbari, Pirganj and Shibganj, which exist twice in one division: `getDistrictOfUpazila("Shibganj", "Rajshahi")` can only return one of the two districts. The README and the function comments now say this and point to `getUpazila(name, district)` and `findUpazilas(name)`. The behaviour of the functions is unchanged.
+- **Results are copies.** `allThana()` returned the array of the package itself, and `getUpazila`, `getThana`, `upazilasOf`, `thanasOf`, `upazilasOfDivision` and `getDivision` returned its objects, so code that changed a result (for example sorted `allThana()` in place or added a field to an upazila) changed the data for every later call in the same process. These functions now return new objects on every call.
+- **A second argument that is not a string no longer throws.** `isUpazila`, `isThana`, `getUpazila`, `getThana` and `getDistrictOfUpazila` threw `name.trim is not a function` for a number, an array or an object as district or division, which a web framework can produce from a query string. Such a value now matches nothing. `0`, `NaN`, `false` and `null` still count as no second argument, as before.
+- **`thanaData` can be used as `Thana[]` in TypeScript.** Its `type` field was typed as `string` and is now `"thana"`. Reading it is unaffected; code that writes a plain `string` into the `type` of a record no longer compiles.
+- **Four data files no longer depend on a test file.** `bd-city-corporation.json`, `bd-geo.json`, `bd-population.json` and `bd-postal.json` were in `build/json` only because a test imported them. The build now copies every JSON data file by itself, and a test checks it.
+
+### Changed
+- `suggest()` is faster for typos and long queries. It skips the costly comparison when the lengths alone rule a match out. A 64-letter query took about 29 ms and now takes about 0.1 ms; a five-letter typo went from about 3 ms to 1 ms. The results are the same.
+- Because results are copies, two calls no longer return the same object: `getUpazila("Savar") === getUpazila("Savar")` is now `false`. Compare the fields.
+- `searchLocations("Narayanganj")` now also returns the upazila Narayanganj Sadar, and `searchLocations("Naryanganj")` returns nothing. `suggest("Naryanganj Sadar")` still finds it, as a close match (score 0.88) and no longer as an exact one.
+
+## [3.0.1] - 2026-12-08
+
+### Fixed
+- **TypeScript error TS2732.** The type files imported the JSON data files, so a TypeScript project without `resolveJsonModule` or `skipLibCheck` could not compile (`Cannot find module '../json/bd-upazila.json'`). The type files no longer import JSON. The types of `upazilaData` and `thanaData` are the same as before. This problem was also in 2.x.
+- **`suggest()` now finds an alternative spelling that is incomplete or misspelled.** Before, an alternative spelling of a division or district only matched when it was typed completely and correctly: `suggest("Chittagong")` worked, but `suggest("Chitt")` and `suggest("Chitagong")` returned nothing. All of them now return Chattogram. The same holds for the other alternative spellings, for example `Cumil`, `Jashor` and `Bogur`.
+
+### Changed
+- Because of the `suggest()` fix, a division or district with an alternative spelling can appear in more results or with a higher score than before. Other results keep their score and their order among each other, but they can move down, and with a small `limit` one can drop out of the list. A match on an alternative spelling counts a little less than the same match on a real name, so `suggest("khagrachh")` still shows the upazila Khagrachhari before the district Khagrachari.
+
+## [3.0.0] - 2026-12-08
+
+Bengali names for every location, a new `suggest()` search, more data files, and a cleaned-up upazila list. See the [migration guide](docs/MIGRATION.md) if you upgrade from 2.x.
+
+### Breaking Changes
+- **Four records are no longer in the upazila list**, because they are not upazilas ([#48](https://github.com/rajuAhmed1705/bangladesh-address/issues/48)):
+  - `Tongi` (Gazipur) is now two thanas, `Tongi East` and `Tongi West`.
+  - `Siddirgonj` (Narayanganj) is now a thana.
+  - `Shahbazpur Town` (Brahmanbaria) and `Narundi Police I.C` (Jamalpur) are removed.
+- For these names `isUpazila()` now returns `false`, `getUpazila()` and `getDistrictOfUpazila()` return `undefined`, and `upazilaData` and every function that lists upazilas no longer include them (`upazilasOf()`, `upazilaNamesOf()`, `allUpazila()`, `upazilasOfDivision()`, `upazilaNamesOfDivision()`, `divisionalDataOf()`, `getDivision()`). `searchLocations()` now returns Tongi East, Tongi West and Siddirgonj with type `"thana"`. Use `thanasOf("Gazipur")` and `thanasOf("Narayanganj")` for the three thanas.
+- **Thanas are no longer only metropolitan thanas.** There are 29 now (26 before). Gazipur has 2 and Narayanganj has 1.
+- **Database dumps:** most upazila `id` values changed, because rows were added and removed. Division, district and existing thana ids are the same. If your own tables store these ids, read the [database section of the migration guide](docs/MIGRATION.md#3-database-dumps) before you import the new dump: importing it over the old one makes saved ids point to other upazilas.
+
+### Added
+- **Bengali names for every location** ([#17](https://github.com/rajuAhmed1705/bangladesh-address/issues/17)): `upazilaBn` on all 496 upazilas and `thanaBn` on all 29 thanas, plus `nameBn` for the 8 divisions and 64 districts in the new `bd-division.json` and `bd-district.json`. The spellings come from the Bangladesh National Portal and the government portals of the districts, upazilas and police units.
+- `allDivisionBn()`, `allDistrictsBn()` and `districtsOfBn(division)`: the Bengali names, in the same order as `allDivision()`, `allDistricts()` and `districtsOf()`.
+- **`suggest(query, options?)`**: one search for English and Bengali names, with spelling aliases, sound-alike matching and typo tolerance. Each result has a score, the full path and a ready label in both languages. Options: `within`, `types`, `limit` ([#55](https://github.com/rajuAhmed1705/bangladesh-address/issues/55)).
+- **Five upazilas added:** Naldanga (Natore), Mokamtola (Bogra), Karnaphuli (Chattogram), Lalmai (Comilla) and Guimara (Khagrachari) ([#45](https://github.com/rajuAhmed1705/bangladesh-address/issues/45), [#46](https://github.com/rajuAhmed1705/bangladesh-address/issues/46)). With the four removed records, the total goes from 495 to 496.
+- **New data files.** These are JSON files in `build/json/`, without functions yet. Sources and licences are in the README.
+  - `bd-city-corporation.json`: the 12 city corporations with their BBS codes ([#36](https://github.com/rajuAhmed1705/bangladesh-address/issues/36)).
+  - `bd-geo.json`: BBS geocode and centre coordinates for the 8 divisions, 64 districts and 495 of the 496 upazilas ([#35](https://github.com/rajuAhmed1705/bangladesh-address/issues/35)). Mokamtola has no code in the source yet.
+  - `bd-population.json`: 2022 population (total, female, male) for divisions and districts ([#60](https://github.com/rajuAhmed1705/bangladesh-address/issues/60)).
+  - `bd-postal.json`: 1,349 postal codes with post office, postal thana, district and division ([#34](https://github.com/rajuAhmed1705/bangladesh-address/issues/34)).
+- Types: `Division`, `District`, `LocalizedName`, `SuggestResult`, `SuggestOptions`, `SuggestPath` and `SuggestUnitType`. `Upazila` has an optional `upazilaBn` and `Thana` an optional `thanaBn`.
+- **Database dumps:** `name_bn` is now filled for every division, district, upazila and thana in the MySQL, PostgreSQL, SQLite and MongoDB dumps.
+- A runnable React example with cascading dropdowns in `examples/react-dropdown/` ([#29](https://github.com/rajuAhmed1705/bangladesh-address/issues/29)).
+
+### Changed
+- Upazila and thana objects now carry the Bengali field. For example `getUpazila("Savar")` returns `{ upazila: "Savar", upazilaBn: "সাভার", district: "Dhaka", division: "Dhaka" }`. Code that compares whole objects needs the new field.
+- The package is larger because of the new data files: about 530 kB unpacked (160 kB before) and about 60 kB to download.
+- The compiled test files are no longer part of the package.
+- README, `llms.txt` and the database README describe the Bengali fields, `suggest()` and the new data files.
+
+### Thanks
+This release is mostly the work of contributors: @intelQong, @infi9itea, @sh-bd, @code-with-nazmul, @attilayener, @Sakibpedia and @farhan-t-dev.
+
 ## [2.2.0] - 2026-11-24
 
 ### Added
