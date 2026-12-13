@@ -521,7 +521,7 @@ See [examples/react-dropdown/](examples/react-dropdown/) for a small React examp
 
 [`src/json/bd-changes.json`](src/json/bd-changes.json) records how the administrative units changed, with the official source of each change ([#58](https://github.com/rajuAhmed1705/bangladesh-address/issues/58)). The file is new and has two records so far:
 
-| Change | Date | Source |
+| Change | Date of the change | Source |
 |--------|------|--------|
 | Mokamtola upazila created in Bogra district, from Shibganj | 18 May 2026 | [Bangladesh Gazette, Extraordinary, 12 August 2026](https://www.dpp.gov.bd/upload_file/gazettes/62632_37900.pdf) |
 | Naldanga upazila created in Natore district | not recorded | The official list: [Bangladesh - Subnational Administrative Boundaries (COD-AB)](https://data.humdata.org/dataset/cod-ab-bgd) |
@@ -529,6 +529,7 @@ See [examples/react-dropdown/](examples/react-dropdown/) for a small React examp
 - A unit that is not yet in the official list is recorded, and added to the data, only when its gazette is found.
 - For a unit that is already in the official list, that list is the source. Such a record has a date only if an official document gives one.
 - A news report or Wikipedia is never a source.
+- The date is the date of the change. A gazette can be printed later, as for Mokamtola.
 
 The file is not in version 3.1.0 of the npm package. It will be in the package as `build/json/bd-changes.json` from the next release.
 
