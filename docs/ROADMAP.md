@@ -264,9 +264,9 @@ Focus: Names that exist in more than one district, and results that are safe to 
 
 ## Coordinate Functions (Planned)
 
-This section and the next two (Union Data, Postal Code Functions) are not tied to a version number yet.
-
 Focus: Functions on top of `bd-geo.json`. The data itself (BBS geocode and centre point for divisions, districts and upazilas) shipped in v3.0.0.
+
+This is not tied to a version number yet.
 
 ### Data Updates
 - [ ] Add `lat`, `lng` for thanas (not covered by #35, needs its own source)
@@ -286,7 +286,7 @@ Focus: Functions on top of `bd-geo.json`. The data itself (BBS geocode and centr
 
 Focus: Add the 4th administrative level - unions. Issue: [#30](https://github.com/rajuAhmed1705/bangladesh-address/issues/30).
 
-This is about union names. Union boundaries (map shapes) are not planned: the source says that level is not officially confirmed, and the only open set is from 2020.
+This is about union names. Union boundaries (map shapes) are not planned: the source says that level is not officially confirmed, and the only open set is from 2020. It is not tied to a version number yet.
 
 ### Data Addition
 - [ ] Compile union data (~4,500 unions) from the source named in the issue
@@ -312,6 +312,8 @@ This is about union names. Union boundaries (map shapes) are not planned: the so
 ## Postal Code Functions (Planned)
 
 Focus: Functions on top of `bd-postal.json`. The data itself (1,349 postal codes) shipped in v3.0.0.
+
+This is not tied to a version number yet.
 
 ### Data Addition
 - [ ] Map postal codes to upazilas/thanas
