@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Population of the districts of Bangladesh, 2022</title>
+<style>
+  :root { color-scheme: light dark; --surface: #fff; --text: #191919; --muted: #666;
+    --c0: #cce3fd; --c1: #84b9f3; --c2: #338ced; --c3: #1b64be; --c4: #0e3d7e; }
+  @media (prefers-color-scheme: dark) { :root { --surface: #191919; --text: #efefef; --muted: #9c9c9c;
+    --c0: #0e3d7e; --c1: #1757ac; --c2: #2370cd; --c3: #519ced; --c4: #9dc8f7; } }
+  body { margin: 0 auto; padding: 24px 16px; max-width: 640px; background: var(--surface); color: var(--text); font: 16px/1.5 system-ui, sans-serif; }
+  h1 { margin: 0; font-size: 1.375rem; }
+  p { margin: 4px 0 16px; color: var(--muted); }
+  ul { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0 0 16px; padding: 0; list-style: none; font-size: .875rem; }
+  li::before { content: ""; display: inline-block; width: 12px; height: 12px; margin-right: 6px; border-radius: 2px; background: var(--c); }
+  svg { display: block; width: 100%; height: auto; }
+  path { stroke: var(--surface); stroke-width: 1.5; }
+  path:hover { stroke: var(--text); stroke-width: 3; }
+  output { position: fixed; padding: 6px 10px; border-radius: 6px; background: var(--text); color: var(--surface); font-size: .875rem; pointer-events: none; }
+  table { width: 100%; border-collapse: collapse; font-size: .875rem; }
+  th, td { padding: 4px 0; text-align: left; }
+  td:last-child, th:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+</style>
+<h1>Population of the districts of Bangladesh, 2022</h1>
+<p>Number of people in each of the 64 districts</p>
+<ul id="legend"></ul>
+<svg id="map" role="img" aria-label="Map of the 64 districts, coloured by population. The numbers are in the table below."></svg>
+<output id="tip" hidden></output>
+<details>
+  <summary>Show the numbers as a table</summary>
+  <table><thead><tr><th>District</th><th>Population</th></tr></thead><tbody id="rows"></tbody></table>
+</details>
+<p><small>Boundaries: Bangladesh Bureau of Statistics (BBS) via UN OCHA / HDX, CC BY-IGO, simplified. Not an authoritative statement of any boundary. Population: COD-PS, UNFPA and US Census Bureau via HDX, CC BY-IGO.</small></p>
+<script type="module">
+  // Serve the root of the repository, for example with: npx serve
+  const load = async (path) => (await fetch(path)).json();
+  const [map, geo, population] = await Promise.all([
+    load("../data/districts.svg.json"),
+    load("../../../src/json/bd-geo.json"),
+    load("../../../src/json/bd-population.json"),
+  ]);
+
+  // The code connects a shape with its name and its value
+  const nameOf = new Map(geo.districts.map((d) => [d.bbsCode, d.name]));
+  const valueOf = new Map(population.map((row) => [row.code, row.total]));
+
+  const limits = [1e6, 2e6, 3e6, 5e6];
+  const colorOf = (value) => `var(--c${limits.filter((limit) => value >= limit).length})`;
+  const labels = ["Under 1 million", "1 to 2", "2 to 3", "3 to 5", "5 million and more"];
+  const byId = (id) => document.getElementById(id);
+
+  byId("legend").append(...labels.map((label, i) => {
+    const item = document.createElement("li");
+    item.textContent = label;
+    item.style.setProperty("--c", `var(--c${i})`);
+    return item;
+  }));
+
+  const tip = byId("tip");
+  byId("map").setAttribute("viewBox", map.viewBox);
+  byId("map").append(...map.shapes.map(({ code, path }) => {
+    const shape = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    shape.setAttribute("d", path);
+    shape.style.fill = colorOf(valueOf.get(code));
+    shape.addEventListener("pointermove", (event) => {
+      tip.textContent = `${nameOf.get(code)}: ${valueOf.get(code).toLocaleString("en")}`;
+      tip.hidden = false;
+      tip.style.left = `${Math.min(event.clientX + 12, innerWidth - tip.offsetWidth - 8)}px`;
+      tip.style.top = `${event.clientY + 16}px`;
+    });
+    shape.addEventListener("pointerleave", () => { tip.hidden = true; });
+    return shape;
+  }));
+
+  const rows = map.shapes.map(({ code }) => [nameOf.get(code), valueOf.get(code)]).sort((a, b) => b[1] - a[1]);
+  for (const [name, value] of rows) {
+    const row = byId("rows").insertRow();
+    row.insertCell().textContent = name;
+    row.insertCell().textContent = value.toLocaleString("en");
+  }
+</script>
+</html>
