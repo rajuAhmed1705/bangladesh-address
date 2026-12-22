@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+- **Six more records in `bd-changes.json`** ([#58](https://github.com/rajuAhmed1705/bangladesh-address/issues/58)): the creation of the upazilas Karnaphuli (Chattogram), Lalmai (Comilla), Guimara (Khagrachari), Eidgaon (Cox's Bazar), Dasar (Madaripur) and Madhyanagar (Sunamganj), with the official list as the source.
+
 ## [3.2.0] - 2026-12-13
 
 ### Added

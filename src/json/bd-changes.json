@@ -24,5 +24,77 @@
       "url": "https://data.humdata.org/dataset/cod-ab-bgd"
     },
     "addedIn": "3.0.0"
+  },
+  {
+    "type": "created",
+    "level": "upazila",
+    "name": "Karnaphuli",
+    "district": "Chattogram",
+    "source": {
+      "type": "official-list",
+      "title": "Bangladesh - Subnational Administrative Boundaries (COD-AB)",
+      "url": "https://data.humdata.org/dataset/cod-ab-bgd"
+    },
+    "addedIn": "3.0.0"
+  },
+  {
+    "type": "created",
+    "level": "upazila",
+    "name": "Lalmai",
+    "district": "Comilla",
+    "source": {
+      "type": "official-list",
+      "title": "Bangladesh - Subnational Administrative Boundaries (COD-AB)",
+      "url": "https://data.humdata.org/dataset/cod-ab-bgd"
+    },
+    "addedIn": "3.0.0"
+  },
+  {
+    "type": "created",
+    "level": "upazila",
+    "name": "Guimara",
+    "district": "Khagrachari",
+    "source": {
+      "type": "official-list",
+      "title": "Bangladesh - Subnational Administrative Boundaries (COD-AB)",
+      "url": "https://data.humdata.org/dataset/cod-ab-bgd"
+    },
+    "addedIn": "3.0.0"
+  },
+  {
+    "type": "created",
+    "level": "upazila",
+    "name": "Eidgaon",
+    "district": "Cox's Bazar",
+    "source": {
+      "type": "official-list",
+      "title": "Bangladesh - Subnational Administrative Boundaries (COD-AB)",
+      "url": "https://data.humdata.org/dataset/cod-ab-bgd"
+    },
+    "addedIn": "1.2.0"
+  },
+  {
+    "type": "created",
+    "level": "upazila",
+    "name": "Dasar",
+    "district": "Madaripur",
+    "source": {
+      "type": "official-list",
+      "title": "Bangladesh - Subnational Administrative Boundaries (COD-AB)",
+      "url": "https://data.humdata.org/dataset/cod-ab-bgd"
+    },
+    "addedIn": "1.2.0"
+  },
+  {
+    "type": "created",
+    "level": "upazila",
+    "name": "Madhyanagar",
+    "district": "Sunamganj",
+    "source": {
+      "type": "official-list",
+      "title": "Bangladesh - Subnational Administrative Boundaries (COD-AB)",
+      "url": "https://data.humdata.org/dataset/cod-ab-bgd"
+    },
+    "addedIn": "1.2.0"
   }
 ]
