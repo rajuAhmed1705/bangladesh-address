@@ -134,6 +134,13 @@ describe("parseAddress", () => {
     });
   });
 
+  it("does not read text that is too long for an address, and does not throw", () => {
+    ["ab-".repeat(20000), `a${".".repeat(50000)}a`].forEach((address) =>
+      expect(parseAddress(address)).toEqual({ confidence: "low", unparsed: address })
+    );
+    expect(() => parseAddress("ab-".repeat(333))).not.toThrow();
+  });
+
   it("returns an empty result for bad input and does not throw", () => {
     [undefined, null, 1209, {}, [], "", "   ", ",;:।"].forEach((input) =>
       expect(parseAddress(input as unknown as string)).toEqual({ confidence: "low", unparsed: "" })

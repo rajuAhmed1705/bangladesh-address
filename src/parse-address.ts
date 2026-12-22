@@ -85,6 +85,8 @@ const ROAD_WORDS = ["road", "rd", "avenue", "ave", "street", "lane", "রোড"
 
 // The longest name in the data has four words ("Cox's Bazar Sadar" has three).
 const MAX_NAME_WORDS = 4;
+// A real address is far shorter. Much longer text could block the caller or overflow the stack.
+const MAX_ADDRESS_LENGTH = 1000;
 // Misspellings score 0.84 and more in suggest(). Different names score less.
 const MIN_SUGGEST_SCORE = 0.82;
 
@@ -236,7 +238,8 @@ const correctSpelling = (
 
 /**
  * Read a free-text address in English, Bengali or both into its fields.
- * Works offline and never throws. Bad input gives an empty result.
+ * Works offline and never throws. Bad input gives an empty result, and text of
+ * more than 1,000 characters is returned as unparsed.
  * @param address - The address as a user typed or pasted it
  * @returns The fields that were understood, how sure the result is, and the text that was left over
  */
@@ -244,6 +247,9 @@ export const parseAddress = (address: string): ParsedAddress => {
   const result: ParsedAddress = { confidence: "low", unparsed: "" };
   if (typeof address !== "string") {
     return result;
+  }
+  if (address.length > MAX_ADDRESS_LENGTH) {
+    return { ...result, unparsed: address };
   }
 
   const tokens = tokenize(address);
