@@ -361,7 +361,8 @@ These are not tied to a version number yet. Map data will be a separate package,
 
 ### Extra data
 - [x] 2022 population for divisions and districts, in v3.0.0 ([#60](https://github.com/rajuAhmed1705/bangladesh-address/issues/60))
-- [ ] Research: bank routing number format ([#61](https://github.com/rajuAhmed1705/bangladesh-address/issues/61))
+- [x] Research: bank routing number format ([#61](https://github.com/rajuAhmed1705/bangladesh-address/issues/61))
+- [ ] `parseRoutingNumber(number)` - Check a bank routing number and find its district ([#91](https://github.com/rajuAhmed1705/bangladesh-address/issues/91))
 
 ### Sources and licences
 - Boundaries will come from the HDX dataset COD-AB (from BBS, published by UN OCHA) and population from the HDX dataset COD-PS (from UNFPA and the US Census Bureau). Both are CC BY-IGO and will be credited separately from the MIT-licensed code.
