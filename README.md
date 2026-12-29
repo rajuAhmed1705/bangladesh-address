@@ -345,6 +345,27 @@ Options:
 
 Results are sorted by score. When names tie, as the two Mirpurs above do, divisions come first, then districts, upazilas and thanas.
 
+### Parse an Address
+
+`parseAddress(address)` reads a whole address, in English, Bengali or both, into its fields. It works offline. It has its own import path, because it loads the postal codes (about 200 KB), which the other functions do not need:
+
+```javascript
+import { parseAddress } from '@bangladeshi/bangladesh-address/build/parse-address'
+
+parseAddress('House 12, Road 5, Dhanmondi, Dhaka 1209')
+// { house: "12", road: "5", thana: "Dhanmondi", district: "Dhaka", division: "Dhaka",
+//   postcode: "1209", confidence: "high", unparsed: "" }
+
+parseAddress('Kaliganj') // four districts have an upazila with this name
+// { candidates: [{ upazila: "Kaliganj", district: "Gazipur", division: "Dhaka" }, ...],
+//   confidence: "low", unparsed: "" }
+```
+
+- Possible fields: `house`, `road`, `block`, `flat`, `village`, `postOffice`, `area`, `upazila`, `thana`, `district`, `division` and `postcode`. A field that was not found is left out.
+- `village`, `postOffice` and `area` are returned as written and are not checked. `area` is the place before the district when it is not in the data, for example `Banani`.
+- `confidence` is `high` when an upazila, thana or postcode agrees with the district, `medium` when something was corrected, assumed or could not be checked, and `low` when there is no district, several places match, or the parts contradict each other. Let the user confirm a result that is not `high`.
+- `unparsed` is the text that was not understood.
+
 ### Raw Data Access
 
 ```javascript
