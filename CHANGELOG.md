@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+- **The five missing thanas of Khulna** ([#28](https://github.com/rajuAhmed1705/bangladesh-address/issues/28)): Khalishpur, Khanjahan Ali, Labanchora, Horintana and Aranghata, with their Bengali names. Khulna now has all 8 thanas listed by [Khulna Metropolitan Police](https://kmp.police.gov.bd/), and the package has 34 thanas (29 before).
+
 ## [3.2.0] - 2026-12-13
 
 ### Added

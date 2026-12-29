@@ -182,6 +182,41 @@
         "type": "thana"
     },
     {
+        "thana": "Khalishpur",
+        "thanaBn": "খালিশপুর",
+        "district": "Khulna",
+        "division": "Khulna",
+        "type": "thana"
+    },
+    {
+        "thana": "Khanjahan Ali",
+        "thanaBn": "খানজাহান আলী",
+        "district": "Khulna",
+        "division": "Khulna",
+        "type": "thana"
+    },
+    {
+        "thana": "Labanchora",
+        "thanaBn": "লবণচরা",
+        "district": "Khulna",
+        "division": "Khulna",
+        "type": "thana"
+    },
+    {
+        "thana": "Horintana",
+        "thanaBn": "হরিণটানা",
+        "district": "Khulna",
+        "division": "Khulna",
+        "type": "thana"
+    },
+    {
+        "thana": "Aranghata",
+        "thanaBn": "আড়ংঘাটা",
+        "district": "Khulna",
+        "division": "Khulna",
+        "type": "thana"
+    },
+    {
         "thana": "Tongi East",
         "thanaBn": "টঙ্গী পূর্ব",
         "district": "Gazipur",

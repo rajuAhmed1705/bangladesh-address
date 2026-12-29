@@ -10,7 +10,7 @@ This document outlines the development roadmap for `@bangladeshi/bangladesh-addr
 - 8 divisions of Bangladesh
 - 64 districts
 - 496 upazilas
-- 29 thanas (Dhaka, Chattogram, Rajshahi, Khulna, Gazipur, Narayanganj)
+- 34 thanas (Dhaka, Chattogram, Rajshahi, Khulna, Gazipur, Narayanganj)
 - Bengali names for every division, district, upazila and thana
 - Data files: 12 city corporations, 1,349 postal codes, BBS geocodes with centre coordinates, 2022 population, the first records of the change history
 - Functions: `allDivision()`, `divisionalDataOf()`, `getDivision()`, `districtsOf()`, `allDistricts()`, `upazilasOf()`, `upazilaNamesOf()`, `allUpazila()`, `isUpazila()`, `getUpazila()`, `allThana()`, `allThanaNames()`, `thanasOf()`, `thanaNamesOf()`, `isThana()`, `getThana()`, `isValidDivision()`, `isValidDistrict()`, `getDivisionOfDistrict()`, `getDistrictOfUpazila()`, `findUpazilas()`, `findThanas()`, `upazilasOfDivision()`, `upazilaNamesOfDivision()`, `searchLocations()`, `suggest()`, `allDivisionBn()`, `allDistrictsBn()`, `districtsOfBn()`

@@ -6,7 +6,7 @@
 - The package name is scoped. Import from `@bangladeshi/bangladesh-address`.
 - Works with `require`, `import` and TypeScript. Type definitions are bundled. The package is CommonJS and has no `default` export of its own: use named imports or `import * as address`.
 - All functions are synchronous. The data is bundled; nothing is fetched at runtime.
-- Coverage: 8 divisions, 64 districts, 496 upazilas, 29 thanas (the metropolitan thanas of Dhaka, Chattogram, Khulna and Rajshahi, plus Tongi East and Tongi West in Gazipur and Siddirgonj in Narayanganj). Every one of them has a Bengali name.
+- Coverage: 8 divisions, 64 districts, 496 upazilas, 34 thanas (the metropolitan thanas of Dhaka, Chattogram, Khulna and Rajshahi, plus Tongi East and Tongi West in Gazipur and Siddirgonj in Narayanganj). Every one of them has a Bengali name.
 - Also bundled as JSON data files, without functions: 12 city corporations, 1,349 postal codes, BBS geocodes with centre coordinates, 2022 population, and the first records of a change history (since 3.2.0). See "Data files" below. No unions.
 - Hierarchy: division > district > upazila. Thanas are police station areas inside a district, listed separately from upazilas.
 
@@ -69,7 +69,7 @@ Upazilas:
 
 Thanas:
 
-- `allThana(): Thana[]` - the 29 thana records
+- `allThana(): Thana[]` - the 34 thana records
 - `allThanaNames(): string[]`
 - `thanasOf(district: string): Thana[]`
 - `thanaNamesOf(district: string): string[]`
@@ -97,7 +97,7 @@ With `import` instead of `require`, TypeScript needs `"resolveJsonModule": true`
 - `bd-division.json` - 8 records: `{ name: "Barisal", nameBn: "বরিশাল" }`
 - `bd-district.json` - 64 records: `{ name: "Bagerhat", division: "Khulna", nameBn: "বাগেরহাট" }`
 - `bd-upazila.json` - 496 records: `{ upazila: "Amtali", upazilaBn: "আমতলী", district: "Barguna", division: "Barisal" }`
-- `bd-thana.json` - 29 records: `{ thana: "Kotwali", thanaBn: "কোতোয়ালী", district: "Dhaka", division: "Dhaka", type: "thana" }`
+- `bd-thana.json` - 34 records: `{ thana: "Kotwali", thanaBn: "কোতোয়ালী", district: "Dhaka", division: "Dhaka", type: "thana" }`
 - `bd-city-corporation.json` - 12 records: `{ name: "Barishal City Corporation", district: "Barisal", division: "Barisal", bbsCode: "BD10065000" }`. The `name` uses the current official spelling (`Barishal`, `Cumilla`); `district` and `division` use the dataset spelling.
 - `bd-geo.json` - an object `{ divisions, districts, upazilas }` with the BBS geocode and centre point: `{ name: "Barisal", bbsCode: "BD10", lat: 22.39284, lng: 90.40639 }`, `{ name: "Bagerhat", division: "Khulna", bbsCode: "BD4001", lat: 22.32885, lng: 89.74397 }`, `{ upazila: "Amtali", district: "Barguna", division: "Barisal", bbsCode: "BD10040009", lat: 22.1465, lng: 90.27004 }`. One upazila, Mokamtola (Bogra), has no `bbsCode`, `lat` or `lng`.
 - `bd-population.json` - 72 records, 2022 population of the 8 divisions and 64 districts: `{ code: "BD10", level: "division", year: 2022, total: 8110723, female: 4243339, male: 3867384 }`. `code` is the `bbsCode` in `bd-geo.json`.
