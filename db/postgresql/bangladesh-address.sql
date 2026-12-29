@@ -1,5 +1,5 @@
 -- Bangladesh Address Database
--- Generated: 2026-12-29T22:47:13.710Z
+-- Generated: 2026-12-08T16:56:12.304Z
 -- Source: https://github.com/rajuAhmed1705/bangladesh-address
 
 -- ----------------------------
@@ -675,14 +675,9 @@ INSERT INTO thanas (id, district_id, name, name_bn) VALUES
 (24, 28, 'Khulna Sadar', 'খুলনা সদর'),
 (25, 28, 'Sonadanga', 'সোনাডাঙ্গা'),
 (26, 28, 'Daulatpur', 'দৌলতপুর'),
-(27, 28, 'Khalishpur', 'খালিশপুর'),
-(28, 28, 'Khanjahan Ali', 'খানজাহান আলী'),
-(29, 28, 'Labanchora', 'লবণচরা'),
-(30, 28, 'Horintana', 'হরিণটানা'),
-(31, 28, 'Aranghata', 'আড়ংঘাটা'),
-(32, 19, 'Tongi East', 'টঙ্গী পূর্ব'),
-(33, 19, 'Tongi West', 'টঙ্গী পশ্চিম'),
-(34, 43, 'Siddirgonj', 'সিদ্ধিরগঞ্জ');
+(27, 19, 'Tongi East', 'টঙ্গী পূর্ব'),
+(28, 19, 'Tongi West', 'টঙ্গী পশ্চিম'),
+(29, 43, 'Siddirgonj', 'সিদ্ধিরগঞ্জ');
 
 -- Reset sequences
 SELECT setval('divisions_id_seq', (SELECT MAX(id) FROM divisions));

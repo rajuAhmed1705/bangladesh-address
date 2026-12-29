@@ -36,7 +36,7 @@ upazilas (496 records)
 ├── name_bn
 └── timestamps
 
-thanas (34 records)
+thanas (29 records)
 ├── id (PK)
 ├── district_id (FK → districts.id)
 ├── name
@@ -199,7 +199,7 @@ Generated from:
 - `src/json/bd-division.json` (8 divisions, with Bengali names)
 - `src/json/bd-district.json` (64 districts, with Bengali names)
 - `src/json/bd-upazila.json` (496 upazilas)
-- `src/json/bd-thana.json` (34 thanas)
+- `src/json/bd-thana.json` (29 thanas)
 
 Postal codes, city corporations, geocodes and population figures are not in the dumps yet. They are available as JSON files, see the [main README](../README.md#raw-json-over-http).
 

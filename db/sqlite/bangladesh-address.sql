@@ -1,5 +1,5 @@
 -- Bangladesh Address Database
--- Generated: 2026-12-29T22:47:13.711Z
+-- Generated: 2026-12-08T16:56:12.305Z
 -- Source: https://github.com/rajuAhmed1705/bangladesh-address
 
 PRAGMA foreign_keys = OFF;
@@ -678,11 +678,6 @@ INSERT INTO thanas (id, district_id, name, name_bn) VALUES (23, 54, 'Rajpara', '
 INSERT INTO thanas (id, district_id, name, name_bn) VALUES (24, 28, 'Khulna Sadar', 'খুলনা সদর');
 INSERT INTO thanas (id, district_id, name, name_bn) VALUES (25, 28, 'Sonadanga', 'সোনাডাঙ্গা');
 INSERT INTO thanas (id, district_id, name, name_bn) VALUES (26, 28, 'Daulatpur', 'দৌলতপুর');
-INSERT INTO thanas (id, district_id, name, name_bn) VALUES (27, 28, 'Khalishpur', 'খালিশপুর');
-INSERT INTO thanas (id, district_id, name, name_bn) VALUES (28, 28, 'Khanjahan Ali', 'খানজাহান আলী');
-INSERT INTO thanas (id, district_id, name, name_bn) VALUES (29, 28, 'Labanchora', 'লবণচরা');
-INSERT INTO thanas (id, district_id, name, name_bn) VALUES (30, 28, 'Horintana', 'হরিণটানা');
-INSERT INTO thanas (id, district_id, name, name_bn) VALUES (31, 28, 'Aranghata', 'আড়ংঘাটা');
-INSERT INTO thanas (id, district_id, name, name_bn) VALUES (32, 19, 'Tongi East', 'টঙ্গী পূর্ব');
-INSERT INTO thanas (id, district_id, name, name_bn) VALUES (33, 19, 'Tongi West', 'টঙ্গী পশ্চিম');
-INSERT INTO thanas (id, district_id, name, name_bn) VALUES (34, 43, 'Siddirgonj', 'সিদ্ধিরগঞ্জ');
+INSERT INTO thanas (id, district_id, name, name_bn) VALUES (27, 19, 'Tongi East', 'টঙ্গী পূর্ব');
+INSERT INTO thanas (id, district_id, name, name_bn) VALUES (28, 19, 'Tongi West', 'টঙ্গী পশ্চিম');
+INSERT INTO thanas (id, district_id, name, name_bn) VALUES (29, 43, 'Siddirgonj', 'সিদ্ধিরগঞ্জ');
