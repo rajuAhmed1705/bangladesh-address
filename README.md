@@ -525,12 +525,18 @@ See [examples/react-dropdown/](examples/react-dropdown/) for a small React examp
 
 ## Change history
 
-[`src/json/bd-changes.json`](src/json/bd-changes.json) records how the administrative units changed, with the official source of each change ([#58](https://github.com/rajuAhmed1705/bangladesh-address/issues/58)). The file is new and has two records so far:
+[`src/json/bd-changes.json`](src/json/bd-changes.json) records how the administrative units changed, with the official source of each change ([#58](https://github.com/rajuAhmed1705/bangladesh-address/issues/58)). The file is new and has eight records so far:
 
 | Change | Date of the change | Source |
 |--------|------|--------|
 | Mokamtola upazila created in Bogra district, from Shibganj | 18 May 2026 | [Bangladesh Gazette, Extraordinary, 12 August 2026](https://www.dpp.gov.bd/upload_file/gazettes/62632_37900.pdf) |
 | Naldanga upazila created in Natore district | not recorded | The official list: [Bangladesh - Subnational Administrative Boundaries (COD-AB)](https://data.humdata.org/dataset/cod-ab-bgd) |
+| Karnaphuli upazila created in Chattogram district | not recorded | The official list: [Bangladesh - Subnational Administrative Boundaries (COD-AB)](https://data.humdata.org/dataset/cod-ab-bgd) |
+| Lalmai upazila created in Comilla district | not recorded | The official list: [Bangladesh - Subnational Administrative Boundaries (COD-AB)](https://data.humdata.org/dataset/cod-ab-bgd) |
+| Guimara upazila created in Khagrachari district | not recorded | The official list: [Bangladesh - Subnational Administrative Boundaries (COD-AB)](https://data.humdata.org/dataset/cod-ab-bgd) |
+| Eidgaon upazila created in Cox's Bazar district | not recorded | The official list: [Bangladesh - Subnational Administrative Boundaries (COD-AB)](https://data.humdata.org/dataset/cod-ab-bgd) |
+| Dasar upazila created in Madaripur district | not recorded | The official list: [Bangladesh - Subnational Administrative Boundaries (COD-AB)](https://data.humdata.org/dataset/cod-ab-bgd) |
+| Madhyanagar upazila created in Sunamganj district | not recorded | The official list: [Bangladesh - Subnational Administrative Boundaries (COD-AB)](https://data.humdata.org/dataset/cod-ab-bgd) |
 
 - A unit that is not yet in the official list is recorded, and added to the data, only when its gazette is found.
 - For a unit that is already in the official list, that list is the source. Such a record has a date only if an official document gives one.
