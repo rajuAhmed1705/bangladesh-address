@@ -89,9 +89,9 @@ describe("Data Integrity", () => {
   });
 
   describe("Thana counts", () => {
-    it("should have 29 thanas", () => {
+    it("should have 34 thanas", () => {
       const thanas = allThana();
-      expect(thanas.length).toBe(29);
+      expect(thanas.length).toBe(34);
     });
 
     it("Gazipur should have 2 thanas and Narayanganj 1", () => {
@@ -123,9 +123,17 @@ describe("Data Integrity", () => {
       expect(rajshahiThanas.length).toBe(2);
     });
 
-    it("Khulna should have 3 thanas", () => {
-      const khulnaThanas = thanasOf("Khulna");
-      expect(khulnaThanas.length).toBe(3);
+    it("Khulna should have the 8 thanas of Khulna Metropolitan Police", () => {
+      expect(thanasOf("Khulna").map((t) => [t.thana, t.thanaBn])).toEqual([
+        ["Khulna Sadar", "খুলনা সদর"],
+        ["Sonadanga", "সোনাডাঙ্গা"],
+        ["Daulatpur", "দৌলতপুর"],
+        ["Khalishpur", "খালিশপুর"],
+        ["Khanjahan Ali", "খানজাহান আলী"],
+        ["Labanchora", "লবণচরা"],
+        ["Horintana", "হরিণটানা"],
+        ["Aranghata", "আড়ংঘাটা"],
+      ]);
     });
 
     it("isThana should return true for metropolitan thanas", () => {
@@ -246,7 +254,7 @@ describe("Data Integrity", () => {
     });
 
     it("all thanas should have a non-empty thanaBn", () => {
-      expect(thanaData).toHaveLength(29);
+      expect(thanaData).toHaveLength(34);
       thanaData.forEach((thana) => {
         expect(typeof thana.thanaBn).toBe("string");
         expect(thana.thanaBn.trim().length).toBeGreaterThan(0);

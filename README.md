@@ -60,7 +60,7 @@ A plain-text summary of the whole API for AI coding assistants is in [llms.txt](
 - **8 Divisions** - All administrative divisions
 - **64 Districts** - All districts
 - **496 Upazilas**
-- **29 Thanas** - Metropolitan police stations in Dhaka, Chattogram, Rajshahi, Khulna, plus Tongi East and Tongi West (Gazipur) and Siddirgonj (Narayanganj)
+- **34 Thanas** - Metropolitan police stations in Dhaka, Chattogram, Rajshahi, Khulna, plus Tongi East and Tongi West (Gazipur) and Siddirgonj (Narayanganj)
 - **12 City Corporations** - Urban administrative units from BBS/COD-AB
 - **1,349 Postal Codes** - Post offices, postal thanas, districts and divisions
 - **Bengali names** - For every division, district, upazila and thana
@@ -149,10 +149,10 @@ Ten upazila names exist in more than one district. For such a name, `getUpazila(
 
 ```javascript
 allThana()
-// Returns: Array of all 29 thana objects
+// Returns: Array of all 34 thana objects
 
 allThanaNames()
-// Returns: Array of all 29 thana names (strings)
+// Returns: Array of all 34 thana names (strings)
 
 thanasOf("Dhaka")
 // Returns: Array of thana objects for Dhaka (15 thanas)
@@ -351,7 +351,7 @@ Results are sorted by score. When names tie, as the two Mirpurs above do, divisi
 import { upazilaData, thanaData } from '@bangladeshi/bangladesh-address'
 
 // upazilaData: Array of all 496 upazila objects
-// thanaData: Array of all 29 thana objects
+// thanaData: Array of all 34 thana objects
 ```
 
 ### Types
@@ -409,7 +409,7 @@ The Bengali fields are optional in the types, but in the bundled data every upaz
 |------|-------------|
 | Dhaka | 15 |
 | Chattogram | 6 |
-| Khulna | 3 |
+| Khulna | 8 |
 | Rajshahi | 2 |
 | Gazipur | 2 |
 | Narayanganj | 1 |
@@ -491,7 +491,7 @@ One record from each file:
 // bd-upazila.json (496 records)
 { upazila: "Amtali", upazilaBn: "আমতলী", district: "Barguna", division: "Barisal" }
 
-// bd-thana.json (29 records)
+// bd-thana.json (34 records)
 { thana: "Kotwali", thanaBn: "কোতোয়ালী", district: "Dhaka", division: "Dhaka", type: "thana" }
 
 // bd-city-corporation.json (12 records)
@@ -516,7 +516,7 @@ Notes:
 
 - `bd-geo.json` has a code and coordinates for 495 of the 496 upazilas. Mokamtola (Bogra) is not in the source yet, so its row has only the names.
 - City corporation names use the current official spelling of the source (`Barishal`, `Cumilla`), while their `district` and `division` use the dataset spelling.
-- In `bd-postal.json`, `thana` is the postal thana from the source. It is not always one of the 29 thanas of this package.
+- In `bd-postal.json`, `thana` is the postal thana from the source. It is not always one of the 34 thanas of this package.
 - In `bd-changes.json`, `date`, `district`, `division`, `from` and `addedIn` are optional. A record with a gazette as its source always has a `date`. `addedIn` is the version of this package whose data first has the change, not the version in which the record was written. The file has few records so far and is not a complete history.
 
 ## Example: cascading dropdown
