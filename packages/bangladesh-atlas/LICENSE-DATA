@@ -1,0 +1,17 @@
+The files in data/ are made from:
+
+  Bangladesh - Subnational Administrative Boundaries (COD-AB)
+  Bangladesh Bureau of Statistics (BBS) via UN OCHA / HDX
+  https://data.humdata.org/dataset/cod-ab-bgd
+
+Licence: Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)
+https://creativecommons.org/licenses/by/3.0/igo/legalcode
+
+Changes: the boundaries are simplified, polygons smaller than one hectare are
+removed, the divisions are made from the simplified districts, and only the
+codes are kept.
+
+If you pass these files on, keep this credit and say that the boundaries are
+simplified. They are not an authoritative statement of any boundary.
+
+The code in scripts/, test/ and example/ is under the MIT licence of the repository.

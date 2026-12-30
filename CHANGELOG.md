@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+- **Six more records in `bd-changes.json`** ([#58](https://github.com/rajuAhmed1705/bangladesh-address/issues/58)): the creation of the upazilas Karnaphuli (Chattogram), Lalmai (Comilla), Guimara (Khagrachari), Eidgaon (Cox's Bazar), Dasar (Madaripur) and Madhyanagar (Sunamganj), with the official list as the source.
 - **The five missing thanas of Khulna** ([#28](https://github.com/rajuAhmed1705/bangladesh-address/issues/28)): Khalishpur, Khanjahan Ali, Labanchora, Horintana and Aranghata, with their Bengali names. Khulna now has all 8 thanas listed by [Khulna Metropolitan Police](https://kmp.police.gov.bd/), and the package has 34 thanas (29 before).
 
 ## [3.2.0] - 2026-12-13
