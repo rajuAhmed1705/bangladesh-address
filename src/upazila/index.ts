@@ -104,7 +104,7 @@ export const allUpazila = (): string[] => {
 
 /**
  * Get all thanas (police stations) in Bangladesh
- * @returns Array of thana objects (29 thanas)
+ * @returns Array of thana objects (34 thanas)
  */
 export const allThana = (): Thana[] => {
   return (thanaData as Thana[]).map(copy);
@@ -112,7 +112,7 @@ export const allThana = (): Thana[] => {
 
 /**
  * Get all thana names in Bangladesh
- * @returns Array of all thana names (29 thanas)
+ * @returns Array of all thana names (34 thanas)
  */
 export const allThanaNames = (): string[] => {
   return (thanaData as Thana[]).map((item) => item.thana);
